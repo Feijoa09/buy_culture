@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BUY CULTURE — Европа для байеров</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800&family=Manrope:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Outer Framed Page Shell (MODOA / rhode style) -->
+  <div class="site-shell">
+    <!-- Header -->
+    <header class="site-header">
+      <div class="header-inner">
+        <a href="#home" class="brand-wordmark" id="site-logo-link">
+          <span class="brand-name" id="site-name">BUY CULTURE</span>
+        </a>
+
+        <nav class="header-nav" aria-label="Разделы">
+          <button class="nav-link active" data-nav="home">Главная</button>
+          <button class="nav-link" data-nav="clothing">Одежда</button>
+          <button class="nav-link" data-nav="cosmetics">Косметика</button>
+          <button class="nav-link" id="open-admin-btn">Редактор</button>
+        </nav>
+
+        <div class="header-actions">
+          <button class="btn-cart" id="open-cart-btn">
+            <span>Заявка</span>
+            <span class="cart-badge" id="cart-count">0</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="top">
+      <!-- PAGE 1: rhode / MODOA Inspired Landing & Dual Category Photo Choice -->
+      <section class="home-view" id="home-view">
+        <!-- Giant Typographic Hero Card (rhode style) -->
+        <div class="hero-banner">
+          <div class="hero-banner-top">
+            <span class="hero-pill" id="site-tagline">Paris · Milan · Stockholm</span>
+            <span class="hero-pill" id="announcement-text">Доставка из Европы 7–14 дней</span>
+            <span class="hero-pill" id="eur-rate-pill">1 € = 103.5 ₽</span>
+          </div>
+
+          <div class="hero-brand-backdrop" aria-hidden="true">BUY CULTURE</div>
+
+          <div class="hero-banner-content">
+            <p class="hero-eyebrow" id="hero-eyebrow">ЕВРОПА · СЕЛЕКТ ДЛЯ БАЙЕРОВ</p>
+            <h1 class="hero-title" id="hero-title">Одежда и косметика</h1>
+            <p class="hero-subtitle" id="hero-subtitle">Прямой выкуп из европейских бутиков</p>
+          </div>
+        </div>
+
+        <!-- Dual Photo Category Cards (rhode SHOP ALL / LEARN MORE dual cards) -->
+        <div class="dual-category-grid" role="group" aria-label="Выбор раздела: Одежда или Косметика">
+          <button
+            type="button"
+            class="category-card"
+            id="hero-btn-clothing"
+            data-select-section="clothing"
+          >
+            <div class="category-card-media">
+              <img
+                id="hero-img-clothing"
+                src="assets/images/hero-clothing.jpg"
+                alt="Одежда из европейских бутиков"
+                loading="eager"
+              />
+              <span class="category-count-chip" id="count-clothing-badge">0 позиций</span>
+            </div>
+            <div class="category-card-body">
+              <div class="category-card-meta">
+                <h2 class="category-card-title" id="label-clothing-title">Одежда</h2>
+                <p class="category-card-sub" id="label-clothing-sub">
+                  Totême, Jacquemus, Max Mara, Acne Studios
+                </p>
+              </div>
+              <span class="category-pill-cta">Открыть одежду →</span>
+            </div>
+          </button>
+
+          <button
+            type="button"
+            class="category-card"
+            id="hero-btn-cosmetics"
+            data-select-section="cosmetics"
+          >
+            <div class="category-card-media">
+              <img
+                id="hero-img-cosmetics"
+                src="assets/images/hero-cosmetics.jpg"
+                alt="Косметика и парфюмерия из Европы"
+                loading="eager"
+              />
+              <span class="category-count-chip" id="count-cosmetics-badge">0 позиций</span>
+            </div>
+            <div class="category-card-body">
+              <div class="category-card-meta">
+                <h2 class="category-card-title" id="label-cosmetics-title">Косметика</h2>
+                <p class="category-card-sub" id="label-cosmetics-sub">
+                  Byredo, Augustinus Bader, Sisley, Diptyque
+                </p>
+              </div>
+              <span class="category-pill-cta">Открыть косметику →</span>
+            </div>
+          </button>
+        </div>
+
+        <!-- Editorial Split Bento Showcase (rhode 2x2 / MODOA style) -->
+        <div class="bento-split-grid">
+          <div class="bento-photo-tile">
+            <img src="assets/images/prod-bag.jpg" alt="Европейские аксессуары" loading="lazy" />
+          </div>
+          <div class="bento-text-tile bento-text-tile--rose">
+            <span class="bento-kicker">01 · Оригиналы с чеками</span>
+            <h3 class="bento-heading">Выкуп в официальных бутиках Европы</h3>
+            <p class="bento-copy">
+              Работаем напрямую с флагманами Парижа, Милана и Стокгольма. Прозрачная цена в евро и расчёт в рублях по актуальному курсу.
+            </p>
+            <button type="button" class="bento-pill-btn" data-select-section="clothing">
+              Смотреть бренды одежды
+            </button>
+          </div>
+
+          <div class="bento-text-tile bento-text-tile--peach">
+            <span class="bento-kicker">02 · Бьюти и парфюмерия</span>
+            <h3 class="bento-heading">Нишевый уход и лимитированные коллекции</h3>
+            <p class="bento-copy">
+              Соберите нужные позиции в единую заявку байеру и отправьте список в Telegram в один клик.
+            </p>
+            <button type="button" class="bento-pill-btn" data-select-section="cosmetics">
+              Смотреть косметику
+            </button>
+          </div>
+          <div class="bento-photo-tile">
+            <img src="assets/images/prod-perfume.jpg" alt="Нишевая парфюмерия из Европы" loading="lazy" />
+          </div>
+        </div>
+      </section>
+
+      <!-- PAGE 2: Brands & Products of Selected Section -->
+      <section class="catalog-view hidden" id="catalog-view">
+        <div class="catalog-page-head">
+          <button type="button" class="back-link-btn" id="back-to-home-btn">
+            ← На главную
+          </button>
+          <h1 class="catalog-page-title" id="catalog-page-title">Одежда</h1>
+        </div>
+
+        <!-- Minimal Section Switcher & Text Controls -->
+        <div class="section-bar">
+          <div class="section-tabs" role="tablist">
+            <button class="section-tab" data-tab="clothing">
+              Одежда <span class="tab-count" id="tab-count-clothing">0</span>
+            </button>
+            <button class="section-tab" data-tab="cosmetics">
+              Косметика <span class="tab-count" id="tab-count-cosmetics">0</span>
+            </button>
+          </div>
+
+          <div class="catalog-controls">
+            <button type="button" class="filter-link-btn" id="filter-in-stock-btn">
+              Только в наличии
+            </button>
+            <button type="button" class="filter-link-btn" id="sort-price-btn">
+              Цена: по умолчанию
+            </button>
+          </div>
+        </div>
+
+        <!-- Clean Brands Bar -->
+        <div class="brands-block">
+          <div class="brands-header">
+            <h3 class="brands-heading" id="brands-heading">Бренды</h3>
+            <button class="btn-text hidden" id="reset-brand-btn">Все бренды</button>
+          </div>
+          <div class="brands-strip" id="brands-strip"></div>
+        </div>
+
+        <!-- Active brand note -->
+        <div class="active-brand-banner hidden" id="active-brand-banner"></div>
+
+        <!-- Product Grid (MODOA / rhode cards) -->
+        <div class="products-grid" id="products-grid"></div>
+        <div class="empty-state hidden" id="empty-state">
+          <p>По выбранным параметрам товаров пока нет.</p>
+          <button class="btn-outline" id="clear-filters-btn">Сбросить фильтры</button>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <div>
+          <div class="footer-brand" id="footer-brand">BUY CULTURE</div>
+          <p class="footer-note" id="footer-note">
+            Европейские бренды одежды и косметики · Выкуп и доставка для байеров
+          </p>
+        </div>
+        <div class="footer-links">
+          <button class="footer-link" data-nav="home">Главная</button>
+          <button class="footer-link" data-nav="clothing">Одежда</button>
+          <button class="footer-link" data-nav="cosmetics">Косметика</button>
+          <button class="footer-link" id="footer-admin-btn">Редактор</button>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Product Quick-View Modal -->
+  <div class="modal-backdrop hidden" id="product-modal" role="dialog" aria-modal="true">
+    <div class="modal-card product-modal-card">
+      <button class="modal-close" id="close-product-modal" aria-label="Закрыть">✕</button>
+      <div class="product-modal-layout" id="product-modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Buyer Order Drawer -->
+  <div class="drawer-backdrop hidden" id="cart-drawer" role="dialog" aria-modal="true">
+    <div class="drawer-panel">
+      <div class="drawer-header">
+        <div>
+          <span class="eyebrow-sm">Заявка байеру</span>
+          <h3>Выбранные позиции</h3>
+        </div>
+        <button class="modal-close-inline" id="close-cart-btn" aria-label="Закрыть">✕</button>
+      </div>
+
+      <div class="drawer-body" id="cart-items-list"></div>
+
+      <div class="drawer-footer">
+        <div class="cart-totals">
+          <div class="total-row">
+            <span>Сумма в бутиках (EUR):</span>
+            <strong id="cart-total-eur">€ 0</strong>
+          </div>
+          <div class="total-row">
+            <span id="cart-fee-label">Итого с комиссией (RUB):</span>
+            <strong id="cart-total-rub">0 ₽</strong>
+          </div>
+        </div>
+        <textarea
+          id="cart-note"
+          class="blush-input"
+          rows="2"
+          placeholder="Город доставки или комментарий..."
+        ></textarea>
+        <div class="drawer-cta-row">
+          <button class="btn-outline" id="copy-order-btn">Скопировать</button>
+          <a class="btn-primary" id="send-telegram-btn" href="#" target="_blank" rel="noopener">
+            В Telegram
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Admin / CMS Modal -->
+  <div class="modal-backdrop hidden" id="admin-modal" role="dialog" aria-modal="true">
+    <div class="modal-card admin-modal-card">
+      <div class="admin-header">
+        <div>
+          <span class="eyebrow-sm">Управление контентом</span>
+          <h2>Редактор каталога</h2>
+        </div>
+        <div class="admin-header-right">
+          <span class="server-status-pill" id="server-status-pill">Проверка...</span>
+          <button class="modal-close-inline" id="close-admin-btn" aria-label="Закрыть">✕</button>
+        </div>
+      </div>
+
+      <div class="admin-tabs">
+        <button class="admin-tab active" data-admin-tab="products">Товары</button>
+        <button class="admin-tab" data-admin-tab="import">Импорт по ссылке</button>
+        <button class="admin-tab" data-admin-tab="brands">Бренды</button>
+        <button class="admin-tab" data-admin-tab="settings">Оформление и курс</button>
+      </div>
+
+      <div class="admin-body" id="admin-body"></div>
+    </div>
+  </div>
+
+  <div class="toast hidden" id="toast"></div>
+
+  <script src="app.js"></script>
+  <script src="admin.js"></script>
+</body>
+</html>

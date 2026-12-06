@@ -1,0 +1,211 @@
+{
+  "settings": {
+    "siteName": "BUY CULTURE",
+    "tagline": "Paris · Milan · Stockholm",
+    "heroEyebrow": "ЕВРОПА · СЕЛЕКТ ДЛЯ БАЙЕРОВ",
+    "heroTitle": "Одежда и косметика",
+    "heroSubtitle": "Прямой выкуп из европейских бутиков",
+    "clothingButtonTitle": "Одежда",
+    "clothingButtonSubtitle": "Totême, Jacquemus, Max Mara, Acne Studios",
+    "clothingButtonImage": "assets/images/hero-clothing.jpg",
+    "cosmeticsButtonTitle": "Косметика",
+    "cosmeticsButtonSubtitle": "Byredo, Augustinus Bader, Sisley, Diptyque",
+    "cosmeticsButtonImage": "assets/images/hero-cosmetics.jpg",
+    "eurToRub": 103.5,
+    "buyerFeePercent": 10,
+    "telegramHandle": "buyculture_buyer",
+    "deliveryNote": "Доставка из Европы 7–14 дней"
+  },
+  "brands": [
+    {
+      "id": "toteme",
+      "name": "Totême",
+      "section": "clothing",
+      "country": "Швеция · Стокгольм",
+      "tagline": "Архитектурный минимализм, шерсть и безупречный крой"
+    },
+    {
+      "id": "jacquemus",
+      "name": "Jacquemus",
+      "section": "clothing",
+      "country": "Франция · Париж",
+      "tagline": "Культовые сумки и солнечная парижская женственность"
+    },
+    {
+      "id": "max-mara",
+      "name": "Max Mara",
+      "section": "clothing",
+      "country": "Италия · Милан",
+      "tagline": "Легендарные кашемировые пальто и чистые силуэты"
+    },
+    {
+      "id": "acne-studios",
+      "name": "Acne Studios",
+      "section": "clothing",
+      "country": "Швеция · Стокгольм",
+      "tagline": "Скандинавский шик, мягкий трикотаж и аксессуары"
+    },
+    {
+      "id": "byredo",
+      "name": "Byredo",
+      "section": "cosmetics",
+      "country": "Швеция / Франция",
+      "tagline": "Нишевые ароматы и минималистичная бьюти-эстетика"
+    },
+    {
+      "id": "augustinus-bader",
+      "name": "Augustinus Bader",
+      "section": "cosmetics",
+      "country": "Германия · Мюнхен",
+      "tagline": "Высокотехнологичный уход с комплексом TFC8®"
+    },
+    {
+      "id": "sisley",
+      "name": "Sisley Paris",
+      "section": "cosmetics",
+      "country": "Франция · Париж",
+      "tagline": "Фитокосметология и сатиновая декоративная косметика"
+    },
+    {
+      "id": "diptyque",
+      "name": "Diptyque",
+      "section": "cosmetics",
+      "country": "Франция · Париж",
+      "tagline": "Парфюмерные шедевры и свечи с бульвара Сен-Жермен"
+    }
+  ],
+  "products": [
+    {
+      "id": "prod-toteme-coat",
+      "section": "clothing",
+      "brandId": "toteme",
+      "name": "Двубортное пальто из шерсти и кашемира",
+      "priceEur": 890,
+      "origin": "Стокгольм",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/images/prod-coat.jpg",
+      "sourceUrl": "https://toteme.com",
+      "description": "Фирменный расслабленный силуэт из мягкой смесовой шерсти двойного переплетения с добавлением кашемира. Идеальная посадка по плечам, ручная обработка швов."
+    },
+    {
+      "id": "prod-jacquemus-bag",
+      "section": "clothing",
+      "brandId": "jacquemus",
+      "name": "Сумка Le Bambino Long Dusty Rose",
+      "priceEur": 720,
+      "origin": "Париж",
+      "availability": "in_stock",
+      "sizes": [
+        "One Size"
+      ],
+      "image": "assets/images/prod-bag.jpg",
+      "sourceUrl": "https://www.jacquemus.com",
+      "description": "Культовая удлинённая модель из гладкой итальянской телячьей кожи нежного пудрово-розового оттенка с магнитным клапаном и золотистой фурнитурой."
+    },
+    {
+      "id": "prod-maxmara-dress",
+      "section": "clothing",
+      "brandId": "max-mara",
+      "name": "Шёлковое платье миди Champagne Silk",
+      "priceEur": 640,
+      "origin": "Милан",
+      "availability": "preorder",
+      "sizes": [
+        "IT 38",
+        "IT 40",
+        "IT 42",
+        "IT 44"
+      ],
+      "image": "assets/images/prod-dress.jpg",
+      "sourceUrl": "https://www.maxmara.com",
+      "description": "Струящееся платье миди из 100% натурального шёлка атласного переплетения в оттенке розового шампанского. Мягкая драпировка подчёркивает силуэт."
+    },
+    {
+      "id": "prod-acne-knit",
+      "section": "clothing",
+      "brandId": "acne-studios",
+      "name": "Кашемировый свитер Oversize Blush",
+      "priceEur": 430,
+      "origin": "Стокгольм",
+      "availability": "in_stock",
+      "sizes": [
+        "XXS/XS",
+        "S/M",
+        "M/L"
+      ],
+      "image": "assets/images/hero-clothing.jpg",
+      "sourceUrl": "https://www.acnestudios.com",
+      "description": "Невесомый объёмный джемпер из вычесанного мохера и кашемира. Выкупается напрямую во флагманском бутике в Стокгольме с полным комплектом упаковки."
+    },
+    {
+      "id": "prod-byredo-parfum",
+      "section": "cosmetics",
+      "brandId": "byredo",
+      "name": "Парфюмерная вода Rose of No Man's Land",
+      "priceEur": 240,
+      "origin": "Париж",
+      "availability": "in_stock",
+      "sizes": [
+        "50 ml",
+        "100 ml"
+      ],
+      "image": "assets/images/prod-perfume.jpg",
+      "sourceUrl": "https://www.byredo.com",
+      "description": "Утончённая композиция с нотами турецкой розы, розового перца, малинового цвета и белого янтаря. Оригинальный флакон из парижского бутика."
+    },
+    {
+      "id": "prod-bader-cream",
+      "section": "cosmetics",
+      "brandId": "augustinus-bader",
+      "name": "Крем The Rich Cream TFC8®",
+      "priceEur": 265,
+      "origin": "Мюнхен",
+      "availability": "in_stock",
+      "sizes": [
+        "30 ml",
+        "50 ml"
+      ],
+      "image": "assets/images/prod-cream.jpg",
+      "sourceUrl": "https://augustinusbader.com",
+      "description": "Легендарный интенсивный восстанавливающий крем с запатентованным комплексом TFC8®. Глубоко питает, выравнивает тон и возвращает коже сияние."
+    },
+    {
+      "id": "prod-sisley-lipstick",
+      "section": "cosmetics",
+      "brandId": "sisley",
+      "name": "Увлажняющая помада Le Phyto Rouge",
+      "priceEur": 52,
+      "origin": "Париж",
+      "availability": "in_stock",
+      "sizes": [
+        "12 Rose Bali",
+        "20 Rose Portofino",
+        "15 Beige"
+      ],
+      "image": "assets/images/prod-lipstick.jpg",
+      "sourceUrl": "https://www.sisley-paris.com",
+      "description": "Сатиновая помада с гиалуроновыми микросферами и растительными маслами. Дарит губам бархатный цвет и комфорт ухода в течение всего дня."
+    },
+    {
+      "id": "prod-diptyque-set",
+      "section": "cosmetics",
+      "brandId": "diptyque",
+      "name": "Ароматический дуэт Eau Rose & Свеча Roses",
+      "priceEur": 195,
+      "origin": "Париж",
+      "availability": "preorder",
+      "sizes": [
+        "Set 75 ml + 190 g"
+      ],
+      "image": "assets/images/hero-cosmetics.jpg",
+      "sourceUrl": "https://www.diptyqueparis.com",
+      "description": "Подарочный сет из бутика на бульваре Сен-Жермен: свежая цветочная композиция дамасской розы и личи в сочетании с культовой парфюмированной свечой."
+    }
+  ]
+}

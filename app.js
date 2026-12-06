@@ -1,0 +1,719 @@
+(() => {
+  const LOCAL_STORAGE_CATALOG_KEY = "buy_culture_catalog_override_v3";
+  const LOCAL_STORAGE_CART_KEY = "buy_culture_buyer_cart_v3";
+
+  const state = {
+    catalog: null,
+    serverOnline: false,
+    activeSection: "home", // 'home' | 'clothing' | 'cosmetics'
+    activeBrandId: "all",
+    search: "",
+    availability: "all",
+    sort: "default",
+    cart: loadCart(),
+  };
+
+  function loadCart() {
+    try {
+      const raw = localStorage.getItem(LOCAL_STORAGE_CART_KEY);
+      return raw ? JSON.parse(raw) : [];
+    } catch {
+      return [];
+    }
+  }
+
+  function saveCart() {
+    try {
+      localStorage.setItem(LOCAL_STORAGE_CART_KEY, JSON.stringify(state.cart));
+    } catch {
+      // Ignore storage quota issues
+    }
+  }
+
+  function escapeHtml(str) {
+    return String(str ?? "")
+      .replace(/&/g, "&amp;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;")
+      .replace(/'/g, "&#39;");
+  }
+
+  function formatEur(val) {
+    const num = Number(val) || 0;
+    return `€ ${num.toLocaleString("ru-RU", { maximumFractionDigits: 2 })}`;
+  }
+
+  function computeRubPrice(eur) {
+    const s = state.catalog?.settings || {};
+    const rate = Number(s.eurToRub) || 100;
+    const fee = Number(s.buyerFeePercent) || 0;
+    const total = (Number(eur) || 0) * rate * (1 + fee / 100);
+    return Math.round(total / 10) * 10;
+  }
+
+  function formatRub(val) {
+    return `${(Number(val) || 0).toLocaleString("ru-RU")} ₽`;
+  }
+
+  let toastTimer = null;
+  function showToast(message) {
+    const el = document.getElementById("toast");
+    if (!el) return;
+    el.textContent = message;
+    el.classList.remove("hidden");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => el.classList.add("hidden"), 3000);
+  }
+
+  async function initCatalog() {
+    try {
+      const healthRes = await fetch("/api/health", { cache: "no-store" });
+      if (healthRes.ok) {
+        state.serverOnline = true;
+        const catRes = await fetch("/api/catalog", { cache: "no-store" });
+        if (catRes.ok) {
+          state.catalog = await catRes.json();
+        }
+      }
+    } catch {
+      state.serverOnline = false;
+    }
+
+    if (!state.catalog) {
+      const localOverride = localStorage.getItem(LOCAL_STORAGE_CATALOG_KEY);
+      if (localOverride) {
+        try {
+          state.catalog = JSON.parse(localOverride);
+        } catch {
+          state.catalog = null;
+        }
+      }
+    }
+
+    if (!state.catalog) {
+      const res = await fetch("data/catalog.json", { cache: "no-store" });
+      state.catalog = await res.json();
+    }
+
+    applyHashState();
+    renderAll();
+    updateServerStatusBadge();
+  }
+
+  async function saveCatalog(nextCatalog) {
+    state.catalog = nextCatalog;
+    if (state.serverOnline) {
+      const res = await fetch("/api/catalog", {
+        method: "PUT",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(nextCatalog),
+      });
+      if (!res.ok) {
+        throw new Error("Не удалось сохранить изменения на сервере");
+      }
+    } else {
+      localStorage.setItem(LOCAL_STORAGE_CATALOG_KEY, JSON.stringify(nextCatalog));
+    }
+    renderAll();
+  }
+
+  function updateServerStatusBadge() {
+    const pill = document.getElementById("server-status-pill");
+    if (!pill) return;
+    if (state.serverOnline) {
+      pill.textContent = "Сервер активен · автосохранение в catalog.json";
+    } else {
+      pill.textContent = "Статичный режим · сохранение в браузере + экспорт JSON";
+    }
+  }
+
+  function applyHashState() {
+    const h = window.location.hash.replace("#", "").trim();
+    if (h === "clothing" || h === "cosmetics") {
+      state.activeSection = h;
+    } else {
+      state.activeSection = "home";
+    }
+  }
+
+  function selectSection(section, scrollTop = true) {
+    state.activeSection = section;
+    state.activeBrandId = "all";
+    const targetHash = section === "home" ? "#home" : `#${section}`;
+    if (window.location.hash !== targetHash) {
+      history.pushState(null, "", targetHash);
+    }
+    renderAll();
+    if (scrollTop) {
+      window.scrollTo({ top: 0, behavior: "instant" });
+    }
+  }
+
+  function renderSettingsAndHero() {
+    const s = state.catalog.settings || {};
+    const products = state.catalog.products || [];
+    const clothingCount = products.filter((p) => p.section === "clothing").length;
+    const cosmeticsCount = products.filter((p) => p.section === "cosmetics").length;
+
+    document.title = `${s.siteName || "BUY CULTURE"} — Европа для байеров`;
+    document.getElementById("site-name").textContent = s.siteName || "BUY CULTURE";
+    document.getElementById("footer-brand").textContent = s.siteName || "BUY CULTURE";
+    document.getElementById("site-tagline").textContent = s.tagline || "";
+    document.getElementById("announcement-text").textContent = s.deliveryNote || "";
+    document.getElementById("eur-rate-pill").textContent =
+      `1 € = ${s.eurToRub || 100} ₽ · комиссия ${s.buyerFeePercent ?? 10}%`;
+
+    document.getElementById("hero-eyebrow").textContent = s.heroEyebrow || "";
+    document.getElementById("hero-title").textContent = s.heroTitle || "";
+    document.getElementById("hero-subtitle").textContent = s.heroSubtitle || "";
+
+    const backdropEl = document.querySelector(".hero-brand-backdrop");
+    if (backdropEl) backdropEl.textContent = s.siteName || "BUY CULTURE";
+
+    document.getElementById("label-clothing-title").textContent = s.clothingButtonTitle || "Одежда";
+    document.getElementById("label-clothing-sub").textContent = s.clothingButtonSubtitle || "";
+    document.getElementById("hero-img-clothing").src =
+      s.clothingButtonImage || "assets/images/hero-clothing.jpg";
+
+    document.getElementById("label-cosmetics-title").textContent = s.cosmeticsButtonTitle || "Косметика";
+    document.getElementById("label-cosmetics-sub").textContent = s.cosmeticsButtonSubtitle || "";
+    document.getElementById("hero-img-cosmetics").src =
+      s.cosmeticsButtonImage || "assets/images/hero-cosmetics.jpg";
+
+    document.getElementById("count-clothing-badge").textContent = `${clothingCount} позиций`;
+    document.getElementById("count-cosmetics-badge").textContent = `${cosmeticsCount} позиций`;
+    document.getElementById("tab-count-clothing").textContent = clothingCount;
+    document.getElementById("tab-count-cosmetics").textContent = cosmeticsCount;
+
+    const isHome = state.activeSection === "home";
+    document.getElementById("home-view").classList.toggle("hidden", !isHome);
+    document.getElementById("catalog-view").classList.toggle("hidden", isHome);
+
+    const pageTitleEl = document.getElementById("catalog-page-title");
+    if (pageTitleEl) {
+      pageTitleEl.textContent =
+        state.activeSection === "cosmetics"
+          ? s.cosmeticsButtonTitle || "КОСМЕТИКА"
+          : s.clothingButtonTitle || "ОДЕЖДА";
+    }
+
+    document.querySelectorAll("[data-nav]").forEach((el) => {
+      el.classList.toggle("active", el.dataset.nav === state.activeSection);
+    });
+    document.querySelectorAll("[data-tab]").forEach((el) => {
+      el.classList.toggle("active", el.dataset.tab === state.activeSection);
+    });
+  }
+
+  function getBrandsForCurrentSection() {
+    const brands = state.catalog.brands || [];
+    if (state.activeSection !== "clothing" && state.activeSection !== "cosmetics") return brands;
+    return brands.filter((b) => b.section === state.activeSection);
+  }
+
+  function renderBrands() {
+    const brands = getBrandsForCurrentSection();
+    const products = state.catalog.products || [];
+    const strip = document.getElementById("brands-strip");
+    const heading = document.getElementById("brands-heading");
+    const resetBtn = document.getElementById("reset-brand-btn");
+    const banner = document.getElementById("active-brand-banner");
+
+    if (state.activeSection === "clothing") {
+      heading.textContent = "Бренды · Одежда";
+    } else if (state.activeSection === "cosmetics") {
+      heading.textContent = "Бренды · Косметика";
+    } else {
+      heading.textContent = "Бренды";
+    }
+
+    resetBtn.classList.toggle("hidden", state.activeBrandId === "all");
+
+    strip.innerHTML = brands
+      .map((brand) => {
+        const count = products.filter(
+          (p) =>
+            p.brandId === brand.id &&
+            (state.activeSection === "home" || p.section === state.activeSection)
+        ).length;
+        const isActive = state.activeBrandId === brand.id;
+        return `
+          <button type="button" class="brand-pill-card ${isActive ? "active" : ""}" data-brand-id="${escapeHtml(brand.id)}">
+            <div class="brand-card-top">
+              <span class="brand-card-name">${escapeHtml(brand.name)}</span>
+              <span class="brand-card-count">${count}</span>
+            </div>
+            <span class="brand-card-country">${escapeHtml(brand.country || "Европа")}</span>
+            <span class="brand-card-tagline">${escapeHtml(brand.tagline || "")}</span>
+          </button>
+        `;
+      })
+      .join("");
+
+    strip.querySelectorAll("[data-brand-id]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const id = btn.dataset.brandId;
+        state.activeBrandId = state.activeBrandId === id ? "all" : id;
+        renderBrands();
+        renderProducts();
+      });
+    });
+
+    if (state.activeBrandId !== "all") {
+      const selected = (state.catalog.brands || []).find((b) => b.id === state.activeBrandId);
+      if (selected) {
+        banner.classList.remove("hidden");
+        banner.innerHTML = `
+          <div>
+            <span class="eyebrow-sm">${escapeHtml(selected.country || "Европейский бренд")}</span>
+            <strong style="font-family: var(--font-main); font-size: 20px; font-weight: 600;">${escapeHtml(selected.name)}</strong>
+            <span style="color: var(--espresso-soft); margin-left: 10px; font-size: 13px;">${escapeHtml(selected.tagline || "")}</span>
+          </div>
+          <button type="button" class="btn-outline" id="banner-clear-brand">Все бренды раздела</button>
+        `;
+        document.getElementById("banner-clear-brand")?.addEventListener("click", () => {
+          state.activeBrandId = "all";
+          renderBrands();
+          renderProducts();
+        });
+      } else {
+        banner.classList.add("hidden");
+      }
+    } else {
+      banner.classList.add("hidden");
+    }
+  }
+
+  function getFilteredProducts() {
+    const brandsById = Object.fromEntries((state.catalog.brands || []).map((b) => [b.id, b]));
+    let list = [...(state.catalog.products || [])];
+
+    if (state.activeSection === "clothing" || state.activeSection === "cosmetics") {
+      list = list.filter((p) => p.section === state.activeSection);
+    }
+    if (state.activeBrandId !== "all") {
+      list = list.filter((p) => p.brandId === state.activeBrandId);
+    }
+    if (state.availability !== "all") {
+      list = list.filter((p) => p.availability === state.availability);
+    }
+    if (state.search.trim()) {
+      const q = state.search.trim().toLowerCase();
+      list = list.filter((p) => {
+        const brandName = (brandsById[p.brandId]?.name || "").toLowerCase();
+        return (
+          (p.name || "").toLowerCase().includes(q) ||
+          (p.description || "").toLowerCase().includes(q) ||
+          (p.origin || "").toLowerCase().includes(q) ||
+          brandName.includes(q)
+        );
+      });
+    }
+
+    if (state.sort === "price_asc") {
+      list.sort((a, b) => (Number(a.priceEur) || 0) - (Number(b.priceEur) || 0));
+    } else if (state.sort === "price_desc") {
+      list.sort((a, b) => (Number(b.priceEur) || 0) - (Number(a.priceEur) || 0));
+    }
+
+    return list;
+  }
+
+  function renderProducts() {
+    const grid = document.getElementById("products-grid");
+    const empty = document.getElementById("empty-state");
+    const brandsById = Object.fromEntries((state.catalog.brands || []).map((b) => [b.id, b]));
+    const items = getFilteredProducts();
+
+    if (!items.length) {
+      grid.innerHTML = "";
+      empty.classList.remove("hidden");
+      return;
+    }
+
+    empty.classList.add("hidden");
+    grid.innerHTML = items
+      .map((p) => {
+        const brandName = brandsById[p.brandId]?.name || "Европа";
+        const isPreorder = p.availability === "preorder";
+        const statusText = isPreorder ? "Под заказ" : "В наличии";
+        const sectionLabel = p.section === "clothing" ? "Одежда" : "Косметика";
+        const rubPrice = computeRubPrice(p.priceEur);
+        return `
+          <article class="product-card">
+            <div class="product-media" data-open-product="${escapeHtml(p.id)}">
+              <img src="${escapeHtml(p.image || "assets/images/prod-coat.jpg")}" alt="${escapeHtml(p.name)}" loading="lazy" />
+              <div class="product-badges">
+                <span class="badge-origin">${escapeHtml(p.origin || "Европа")}</span>
+                <span class="badge-status ${isPreorder ? "preorder" : ""}">${statusText}</span>
+              </div>
+            </div>
+            <div class="product-body">
+              <div class="product-brand-row">
+                <span class="product-brand">${escapeHtml(brandName)}</span>
+                <span class="product-section-chip">${sectionLabel}</span>
+              </div>
+              <h4 class="product-title" data-open-product="${escapeHtml(p.id)}">${escapeHtml(p.name)}</h4>
+              <div class="product-price-block">
+                <div>
+                  <div class="price-eur">${formatEur(p.priceEur)}</div>
+                  <div class="price-rub">~ ${formatRub(rubPrice)}</div>
+                </div>
+                <button type="button" class="btn-add-mini" data-quick-add="${escapeHtml(p.id)}" aria-label="Добавить в заявку" title="Добавить в заявку">
+                  +
+                </button>
+              </div>
+            </div>
+          </article>
+        `;
+      })
+      .join("");
+
+    grid.querySelectorAll("[data-open-product]").forEach((el) => {
+      el.addEventListener("click", () => openProductModal(el.dataset.openProduct));
+    });
+    grid.querySelectorAll("[data-quick-add]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const prod = (state.catalog.products || []).find((p) => p.id === btn.dataset.quickAdd);
+        if (!prod) return;
+        const defaultSize = Array.isArray(prod.sizes) && prod.sizes.length ? prod.sizes[0] : "Стандарт";
+        addToCart(prod.id, defaultSize);
+      });
+    });
+  }
+
+  function openProductModal(productId) {
+    const prod = (state.catalog.products || []).find((p) => p.id === productId);
+    if (!prod) return;
+    const brand = (state.catalog.brands || []).find((b) => b.id === prod.brandId);
+    const sizes = Array.isArray(prod.sizes) && prod.sizes.length ? prod.sizes : ["Стандарт"];
+    let selectedSize = sizes[0];
+    const rub = computeRubPrice(prod.priceEur);
+    const s = state.catalog.settings || {};
+
+    const body = document.getElementById("product-modal-body");
+    body.innerHTML = `
+      <div class="product-modal-media">
+        <img src="${escapeHtml(prod.image)}" alt="${escapeHtml(prod.name)}" />
+      </div>
+      <div class="product-modal-info">
+        <span class="eyebrow-sm">${escapeHtml(brand?.name || "Европейский бренд")} · ${escapeHtml(prod.origin || "Европа")}</span>
+        <h2 style="margin: 0; font-family: var(--font-main); font-size: 24px; font-weight: 600; letter-spacing: -0.02em; line-height: 1.2;">
+          ${escapeHtml(prod.name)}
+        </h2>
+        <div style="display: flex; align-items: baseline; gap: 14px; padding: 10px 0; border-top: 1px solid var(--hairline); border-bottom: 1px solid var(--hairline);">
+          <span style="font-size: 24px; font-weight: 600;">${formatEur(prod.priceEur)}</span>
+          <span style="font-size: 14px; color: var(--espresso-soft);">≈ ${formatRub(rub)} (курс ${s.eurToRub || 100} ₽ + ${s.buyerFeePercent ?? 10}% байер)</span>
+        </div>
+        <p style="margin: 0; font-size: 14px; color: var(--espresso-soft); line-height: 1.6;">
+          ${escapeHtml(prod.description || "Оригинальный товар из официального европейского бутика.")}
+        </p>
+        <div>
+          <span class="eyebrow-sm" style="margin-bottom: 8px;">Вариант / размер / объём</span>
+          <div class="size-chips" id="modal-size-chips">
+            ${sizes
+              .map(
+                (sz, idx) =>
+                  `<button type="button" class="size-chip ${idx === 0 ? "active" : ""}" data-size="${escapeHtml(sz)}">${escapeHtml(sz)}</button>`
+              )
+              .join("")}
+          </div>
+        </div>
+        <div style="margin-top: auto; display: flex; flex-wrap: wrap; gap: 10px; padding-top: 12px;">
+          <button type="button" class="btn-primary" id="modal-add-cart-btn" style="flex: 1;">
+            Добавить в заявку байеру
+          </button>
+          ${
+            prod.sourceUrl
+              ? `<a class="btn-outline" href="${escapeHtml(prod.sourceUrl)}" target="_blank" rel="noopener">Сайт бренда ↗</a>`
+              : ""
+          }
+        </div>
+      </div>
+    `;
+
+    body.querySelectorAll("[data-size]").forEach((chip) => {
+      chip.addEventListener("click", () => {
+        selectedSize = chip.dataset.size;
+        body.querySelectorAll("[data-size]").forEach((c) => c.classList.remove("active"));
+        chip.classList.add("active");
+      });
+    });
+
+    document.getElementById("modal-add-cart-btn")?.addEventListener("click", () => {
+      addToCart(prod.id, selectedSize);
+      document.getElementById("product-modal").classList.add("hidden");
+    });
+
+    document.getElementById("product-modal").classList.remove("hidden");
+  }
+
+  function addToCart(productId, size) {
+    const existing = state.cart.find((item) => item.productId === productId && item.size === size);
+    if (existing) {
+      existing.qty += 1;
+    } else {
+      state.cart.push({ productId, size, qty: 1 });
+    }
+    saveCart();
+    renderCart();
+    showToast("Позиция добавлена в заявку байеру");
+  }
+
+  function renderCart() {
+    const totalItems = state.cart.reduce((acc, item) => acc + item.qty, 0);
+    document.getElementById("cart-count").textContent = totalItems;
+
+    const listEl = document.getElementById("cart-items-list");
+    const productsById = Object.fromEntries((state.catalog?.products || []).map((p) => [p.id, p]));
+    const brandsById = Object.fromEntries((state.catalog?.brands || []).map((b) => [b.id, b]));
+    const s = state.catalog?.settings || {};
+
+    let totalEur = 0;
+    let totalRub = 0;
+
+    if (!state.cart.length) {
+      listEl.innerHTML = `<p style="color: var(--espresso-muted); text-align: center; margin-top: 40px;">Заявка пока пуста. Добавьте понравившиеся позиции из каталога.</p>`;
+    } else {
+      listEl.innerHTML = state.cart
+        .map((item, idx) => {
+          const prod = productsById[item.productId];
+          if (!prod) return "";
+          const brandName = brandsById[prod.brandId]?.name || "";
+          const lineEur = (Number(prod.priceEur) || 0) * item.qty;
+          const lineRub = computeRubPrice(prod.priceEur) * item.qty;
+          totalEur += lineEur;
+          totalRub += lineRub;
+          return `
+            <div class="cart-item">
+              <img src="${escapeHtml(prod.image)}" alt="${escapeHtml(prod.name)}" />
+              <div>
+                <div style="font-size: 11px; color: var(--espresso); text-transform: uppercase; letter-spacing: 0.08em;">${escapeHtml(brandName)}</div>
+                <div style="font-size: 14px; font-weight: 600; line-height: 1.25;">${escapeHtml(prod.name)}</div>
+                <div style="font-size: 12px; color: var(--espresso-muted); margin-top: 2px;">Вариант: ${escapeHtml(item.size)}</div>
+                <div class="cart-item-actions">
+                  <div class="qty-control">
+                    <button type="button" data-cart-dec="${idx}">−</button>
+                    <span>${item.qty}</span>
+                    <button type="button" data-cart-inc="${idx}">+</button>
+                  </div>
+                  <div style="text-align: right;">
+                    <div style="font-size: 13px; font-weight: 600;">${formatEur(lineEur)}</div>
+                    <div style="font-size: 11px; color: var(--espresso-muted);">${formatRub(lineRub)}</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          `;
+        })
+        .join("");
+    }
+
+    listEl.querySelectorAll("[data-cart-dec]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const i = Number(btn.dataset.cartDec);
+        if (state.cart[i].qty > 1) state.cart[i].qty -= 1;
+        else state.cart.splice(i, 1);
+        saveCart();
+        renderCart();
+      });
+    });
+
+    listEl.querySelectorAll("[data-cart-inc]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const i = Number(btn.dataset.cartInc);
+        state.cart[i].qty += 1;
+        saveCart();
+        renderCart();
+      });
+    });
+
+    document.getElementById("cart-total-eur").textContent = formatEur(totalEur);
+    document.getElementById("cart-fee-label").textContent =
+      `Итого с комиссией ${s.buyerFeePercent ?? 10}% (RUB):`;
+    document.getElementById("cart-total-rub").textContent = formatRub(totalRub);
+
+    const tgHandle = (s.telegramHandle || "buyculture_buyer").replace(/^@/, "");
+    const text = buildOrderSummaryText(totalEur, totalRub);
+    document.getElementById("send-telegram-btn").href =
+      `https://t.me/${encodeURIComponent(tgHandle)}?text=${encodeURIComponent(text)}`;
+  }
+
+  function buildOrderSummaryText(totalEur, totalRub) {
+    const productsById = Object.fromEntries((state.catalog?.products || []).map((p) => [p.id, p]));
+    const brandsById = Object.fromEntries((state.catalog?.brands || []).map((b) => [b.id, b]));
+    const note = (document.getElementById("cart-note")?.value || "").trim();
+    const lines = [`Здравствуйте! Заявка на выкуп из Европы (${state.catalog?.settings?.siteName || "BUY CULTURE"}):`, ""];
+    state.cart.forEach((item, idx) => {
+      const prod = productsById[item.productId];
+      if (!prod) return;
+      const brandName = brandsById[prod.brandId]?.name || "";
+      lines.push(
+        `${idx + 1}. ${brandName} — ${prod.name} (${item.size}) × ${item.qty} = ${formatEur(prod.priceEur * item.qty)}`
+      );
+    });
+    lines.push("", `Итого в бутиках: ${formatEur(totalEur)}`, `Ориентировочно в рублях: ${formatRub(totalRub)}`);
+    if (note) lines.push(`Комментарий: ${note}`);
+    return lines.join("\n");
+  }
+
+  function renderAll() {
+    if (!state.catalog) return;
+    renderSettingsAndHero();
+    renderBrands();
+    renderProducts();
+    renderCart();
+  }
+
+  async function uploadImageFile(file) {
+    const dataUrl = await new Promise((resolve, reject) => {
+      const reader = new FileReader();
+      reader.onload = () => resolve(reader.result);
+      reader.onerror = reject;
+      reader.readAsDataURL(file);
+    });
+    if (state.serverOnline) {
+      const res = await fetch("/api/upload-image", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ dataUrl }),
+      });
+      if (!res.ok) throw new Error("Не удалось загрузить файл");
+      const json = await res.json();
+      return json.path;
+    }
+    return dataUrl;
+  }
+
+  function bindUiEvents() {
+    document.querySelectorAll("[data-select-section]").forEach((btn) => {
+      btn.addEventListener("click", () => selectSection(btn.dataset.selectSection, true));
+    });
+
+    document.querySelectorAll("[data-nav]").forEach((btn) => {
+      btn.addEventListener("click", () => selectSection(btn.dataset.nav, true));
+    });
+
+    document.querySelectorAll("[data-tab]").forEach((btn) => {
+      btn.addEventListener("click", () => selectSection(btn.dataset.tab, false));
+    });
+
+    document.getElementById("back-to-home-btn")?.addEventListener("click", () => {
+      selectSection("home", true);
+    });
+
+    document.getElementById("site-logo-link")?.addEventListener("click", (e) => {
+      e.preventDefault();
+      selectSection("home", true);
+    });
+
+    window.addEventListener("hashchange", () => {
+      applyHashState();
+      renderAll();
+    });
+
+    document.getElementById("reset-brand-btn")?.addEventListener("click", () => {
+      state.activeBrandId = "all";
+      renderBrands();
+      renderProducts();
+    });
+
+    document.getElementById("filter-in-stock-btn")?.addEventListener("click", (e) => {
+      state.availability = state.availability === "in_stock" ? "all" : "in_stock";
+      e.currentTarget.classList.toggle("active", state.availability === "in_stock");
+      renderProducts();
+    });
+
+    document.getElementById("sort-price-btn")?.addEventListener("click", (e) => {
+      const order = ["default", "price_asc", "price_desc"];
+      const labels = {
+        default: "Цена: по умолчанию",
+        price_asc: "Цена: сначала дешевле",
+        price_desc: "Цена: сначала дороже",
+      };
+      const next = order[(order.indexOf(state.sort) + 1) % order.length];
+      state.sort = next;
+      e.currentTarget.textContent = labels[next];
+      e.currentTarget.classList.toggle("active", next !== "default");
+      renderProducts();
+    });
+
+    document.getElementById("clear-filters-btn")?.addEventListener("click", () => {
+      state.activeBrandId = "all";
+      state.search = "";
+      state.availability = "all";
+      state.sort = "default";
+      document.getElementById("filter-in-stock-btn")?.classList.remove("active");
+      const sortBtn = document.getElementById("sort-price-btn");
+      if (sortBtn) {
+        sortBtn.textContent = "Цена: по умолчанию";
+        sortBtn.classList.remove("active");
+      }
+      renderAll();
+    });
+
+    document.getElementById("close-product-modal")?.addEventListener("click", () => {
+      document.getElementById("product-modal").classList.add("hidden");
+    });
+
+    document.getElementById("product-modal")?.addEventListener("click", (e) => {
+      if (e.target.id === "product-modal") {
+        e.target.classList.add("hidden");
+      }
+    });
+
+    document.getElementById("open-cart-btn")?.addEventListener("click", () => {
+      document.getElementById("cart-drawer").classList.remove("hidden");
+    });
+
+    document.getElementById("close-cart-btn")?.addEventListener("click", () => {
+      document.getElementById("cart-drawer").classList.add("hidden");
+    });
+
+    document.getElementById("cart-drawer")?.addEventListener("click", (e) => {
+      if (e.target.id === "cart-drawer") {
+        e.target.classList.add("hidden");
+      }
+    });
+
+    document.getElementById("cart-note")?.addEventListener("input", () => renderCart());
+
+    document.getElementById("copy-order-btn")?.addEventListener("click", async () => {
+      const productsById = Object.fromEntries((state.catalog?.products || []).map((p) => [p.id, p]));
+      let totalEur = 0;
+      let totalRub = 0;
+      state.cart.forEach((item) => {
+        const p = productsById[item.productId];
+        if (!p) return;
+        totalEur += (Number(p.priceEur) || 0) * item.qty;
+        totalRub += computeRubPrice(p.priceEur) * item.qty;
+      });
+      const text = buildOrderSummaryText(totalEur, totalRub);
+      try {
+        await navigator.clipboard.writeText(text);
+        showToast("Текст заявки скопирован");
+      } catch {
+        showToast("Выделите и скопируйте текст вручную");
+      }
+    });
+  }
+
+  window.AppStore = {
+    state,
+    saveCatalog,
+    renderAll,
+    showToast,
+    formatEur,
+    computeRubPrice,
+    formatRub,
+    escapeHtml,
+    uploadImageFile,
+    LOCAL_STORAGE_CATALOG_KEY,
+  };
+
+  document.addEventListener("DOMContentLoaded", () => {
+    bindUiEvents();
+    initCatalog();
+  });
+})();
