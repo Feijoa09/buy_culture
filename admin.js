@@ -126,11 +126,11 @@
                   <div class="admin-row-card">
                     <img src="${escapeHtml(p.image || "assets/images/prod-coat.jpg")}" alt="" />
                     <div>
-                      <div style="font-size: 11px; color: var(--espresso); text-transform: uppercase;">
+                      <div style="font-size: 11px; color: var(--black); text-transform: uppercase;">
                         ${p.section === "clothing" ? "Одежда" : "Косметика"} · ${escapeHtml(brand?.name || p.brandId)}
                       </div>
                       <div style="font-weight: 600; font-size: 14px;">${escapeHtml(p.name)}</div>
-                      <div style="font-size: 12px; color: var(--espresso-muted);">${formatEur(p.priceEur)} · ${escapeHtml(p.origin || "Европа")}</div>
+                      <div style="font-size: 12px; color: var(--black-muted);">${formatEur(p.priceEur)} · ${escapeHtml(p.origin || "Европа")}</div>
                     </div>
                     <div class="admin-row-actions">
                       <button type="button" class="btn-outline" style="padding: 6px 12px; font-size: 12px;" data-edit-prod="${escapeHtml(p.id)}">Изм.</button>
@@ -229,13 +229,13 @@
     container.innerHTML = `
       <div class="admin-panel" style="max-width: 820px;">
         <h3>Импорт товара с европейского сайта</h3>
-        <p style="font-size: 13px; color: var(--espresso-soft); margin-top: 0;">
+        <p style="font-size: 13px; color: var(--black-soft); margin-top: 0;">
           Вставьте ссылку на карточку товара (например, с сайта бренда или европейского бутика).
           Система автоматически считает название, цену, описание и скачает фотографию к вам на сайт.
         </p>
         ${
           !serverOnline
-            ? `<div style="padding: 12px 14px; background: var(--cream); border: 1px solid var(--espresso); font-size: 13px; margin-bottom: 14px;">
+            ? `<div style="padding: 12px 14px; background: var(--off-white); border: 1px solid var(--black); font-size: 13px; margin-bottom: 14px;">
                 Для автоматического скачивания страниц с других сайтов запустите локальный сервер командой:
                 <code>python3 server.py</code> (из папки проекта).
               </div>`
@@ -253,7 +253,7 @@
                 <form id="save-imported-form" class="form-grid" style="margin-top: 18px; padding-top: 18px; border-top: 1px solid var(--hairline);">
                   <div class="form-field full" style="display: flex; flex-direction: row; gap: 14px; align-items: center;">
                     <img src="${escapeHtml(importedDraft.image || "assets/images/prod-coat.jpg")}" alt="" style="width: 84px; height: 105px; object-fit: cover; border-radius: 12px; border: none;" />
-                    <div style="font-size: 12px; color: var(--espresso-soft);">
+                    <div style="font-size: 12px; color: var(--black-soft);">
                       <strong>Распознанный бренд:</strong> ${escapeHtml(importedDraft.brandName || "Не указан")}<br />
                       <strong>Валюта источника:</strong> ${escapeHtml(importedDraft.currency || "EUR")}<br />
                       <strong>Фото:</strong> ${escapeHtml(importedDraft.image || "Не найдено")}
@@ -303,7 +303,7 @@
                   </div>
                 </form>
               `
-              : `<p style="font-size: 13px; color: var(--espresso-muted);">Также вы всегда можете просто прислать мне ссылки прямо в чат — я сам соберу товары, цены и фото и добавлю их на сайт.</p>`
+              : `<p style="font-size: 13px; color: var(--black-muted);">Также вы всегда можете просто прислать мне ссылки прямо в чат — я сам соберу товары, цены и фото и добавлю их на сайт.</p>`
           }
         </div>
       </div>
@@ -427,11 +427,11 @@
                 (b) => `
                   <div class="admin-row-card" style="grid-template-columns: 1fr auto;">
                     <div>
-                      <div style="font-size: 11px; color: var(--espresso); text-transform: uppercase;">
+                      <div style="font-size: 11px; color: var(--black); text-transform: uppercase;">
                         ${b.section === "clothing" ? "Одежда" : "Косметика"} · ${escapeHtml(b.country || "Европа")}
                       </div>
                       <div style="font-family: var(--font-main); font-size: 16px; font-weight: 600;">${escapeHtml(b.name)}</div>
-                      <div style="font-size: 12px; color: var(--espresso-muted);">${escapeHtml(b.tagline || "")}</div>
+                      <div style="font-size: 12px; color: var(--black-muted);">${escapeHtml(b.tagline || "")}</div>
                     </div>
                     <div class="admin-row-actions">
                       <button type="button" class="btn-outline" style="padding: 6px 12px; font-size: 12px;" data-edit-brand="${escapeHtml(b.id)}">Изм.</button>

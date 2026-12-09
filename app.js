@@ -268,7 +268,7 @@
           <div>
             <span class="eyebrow-sm">${escapeHtml(selected.country || "Европейский бренд")}</span>
             <strong style="font-family: var(--font-main); font-size: 20px; font-weight: 600;">${escapeHtml(selected.name)}</strong>
-            <span style="color: var(--espresso-soft); margin-left: 10px; font-size: 13px;">${escapeHtml(selected.tagline || "")}</span>
+            <span style="color: var(--black-soft); margin-left: 10px; font-size: 13px;">${escapeHtml(selected.tagline || "")}</span>
           </div>
           <button type="button" class="btn-outline" id="banner-clear-brand">Все бренды раздела</button>
         `;
@@ -404,9 +404,9 @@
         </h2>
         <div style="display: flex; align-items: baseline; gap: 14px; padding: 10px 0; border-top: 1px solid var(--hairline); border-bottom: 1px solid var(--hairline);">
           <span style="font-size: 24px; font-weight: 600;">${formatEur(prod.priceEur)}</span>
-          <span style="font-size: 14px; color: var(--espresso-soft);">≈ ${formatRub(rub)} (курс ${s.eurToRub || 100} ₽ + ${s.buyerFeePercent ?? 10}% байер)</span>
+          <span style="font-size: 14px; color: var(--black-soft);">≈ ${formatRub(rub)} (курс ${s.eurToRub || 100} ₽ + ${s.buyerFeePercent ?? 10}% байер)</span>
         </div>
-        <p style="margin: 0; font-size: 14px; color: var(--espresso-soft); line-height: 1.6;">
+        <p style="margin: 0; font-size: 14px; color: var(--black-soft); line-height: 1.6;">
           ${escapeHtml(prod.description || "Оригинальный товар из официального европейского бутика.")}
         </p>
         <div>
@@ -474,7 +474,7 @@
     let totalRub = 0;
 
     if (!state.cart.length) {
-      listEl.innerHTML = `<p style="color: var(--espresso-muted); text-align: center; margin-top: 40px;">Заявка пока пуста. Добавьте понравившиеся позиции из каталога.</p>`;
+      listEl.innerHTML = `<p style="color: var(--black-muted); text-align: center; margin-top: 40px;">Заявка пока пуста. Добавьте понравившиеся позиции из каталога.</p>`;
     } else {
       listEl.innerHTML = state.cart
         .map((item, idx) => {
@@ -489,9 +489,9 @@
             <div class="cart-item">
               <img src="${escapeHtml(prod.image)}" alt="${escapeHtml(prod.name)}" />
               <div>
-                <div style="font-size: 11px; color: var(--espresso); text-transform: uppercase; letter-spacing: 0.08em;">${escapeHtml(brandName)}</div>
+                <div style="font-size: 11px; color: var(--black); text-transform: uppercase; letter-spacing: 0.08em;">${escapeHtml(brandName)}</div>
                 <div style="font-size: 14px; font-weight: 600; line-height: 1.25;">${escapeHtml(prod.name)}</div>
-                <div style="font-size: 12px; color: var(--espresso-muted); margin-top: 2px;">Вариант: ${escapeHtml(item.size)}</div>
+                <div style="font-size: 12px; color: var(--black-muted); margin-top: 2px;">Вариант: ${escapeHtml(item.size)}</div>
                 <div class="cart-item-actions">
                   <div class="qty-control">
                     <button type="button" data-cart-dec="${idx}">−</button>
@@ -500,7 +500,7 @@
                   </div>
                   <div style="text-align: right;">
                     <div style="font-size: 13px; font-weight: 600;">${formatEur(lineEur)}</div>
-                    <div style="font-size: 11px; color: var(--espresso-muted);">${formatRub(lineRub)}</div>
+                    <div style="font-size: 11px; color: var(--black-muted);">${formatRub(lineRub)}</div>
                   </div>
                 </div>
               </div>
