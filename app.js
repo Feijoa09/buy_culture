@@ -1,6 +1,6 @@
 (() => {
-  const LOCAL_STORAGE_CATALOG_KEY = "buy_culture_catalog_override_v3";
-  const LOCAL_STORAGE_CART_KEY = "buy_culture_buyer_cart_v3";
+  const LOCAL_STORAGE_CATALOG_KEY = "bc_zine_v4";
+  const LOCAL_STORAGE_CART_KEY = "bc_zine_cart_v4";
 
   const state = {
     catalog: null,
@@ -156,20 +156,25 @@
     const clothingCount = products.filter((p) => p.section === "clothing").length;
     const cosmeticsCount = products.filter((p) => p.section === "cosmetics").length;
 
-    document.title = `${s.siteName || "BUY CULTURE"} — Европа для байеров`;
-    document.getElementById("site-name").textContent = s.siteName || "BUY CULTURE";
+    document.title = `${s.siteName || "BUY CULTURE"}`;
+    const siteNameEl = document.getElementById("site-name");
+    if (siteNameEl) {
+      const name = (s.siteName || "BUY CULTURE").trim();
+      siteNameEl.innerHTML = name === "BUY CULTURE" ? "BUY<br />CULTURE" : escapeHtml(name);
+    }
     document.getElementById("footer-brand").textContent = s.siteName || "BUY CULTURE";
     document.getElementById("site-tagline").textContent = s.tagline || "";
     document.getElementById("announcement-text").textContent = s.deliveryNote || "";
     document.getElementById("eur-rate-pill").textContent =
-      `1 € = ${s.eurToRub || 100} ₽ · комиссия ${s.buyerFeePercent ?? 10}%`;
+      `1 € = ${s.eurToRub || 100} ₽`;
 
-    document.getElementById("hero-eyebrow").textContent = s.heroEyebrow || "";
-    document.getElementById("hero-title").textContent = s.heroTitle || "";
-    document.getElementById("hero-subtitle").textContent = s.heroSubtitle || "";
-
-    const backdropEl = document.querySelector(".hero-brand-backdrop");
-    if (backdropEl) backdropEl.textContent = s.siteName || "BUY CULTURE";
+    const setIf = (id, val) => {
+      const el = document.getElementById(id);
+      if (el) el.textContent = val;
+    };
+    setIf("hero-eyebrow", s.heroEyebrow || "");
+    setIf("hero-title", s.heroTitle || "");
+    setIf("hero-subtitle", s.heroSubtitle || "");
 
     document.getElementById("label-clothing-title").textContent = s.clothingButtonTitle || "Одежда";
     document.getElementById("label-clothing-sub").textContent = s.clothingButtonSubtitle || "";

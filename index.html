@@ -3,96 +3,62 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>BUY CULTURE — Европа для байеров</title>
+  <title>BUY CULTURE</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
-    href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&family=Manrope:wght@400;500;600;700;800&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@800;900&family=Manrope:wght@400;500;600;700;800&display=swap"
     rel="stylesheet"
   />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <!-- Minimalist Magazine Top Bar (Dazed / Gabbriette) -->
-  <header class="site-header">
-    <div class="container header-inner">
-      <nav class="header-nav" aria-label="Разделы">
-        <button class="nav-link active" data-nav="home">Главная</button>
-        <button class="nav-link" data-nav="clothing">Одежда</button>
-        <button class="nav-link" data-nav="cosmetics">Косметика</button>
-      </nav>
-
-      <a href="#home" class="brand-wordmark" id="site-logo-link">
-        <span class="brand-name" id="site-name">BUY CULTURE</span>
-      </a>
-
-      <div class="header-actions">
-        <button class="nav-link" id="open-admin-btn">Редактор</button>
-        <button class="btn-cart" id="open-cart-btn">
-          <span>Заявка</span>
-          <span class="cart-badge" id="cart-count">0</span>
+  <!-- Dazed Red Glow Top Masthead -->
+  <header class="zine-header">
+    <div class="zine-red-bar">
+      <div class="container zine-top-row">
+        <button type="button" class="zine-menu-word" data-nav="home" id="site-logo-link">
+          menu
         </button>
+        <div class="zine-top-links">
+          <button type="button" class="top-link active" data-nav="home">ГЛАВНАЯ</button>
+          <button type="button" class="top-link" data-nav="clothing">ОДЕЖДА</button>
+          <button type="button" class="top-link" data-nav="cosmetics">КОСМЕТИКА</button>
+          <button type="button" class="top-link" id="open-admin-btn">РЕДАКТОР</button>
+          <button type="button" class="top-link top-link--cart" id="open-cart-btn">
+            ЗАЯВКА (<span id="cart-count">0</span>)
+          </button>
+        </div>
       </div>
+    </div>
+
+    <div class="container zine-substrip">
+      <span id="site-tagline">PARIS · MILAN · STOCKHOLM</span>
+      <span id="announcement-text">ДОСТАВКА 7–14 ДНЕЙ</span>
+      <span id="eur-rate-pill">1 € = 103.5 ₽</span>
     </div>
   </header>
 
   <main id="top">
-    <!-- PAGE 1: Gabbriette x Dazed Magazine Concept -->
+    <!-- PAGE 1: Pure Dazed x Gabbriette Editorial Magazine -->
     <section class="home-view" id="home-view">
-      <!-- Top Dazed-style Split Masthead: Full-Bleed Photo + Giant Condensed Title -->
       <div class="container">
-        <div class="masthead-grid">
-          <div class="masthead-photo">
-            <img src="assets/images/prod-coat.jpg" alt="European Fashion Select" loading="eager" />
-            <div class="masthead-photo-label">
-              <span class="pink-display-sm" id="hero-eyebrow">ЕВРОПА · СЕЛЕКТ ДЛЯ БАЙЕРОВ</span>
-              <span class="micro-line" id="site-tagline">PARIS · MILAN · STOCKHOLM</span>
-            </div>
+        <!-- Dazed Split Masthead: [ Photo ] [ BUY CULTURE ] -->
+        <div class="dazed-hero">
+          <div class="dazed-hero-photo">
+            <img src="assets/images/prod-coat.jpg" alt="BUY CULTURE" loading="eager" />
           </div>
-
-          <div class="masthead-type">
-            <div class="masthead-meta-row">
-              <span id="announcement-text">ДОСТАВКА 7–14 ДНЕЙ</span>
-              <span id="eur-rate-pill">1 € = 103.5 ₽</span>
-            </div>
-            <div class="masthead-giant-title" aria-hidden="true">BUY<br />CULTURE</div>
-            <div class="masthead-bottom">
-              <h1 class="hero-title" id="hero-title">ОДЕЖДА И КОСМЕТИКА</h1>
-              <p class="hero-subtitle" id="hero-subtitle">
-                Прямой выкуп оригиналов из бутиков Европы с чеками и быстрой авиадоставкой.
-              </p>
-            </div>
-          </div>
+          <div class="dazed-hero-wordmark" id="site-name">BUY<br />CULTURE</div>
         </div>
 
-        <!-- SECTION 01: ОДЕЖДА (Asymmetric Gabbriette "HELLO PEOPLE / ABOUT ME" Collage) -->
-        <div class="zine-split-block zine-split-block--clothing">
-          <div class="zine-copy-col">
-            <div class="zine-index">01 / FASHION</div>
-            <h2 class="zine-pink-heading" id="label-clothing-title">ОДЕЖДА</h2>
-            <p class="zine-bold-lead" id="label-clothing-sub">
-              TOTÊME, JACQUEMUS, MAX MARA, ACNE STUDIOS — ПРЯМОЙ ВЫКУП В ПАРИЖЕ, МИЛАНЕ И СТОКГОЛЬМЕ.
-            </p>
-            <div class="zine-meta-row">
-              <span class="zine-count" id="count-clothing-badge">4 ПОЗИЦИИ</span>
-              <button
-                type="button"
-                class="zine-read-more"
-                id="hero-btn-clothing"
-                data-select-section="clothing"
-              >
-                О Т К Р Ы Т Ь &nbsp; О Д Е Ж Д У &nbsp; →
-              </button>
+        <!-- Block 1: ОДЕЖДА (Dazed Asymmetric Collage + Red X + R E A D M O R E) -->
+        <article class="dazed-feature">
+          <div class="dazed-collage-pair" data-select-section="clothing" role="button" tabindex="0">
+            <span class="red-cross red-cross--top" aria-hidden="true">✕</span>
+            <div class="collage-small">
+              <img src="assets/images/prod-bag.jpg" alt="Аксессуары из Парижа" loading="eager" />
             </div>
-          </div>
-
-          <button
-            type="button"
-            class="zine-collage-btn"
-            data-select-section="clothing"
-            aria-label="Открыть раздел Одежда"
-          >
-            <div class="collage-main-photo">
+            <div class="collage-tall">
               <img
                 id="hero-img-clothing"
                 src="assets/images/hero-clothing.jpg"
@@ -100,154 +66,167 @@
                 loading="eager"
               />
             </div>
-            <div class="collage-inset-photo">
-              <img src="assets/images/prod-bag.jpg" alt="Аксессуары из Парижа" loading="eager" />
+          </div>
+
+          <div class="dazed-feature-copy">
+            <h2 class="dazed-headline" id="label-clothing-title">
+              ОДЕЖДА ИЗ ЕВРОПЕЙСКИХ БУТИКОВ
+            </h2>
+            <p class="dazed-lead" id="label-clothing-sub">
+              Totême, Jacquemus, Max Mara, Acne Studios — прямой выкуп с чеками из флагманов Парижа, Милана и Стокгольма.
+            </p>
+            <div class="dazed-action-row">
+              <span class="dazed-count" id="count-clothing-badge">04 ПОЗИЦИИ</span>
+              <button
+                type="button"
+                class="dazed-read-more"
+                id="hero-btn-clothing"
+                data-select-section="clothing"
+              >
+                О Т К Р Ы Т Ь &nbsp; О Д Е Ж Д У
+              </button>
             </div>
-          </button>
-        </div>
+          </div>
+        </article>
       </div>
 
-      <!-- Full-Bleed Black Archive Strip (Gabbriette THE RUNWAY / ARCHIVE band) -->
-      <div class="dark-editorial-band">
+      <!-- Gabbriette Full-Bleed Black Filmstrip -->
+      <section class="gabbriette-strip">
         <div class="container">
-          <div class="dark-band-head">
-            <span class="dark-band-title">THE ARCHIVE</span>
-            <span class="dark-band-note">ПАРИЖ · МИЛАН · СТОКГОЛЬМ · МЮНХЕН</span>
+          <div class="strip-meta">
+            <span>THE ARCHIVE / 26</span>
+            <span>ПАРИЖ · МИЛАН · СТОКГОЛЬМ · МЮНХЕН</span>
           </div>
-          <div class="dark-thumb-strip">
-            <button type="button" class="dark-thumb" data-select-section="clothing">
+          <div class="strip-grid">
+            <button type="button" class="strip-item" data-select-section="clothing">
               <img src="assets/images/prod-coat.jpg" alt="Totême" loading="lazy" />
             </button>
-            <button type="button" class="dark-thumb" data-select-section="clothing">
+            <button type="button" class="strip-item" data-select-section="clothing">
               <img src="assets/images/prod-bag.jpg" alt="Jacquemus" loading="lazy" />
             </button>
-            <button type="button" class="dark-thumb" data-select-section="clothing">
+            <button type="button" class="strip-item" data-select-section="clothing">
               <img src="assets/images/prod-dress.jpg" alt="Max Mara" loading="lazy" />
             </button>
-            <button type="button" class="dark-thumb" data-select-section="cosmetics">
+            <button type="button" class="strip-item" data-select-section="cosmetics">
               <img src="assets/images/prod-perfume.jpg" alt="Byredo" loading="lazy" />
             </button>
-            <button type="button" class="dark-thumb" data-select-section="cosmetics">
+            <button type="button" class="strip-item" data-select-section="cosmetics">
               <img src="assets/images/prod-cream.jpg" alt="Augustinus Bader" loading="lazy" />
             </button>
-            <button type="button" class="dark-thumb" data-select-section="cosmetics">
+            <button type="button" class="strip-item" data-select-section="cosmetics">
               <img src="assets/images/prod-lipstick.jpg" alt="Sisley" loading="lazy" />
             </button>
           </div>
         </div>
-      </div>
+      </section>
 
-      <!-- SECTION 02: КОСМЕТИКА (Asymmetric Dazed x Gabbriette Reversed Collage) -->
+      <!-- Block 2: КОСМЕТИКА (Dazed 3-Photo Editorial Strip) -->
       <div class="container">
-        <div class="zine-split-block zine-split-block--cosmetics">
-          <button
-            type="button"
-            class="zine-collage-btn zine-collage-btn--left"
-            data-select-section="cosmetics"
-            aria-label="Открыть раздел Косметика"
-          >
-            <div class="collage-main-photo">
-              <img
-                id="hero-img-cosmetics"
-                src="assets/images/hero-cosmetics.jpg"
-                alt="Косметика и парфюмерия из Европы"
-                loading="eager"
-              />
-            </div>
-            <div class="collage-inset-photo collage-inset-photo--right">
-              <img src="assets/images/prod-perfume.jpg" alt="Нишевая парфюмерия" loading="eager" />
-            </div>
-          </button>
-
-          <div class="zine-copy-col">
-            <div class="zine-index">02 / BEAUTY &amp; SCENT</div>
-            <h2 class="zine-pink-heading" id="label-cosmetics-title">КОСМЕТИКА</h2>
-            <p class="zine-bold-lead" id="label-cosmetics-sub">
-              BYREDO, AUGUSTINUS BADER, SISLEY, DIPTYQUE — НИШЕВАЯ ПАРФЮМЕРИЯ И КЛЕТОЧНЫЙ УХОД.
+        <article class="dazed-triple-block">
+          <div class="dazed-triple-left">
+            <h2 class="dazed-headline-sm" id="label-cosmetics-title">
+              КОСМЕТИКА И ПАРФЮМЕРИЯ:
+            </h2>
+            <p class="dazed-micro" id="label-cosmetics-sub">
+              BYREDO · AUGUSTINUS BADER · SISLEY · DIPTYQUE — НИШЕВЫЙ УХОД И АРОМАТЫ ИЗ БУТИКОВ ЕВРОПЫ.
             </p>
-            <div class="zine-meta-row">
-              <span class="zine-count" id="count-cosmetics-badge">4 ПОЗИЦИИ</span>
+            <div class="dazed-triple-meta">
+              <span class="dazed-count" id="count-cosmetics-badge">04 ПОЗИЦИИ</span>
               <button
                 type="button"
-                class="zine-read-more"
+                class="dazed-read-more"
                 id="hero-btn-cosmetics"
                 data-select-section="cosmetics"
               >
-                О Т К Р Ы Т Ь &nbsp; К О С М Е Т И К У &nbsp; →
+                О Т К Р Ы Т Ь &nbsp; К О С М Е Т И К У
               </button>
             </div>
           </div>
-        </div>
+
+          <div class="dazed-triple-photos" data-select-section="cosmetics" role="button" tabindex="0">
+            <span class="red-cross red-cross--bottom" aria-hidden="true">✕</span>
+            <div class="triple-photo triple-photo--small">
+              <img src="assets/images/prod-cream.jpg" alt="Augustinus Bader" loading="eager" />
+            </div>
+            <div class="triple-photo">
+              <img
+                id="hero-img-cosmetics"
+                src="assets/images/hero-cosmetics.jpg"
+                alt="Косметика"
+                loading="eager"
+              />
+            </div>
+            <div class="triple-photo">
+              <img src="assets/images/prod-perfume.jpg" alt="Byredo" loading="eager" />
+            </div>
+          </div>
+        </article>
       </div>
     </section>
 
-    <!-- PAGE 2: Brands & Products of Selected Section -->
+    <!-- PAGE 2: Raw Magazine Catalog View -->
     <section class="catalog-view hidden" id="catalog-view">
       <div class="container">
         <div class="catalog-page-head">
           <button type="button" class="back-link-btn" id="back-to-home-btn">
-            ← НА ГЛАВНУЮ
+            ← НАЗАД
           </button>
           <h1 class="catalog-page-title" id="catalog-page-title">ОДЕЖДА</h1>
         </div>
 
-        <!-- Minimal Section Switcher & Text Controls -->
         <div class="section-bar">
           <div class="section-tabs" role="tablist">
             <button class="section-tab" data-tab="clothing">
-              Одежда <span class="tab-count" id="tab-count-clothing">0</span>
+              ОДЕЖДА <span class="tab-count" id="tab-count-clothing">0</span>
             </button>
             <button class="section-tab" data-tab="cosmetics">
-              Косметика <span class="tab-count" id="tab-count-cosmetics">0</span>
+              КОСМЕТИКА <span class="tab-count" id="tab-count-cosmetics">0</span>
             </button>
           </div>
 
           <div class="catalog-controls">
             <button type="button" class="filter-link-btn" id="filter-in-stock-btn">
-              Только в наличии
+              ТОЛЬКО В НАЛИЧИИ
             </button>
             <button type="button" class="filter-link-btn" id="sort-price-btn">
-              Цена: по умолчанию
+              ЦЕНА: ПО УМОЛЧАНИЮ
             </button>
           </div>
         </div>
 
-        <!-- Brands Bar -->
         <div class="brands-block">
           <div class="brands-header">
-            <h3 class="brands-heading" id="brands-heading">Бренды</h3>
-            <button class="btn-text hidden" id="reset-brand-btn">Все бренды</button>
+            <h3 class="brands-heading" id="brands-heading">БРЕНДЫ</h3>
+            <button class="btn-text hidden" id="reset-brand-btn">ВСЕ БРЕНДЫ</button>
           </div>
           <div class="brands-strip" id="brands-strip"></div>
         </div>
 
-        <!-- Active brand note -->
         <div class="active-brand-banner hidden" id="active-brand-banner"></div>
 
-        <!-- Product Grid -->
         <div class="products-grid" id="products-grid"></div>
         <div class="empty-state hidden" id="empty-state">
-          <p>По выбранным параметрам товаров пока нет.</p>
-          <button class="btn-outline" id="clear-filters-btn">Сбросить фильтры</button>
+          <p>ПО ВЫБРАННЫМ ПАРАМЕТРАМ ПОЗИЦИЙ НЕТ.</p>
+          <button class="btn-outline" id="clear-filters-btn">СБРОСИТЬ</button>
         </div>
       </div>
     </section>
   </main>
 
-  <!-- Gabbriette BOOKING-Style Black Footer -->
-  <footer class="site-footer">
-    <div class="container footer-inner">
-      <div>
-        <div class="footer-brand" id="footer-brand">BUY CULTURE</div>
-        <p class="footer-note" id="footer-note">
-          DIRECT EUROPEAN BUYER CONCIERGE · PARIS · MILAN · STOCKHOLM
-        </p>
+  <!-- Gabbriette Black Footer -->
+  <footer class="zine-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand" id="footer-brand">BUY CULTURE</div>
+      <div class="footer-col">
+        <span>CONCIERGE</span>
+        <span>PARIS · MILAN · STOCKHOLM</span>
+        <span>DELIVERY 7–14 DAYS</span>
       </div>
-      <div class="footer-links">
-        <button class="footer-link" data-nav="home">Главная</button>
-        <button class="footer-link" data-nav="clothing">Одежда</button>
-        <button class="footer-link" data-nav="cosmetics">Косметика</button>
-        <button class="footer-link" id="footer-admin-btn">Редактор</button>
+      <div class="footer-col footer-links">
+        <button class="footer-link" data-nav="home">ГЛАВНАЯ</button>
+        <button class="footer-link" data-nav="clothing">ОДЕЖДА</button>
+        <button class="footer-link" data-nav="cosmetics">КОСМЕТИКА</button>
+        <button class="footer-link" id="footer-admin-btn">РЕДАКТОР</button>
       </div>
     </div>
   </footer>
@@ -265,8 +244,8 @@
     <div class="drawer-panel">
       <div class="drawer-header">
         <div>
-          <span class="eyebrow-sm">Заявка байеру</span>
-          <h3>Выбранные позиции</h3>
+          <span class="eyebrow-sm">ЗАЯВКА</span>
+          <h3>ВЫБРАННЫЕ ПОЗИЦИИ</h3>
         </div>
         <button class="modal-close-inline" id="close-cart-btn" aria-label="Закрыть">✕</button>
       </div>
@@ -276,24 +255,24 @@
       <div class="drawer-footer">
         <div class="cart-totals">
           <div class="total-row">
-            <span>Сумма в бутиках (EUR):</span>
+            <span>В БУТИКАХ (EUR):</span>
             <strong id="cart-total-eur">€ 0</strong>
           </div>
           <div class="total-row">
-            <span id="cart-fee-label">Итого с комиссией (RUB):</span>
+            <span id="cart-fee-label">С КОМИССИЕЙ (RUB):</span>
             <strong id="cart-total-rub">0 ₽</strong>
           </div>
         </div>
         <textarea
           id="cart-note"
-          class="blush-input"
+          class="zine-input"
           rows="2"
           placeholder="Город доставки или комментарий..."
         ></textarea>
         <div class="drawer-cta-row">
-          <button class="btn-outline" id="copy-order-btn">Скопировать</button>
+          <button class="btn-outline" id="copy-order-btn">СКОПИРОВАТЬ</button>
           <a class="btn-primary" id="send-telegram-btn" href="#" target="_blank" rel="noopener">
-            В Telegram
+            TELEGRAM →
           </a>
         </div>
       </div>
@@ -305,20 +284,20 @@
     <div class="modal-card admin-modal-card">
       <div class="admin-header">
         <div>
-          <span class="eyebrow-sm">Управление контентом</span>
-          <h2>Редактор каталога</h2>
+          <span class="eyebrow-sm">CMS</span>
+          <h2>РЕДАКТОР КАТАЛОГА</h2>
         </div>
         <div class="admin-header-right">
-          <span class="server-status-pill" id="server-status-pill">Проверка...</span>
+          <span class="server-status-pill" id="server-status-pill">...</span>
           <button class="modal-close-inline" id="close-admin-btn" aria-label="Закрыть">✕</button>
         </div>
       </div>
 
       <div class="admin-tabs">
-        <button class="admin-tab active" data-admin-tab="products">Товары</button>
-        <button class="admin-tab" data-admin-tab="import">Импорт по ссылке</button>
-        <button class="admin-tab" data-admin-tab="brands">Бренды</button>
-        <button class="admin-tab" data-admin-tab="settings">Оформление и курс</button>
+        <button class="admin-tab active" data-admin-tab="products">ТОВАРЫ</button>
+        <button class="admin-tab" data-admin-tab="import">ИМПОРТ URL</button>
+        <button class="admin-tab" data-admin-tab="brands">БРЕНДЫ</button>
+        <button class="admin-tab" data-admin-tab="settings">НАСТРОЙКИ</button>
       </div>
 
       <div class="admin-body" id="admin-body"></div>

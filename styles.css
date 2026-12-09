@@ -1,15 +1,14 @@
 :root {
   --white: #ffffff;
-  --off-white: #f6f6f6;
-  --black: #0a0a0a;
-  --black-soft: rgba(10, 10, 10, 0.72);
-  --black-muted: rgba(10, 10, 10, 0.45);
-  --pink: #e8c2c8;
-  --pink-soft: #f5e6e8;
-  --hairline: rgba(10, 10, 10, 0.11);
-  --hairline-strong: rgba(10, 10, 10, 0.25);
+  --paper: #f6f6f6;
+  --black: #000000;
+  --black-soft: rgba(0, 0, 0, 0.7);
+  --black-muted: rgba(0, 0, 0, 0.45);
+  --red: #e11919;
+  --hairline: rgba(0, 0, 0, 0.12);
+  --hairline-strong: rgba(0, 0, 0, 0.28);
 
-  --font-brand: "Big Shoulders Display", sans-serif;
+  --font-brand: "Big Shoulders Display", Impact, sans-serif;
   --font-main: "Manrope", -apple-system, BlinkMacSystemFont, sans-serif;
 }
 
@@ -28,7 +27,7 @@ body {
   font-family: var(--font-main);
   background: var(--white);
   color: var(--black);
-  line-height: 1.45;
+  line-height: 1.4;
   -webkit-font-smoothing: antialiased;
 }
 
@@ -54,424 +53,293 @@ button {
 }
 
 .container {
-  width: min(1220px, 100% - 48px);
+  width: min(1220px, 100% - 40px);
   margin: 0 auto;
 }
 
-/* Header */
-.site-header {
+/* Dazed Red Glow Header */
+.zine-header {
   position: sticky;
   top: 0;
   z-index: 40;
-  background: rgba(255, 255, 255, 0.94);
-  backdrop-filter: blur(12px);
-  border-bottom: 1px solid var(--hairline);
+  background: var(--white);
 }
 
-.header-inner {
-  min-height: 62px;
-  display: grid;
-  grid-template-columns: 1fr auto 1fr;
+.zine-red-bar {
+  background: linear-gradient(
+    180deg,
+    rgba(225, 25, 25, 0.94) 0%,
+    rgba(225, 25, 25, 0.78) 65%,
+    rgba(225, 25, 25, 0) 100%
+  );
+  padding: 10px 0 22px;
+}
+
+.zine-top-row {
+  display: flex;
+  justify-content: space-between;
   align-items: center;
   gap: 16px;
 }
 
-.header-nav {
-  display: flex;
-  align-items: center;
-  gap: 22px;
-}
-
-.nav-link {
+.zine-menu-word {
   background: none;
   border: none;
-  padding: 4px 0;
-  font-size: 11px;
-  font-weight: 700;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-  color: var(--black-muted);
-  position: relative;
-  transition: color 0.18s ease;
-}
-
-.nav-link::after {
-  content: "";
-  position: absolute;
-  left: 0;
-  right: 0;
-  bottom: 0;
-  height: 1.5px;
-  background: var(--black);
-  transform: scaleX(0);
-  transition: transform 0.2s ease;
-}
-
-.nav-link:hover,
-.nav-link.active {
-  color: var(--black);
-}
-
-.nav-link.active::after {
-  transform: scaleX(1);
-}
-
-.brand-wordmark {
-  text-decoration: none;
-  color: var(--black);
-  text-align: center;
-}
-
-.brand-name {
+  padding: 0;
   font-family: var(--font-brand);
-  font-size: 36px;
+  font-size: 38px;
   font-weight: 900;
-  letter-spacing: 0.03em;
-  line-height: 0.88;
-  text-transform: uppercase;
+  line-height: 0.85;
+  letter-spacing: -0.02em;
+  color: var(--black);
+  text-transform: lowercase;
 }
 
-.header-actions {
+.zine-top-links {
   display: flex;
-  justify-content: flex-end;
   align-items: center;
-  gap: 20px;
+  gap: 18px;
+  flex-wrap: wrap;
 }
 
-.btn-cart {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  background: var(--black);
-  color: var(--white);
+.top-link {
+  background: none;
   border: none;
-  padding: 7px 14px;
-  font-size: 11px;
-  font-weight: 700;
-  letter-spacing: 0.08em;
+  padding: 2px 0;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.14em;
   text-transform: uppercase;
-  transition: background-color 0.18s ease, color 0.18s ease;
-}
-
-.btn-cart:hover {
-  background: var(--pink);
   color: var(--black);
 }
 
-.cart-badge {
-  background: rgba(255, 255, 255, 0.22);
-  min-width: 18px;
-  height: 18px;
-  padding: 0 5px;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  font-size: 10px;
-  font-weight: 700;
+.top-link:hover,
+.top-link.active {
+  text-decoration: underline;
+  text-underline-offset: 4px;
 }
 
-.btn-cart:hover .cart-badge {
-  background: rgba(10, 10, 10, 0.15);
-}
-
-/* PAGE 1: Dazed x Gabbriette Masthead & Collage */
-.home-view {
-  padding-top: 20px;
-}
-
-.masthead-grid {
-  display: grid;
-  grid-template-columns: 1fr 1.05fr;
-  gap: 24px;
-  align-items: stretch;
-  padding-bottom: 52px;
-  border-bottom: 1px solid var(--hairline);
-}
-
-.masthead-photo {
-  position: relative;
-  min-height: 410px;
-  max-height: 460px;
-  overflow: hidden;
-  background: var(--off-white);
-}
-
-.masthead-photo img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-}
-
-.masthead-photo-label {
-  position: absolute;
-  left: 16px;
-  bottom: 16px;
-  display: flex;
-  flex-direction: column;
-  gap: 2px;
-}
-
-.pink-display-sm {
-  font-size: 12px;
-  font-weight: 800;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-  color: var(--pink);
-  background: rgba(10, 10, 10, 0.78);
-  padding: 4px 10px;
-  width: fit-content;
-}
-
-.micro-line {
-  font-size: 10px;
-  font-weight: 600;
-  letter-spacing: 0.14em;
+.top-link--cart {
+  background: var(--black);
   color: var(--white);
-  background: rgba(10, 10, 10, 0.65);
-  padding: 3px 10px;
-  width: fit-content;
+  padding: 5px 10px;
 }
 
-.masthead-type {
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-  padding: 4px 0;
+.top-link--cart:hover {
+  background: var(--white);
+  color: var(--black);
+  text-decoration: none;
 }
 
-.masthead-meta-row {
+.zine-substrip {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  gap: 10px;
-  font-size: 10px;
-  font-weight: 700;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-  color: var(--black-muted);
-}
-
-.masthead-giant-title {
-  font-family: var(--font-brand);
-  font-size: clamp(78px, 10.5vw, 146px);
-  font-weight: 900;
-  line-height: 0.8;
-  letter-spacing: -0.01em;
-  text-transform: uppercase;
-  color: var(--black);
-  margin: 14px 0;
-  user-select: none;
-}
-
-.masthead-bottom {
-  border-top: 1px solid var(--hairline);
-  padding-top: 14px;
-}
-
-.hero-title {
-  margin: 0 0 6px;
-  font-size: 16px;
-  font-weight: 800;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
-  color: var(--black);
-}
-
-.hero-subtitle {
-  margin: 0;
-  font-size: 12px;
-  color: var(--black-soft);
-  max-width: 440px;
-}
-
-/* Asymmetric Zine Split Blocks (ОДЕЖДА & КОСМЕТИКА) */
-.zine-split-block {
-  display: grid;
-  grid-template-columns: 0.95fr 1.15fr;
-  gap: 40px;
-  align-items: center;
-  padding: 56px 0;
-}
-
-.zine-split-block--cosmetics {
-  grid-template-columns: 1.15fr 0.95fr;
-}
-
-.zine-copy-col {
-  display: flex;
-  flex-direction: column;
-  gap: 14px;
-}
-
-.zine-index {
-  font-size: 10px;
+  gap: 12px;
+  padding: 6px 0 12px;
+  border-bottom: 1px solid var(--hairline);
+  font-size: 9px;
   font-weight: 700;
   letter-spacing: 0.16em;
   text-transform: uppercase;
   color: var(--black-muted);
 }
 
-.zine-pink-heading {
-  margin: 0;
-  font-family: var(--font-main);
-  font-size: clamp(42px, 5.4vw, 68px);
-  font-weight: 800;
-  line-height: 0.9;
-  letter-spacing: -0.04em;
-  text-transform: uppercase;
-  color: var(--pink);
+/* PAGE 1: Dazed Split Hero */
+.home-view {
+  padding-top: 16px;
 }
 
-.zine-bold-lead {
-  margin: 0;
-  font-size: 14px;
-  font-weight: 700;
-  line-height: 1.4;
-  letter-spacing: 0.01em;
+.dazed-hero {
+  display: grid;
+  grid-template-columns: 1fr 1.15fr;
+  gap: 16px;
+  align-items: center;
+  padding-bottom: 44px;
+}
+
+.dazed-hero-photo {
+  height: 290px;
+  overflow: hidden;
+  background: var(--paper);
+}
+
+.dazed-hero-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.dazed-hero-wordmark {
+  font-family: var(--font-brand);
+  font-size: clamp(78px, 11.5vw, 168px);
+  font-weight: 900;
+  line-height: 0.78;
+  letter-spacing: -0.02em;
   text-transform: uppercase;
   color: var(--black);
-  max-width: 440px;
+  user-select: none;
 }
 
-.zine-meta-row {
+/* Block 1: Dazed Asymmetric Collage Feature */
+.dazed-feature {
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: 36px;
+  align-items: center;
+  padding-bottom: 64px;
+}
+
+.dazed-collage-pair {
+  position: relative;
+  display: grid;
+  grid-template-columns: 0.52fr 1fr;
+  gap: 12px;
+  align-items: start;
+  cursor: pointer;
+}
+
+.collage-small {
+  height: 205px;
+  overflow: hidden;
+  background: var(--paper);
+}
+
+.collage-tall {
+  height: 410px;
+  overflow: hidden;
+  background: var(--paper);
+}
+
+.collage-small img,
+.collage-tall img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.dazed-collage-pair:hover img {
+  transform: scale(1.03);
+}
+
+.red-cross {
+  position: absolute;
+  z-index: 3;
+  font-size: 36px;
+  font-weight: 900;
+  line-height: 1;
+  color: var(--red);
+  transform: rotate(-10deg);
+  pointer-events: none;
+  user-select: none;
+}
+
+.red-cross--top {
+  left: 31%;
+  top: -14px;
+}
+
+.red-cross--bottom {
+  left: 28%;
+  bottom: -14px;
+  font-size: 46px;
+}
+
+.dazed-feature-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.dazed-headline {
+  margin: 0;
+  font-family: var(--font-brand);
+  font-size: clamp(38px, 4.4vw, 58px);
+  font-weight: 900;
+  line-height: 0.88;
+  letter-spacing: -0.01em;
+  text-transform: uppercase;
+  color: var(--black);
+}
+
+.dazed-lead {
+  margin: 0;
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1.5;
+  color: var(--black-soft);
+  max-width: 420px;
+}
+
+.dazed-action-row {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  gap: 16px;
+  gap: 14px;
   flex-wrap: wrap;
   padding-top: 14px;
   border-top: 1px solid var(--hairline);
 }
 
-.zine-count {
+.dazed-count {
   font-size: 10px;
   font-weight: 700;
   letter-spacing: 0.14em;
-  text-transform: uppercase;
   color: var(--black-muted);
 }
 
-.zine-read-more {
+.dazed-read-more {
   background: none;
   border: none;
   padding: 4px 0;
   font-size: 11px;
   font-weight: 800;
-  letter-spacing: 0.14em;
+  letter-spacing: 0.22em;
   text-transform: uppercase;
-  color: var(--black);
-  transition: color 0.18s ease, transform 0.18s ease;
+  color: var(--red);
+  transition: color 0.16s ease, transform 0.16s ease;
 }
 
-.zine-read-more:hover {
-  color: var(--pink);
+.dazed-read-more:hover {
+  color: var(--black);
   transform: translateX(4px);
 }
 
-/* Overlapping 2-Photo Collage Buttons */
-.zine-collage-btn {
-  position: relative;
-  display: block;
-  width: 100%;
-  padding: 0 0 36px 44px;
-  border: none;
-  background: transparent;
-  text-align: left;
-}
-
-.zine-collage-btn--left {
-  padding: 0 44px 36px 0;
-}
-
-.collage-main-photo {
-  width: 100%;
-  height: 410px;
-  overflow: hidden;
-  background: var(--off-white);
-}
-
-.collage-main-photo img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  transition: transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
-}
-
-.zine-collage-btn:hover .collage-main-photo img {
-  transform: scale(1.035);
-}
-
-.collage-inset-photo {
-  position: absolute;
-  left: 0;
-  bottom: 0;
-  width: 175px;
-  height: 220px;
-  overflow: hidden;
-  background: var(--off-white);
-  box-shadow: 0 18px 40px rgba(10, 10, 10, 0.18);
-  border: 4px solid var(--white);
-}
-
-.collage-inset-photo--right {
-  left: auto;
-  right: 0;
-}
-
-.collage-inset-photo img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  transition: transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
-}
-
-.zine-collage-btn:hover .collage-inset-photo img {
-  transform: scale(1.05);
-}
-
-/* Full-Bleed Black Archive Strip (Gabbriette THE RUNWAY / ARCHIVE) */
-.dark-editorial-band {
+/* Gabbriette Full-Bleed Black Filmstrip */
+.gabbriette-strip {
   background: var(--black);
   color: var(--white);
-  padding: 28px 0 34px;
+  padding: 24px 0 32px;
 }
 
-.dark-band-head {
+.strip-meta {
   display: flex;
   justify-content: space-between;
-  align-items: baseline;
+  align-items: center;
   gap: 12px;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  color: rgba(255, 255, 255, 0.56);
   margin-bottom: 14px;
 }
 
-.dark-band-title {
-  font-size: 12px;
-  font-weight: 800;
-  letter-spacing: 0.14em;
-  color: var(--pink);
-}
-
-.dark-band-note {
-  font-size: 10px;
-  letter-spacing: 0.14em;
-  color: rgba(255, 255, 255, 0.54);
-}
-
-.dark-thumb-strip {
+.strip-grid {
   display: grid;
   grid-template-columns: repeat(6, minmax(0, 1fr));
-  gap: 8px;
+  gap: 6px;
 }
 
-.dark-thumb {
+.strip-item {
   padding: 0;
   border: none;
-  background: #1a1a1a;
+  background: #141414;
   aspect-ratio: 3 / 4;
   overflow: hidden;
 }
 
-.dark-thumb img {
+.strip-item img {
   width: 100%;
   height: 100%;
   object-fit: cover;
@@ -479,12 +347,85 @@ button {
   transition: transform 0.45s ease, opacity 0.25s ease;
 }
 
-.dark-thumb:hover img {
+.strip-item:hover img {
   transform: scale(1.05);
   opacity: 1;
 }
 
-/* PAGE 2: Catalog View */
+/* Block 2: Dazed 3-Photo Strip (КОСМЕТИКА) */
+.dazed-triple-block {
+  display: grid;
+  grid-template-columns: 0.72fr 1.28fr;
+  gap: 28px;
+  align-items: end;
+  padding: 64px 0 72px;
+}
+
+.dazed-triple-left {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.dazed-headline-sm {
+  margin: 0;
+  font-family: var(--font-brand);
+  font-size: clamp(34px, 3.8vw, 48px);
+  font-weight: 900;
+  line-height: 0.88;
+  text-transform: uppercase;
+  color: var(--black);
+}
+
+.dazed-micro {
+  margin: 0;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  line-height: 1.45;
+  color: var(--black-soft);
+}
+
+.dazed-triple-meta {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+  padding-top: 10px;
+  border-top: 1px solid var(--hairline);
+}
+
+.dazed-triple-photos {
+  position: relative;
+  display: grid;
+  grid-template-columns: 0.65fr 1fr 1fr;
+  gap: 6px;
+  align-items: start;
+  cursor: pointer;
+}
+
+.triple-photo {
+  height: 360px;
+  overflow: hidden;
+  background: var(--paper);
+}
+
+.triple-photo--small {
+  height: 210px;
+}
+
+.triple-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.dazed-triple-photos:hover img {
+  transform: scale(1.03);
+}
+
+/* PAGE 2: Raw Magazine Catalog View */
 .catalog-view {
   min-height: calc(100vh - 170px);
   padding: 28px 0 80px;
@@ -504,27 +445,24 @@ button {
   border: none;
   padding: 4px 0;
   font-size: 11px;
-  font-weight: 700;
-  letter-spacing: 0.12em;
+  font-weight: 800;
+  letter-spacing: 0.14em;
   text-transform: uppercase;
-  color: var(--black-soft);
-  transition: color 0.16s ease, transform 0.16s ease;
+  color: var(--red);
 }
 
 .back-link-btn:hover {
   color: var(--black);
-  transform: translateX(-3px);
 }
 
 .catalog-page-title {
   margin: 0;
-  font-family: var(--font-main);
-  font-size: clamp(34px, 4.5vw, 54px);
-  font-weight: 800;
-  line-height: 0.92;
-  letter-spacing: -0.04em;
+  font-family: var(--font-brand);
+  font-size: clamp(42px, 5.5vw, 68px);
+  font-weight: 900;
+  line-height: 0.85;
   text-transform: uppercase;
-  color: var(--pink);
+  color: var(--black);
 }
 
 .section-bar {
@@ -542,7 +480,7 @@ button {
 .section-tabs {
   display: flex;
   align-items: center;
-  gap: 20px;
+  gap: 22px;
   flex-wrap: wrap;
 }
 
@@ -550,16 +488,15 @@ button {
   border: none;
   background: transparent;
   padding: 4px 0;
-  font-size: 12px;
-  font-weight: 700;
-  letter-spacing: 0.08em;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.12em;
   text-transform: uppercase;
   color: var(--black-muted);
   display: inline-flex;
   align-items: center;
   gap: 6px;
   position: relative;
-  transition: color 0.18s ease;
 }
 
 .section-tab:hover {
@@ -567,23 +504,12 @@ button {
 }
 
 .section-tab.active {
-  color: var(--black);
-}
-
-.section-tab.active::after {
-  content: "";
-  position: absolute;
-  left: 0;
-  right: 0;
-  bottom: -2px;
-  height: 2px;
-  background: var(--pink);
+  color: var(--red);
 }
 
 .tab-count {
-  font-size: 11px;
-  font-weight: 600;
-  opacity: 0.65;
+  font-size: 10px;
+  opacity: 0.75;
 }
 
 .catalog-controls {
@@ -597,10 +523,11 @@ button {
   background: none;
   border: none;
   padding: 4px 0;
-  font-size: 12px;
-  font-weight: 500;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
   color: var(--black-muted);
-  transition: color 0.18s ease;
 }
 
 .filter-link-btn:hover {
@@ -608,13 +535,10 @@ button {
 }
 
 .filter-link-btn.active {
-  color: var(--black);
-  font-weight: 700;
-  text-decoration: underline;
-  text-decoration-color: var(--pink);
-  text-underline-offset: 5px;
+  color: var(--red);
 }
 
+.zine-input,
 .blush-input {
   background: var(--white);
   border: 1px solid var(--hairline-strong);
@@ -623,6 +547,7 @@ button {
   outline: none;
 }
 
+.zine-input:focus,
 .blush-input:focus {
   border-color: var(--black);
 }
@@ -641,10 +566,9 @@ button {
 
 .brands-heading {
   margin: 0;
-  font-family: var(--font-main);
-  font-size: 12px;
-  font-weight: 700;
-  letter-spacing: 0.14em;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.16em;
   text-transform: uppercase;
   color: var(--black-muted);
 }
@@ -652,34 +576,33 @@ button {
 .btn-text {
   background: none;
   border: none;
-  color: var(--black);
-  font-size: 12px;
-  font-weight: 600;
-  text-decoration: underline;
-  text-underline-offset: 4px;
+  color: var(--red);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
 }
 
 .brands-strip {
   display: flex;
   flex-wrap: wrap;
-  gap: 10px;
+  gap: 8px;
 }
 
 .brand-pill-card {
   text-align: left;
-  background: var(--off-white);
+  background: var(--paper);
   border: 1px solid var(--hairline);
-  padding: 10px 16px;
-  transition: all 0.18s ease;
+  padding: 10px 14px;
+  transition: all 0.16s ease;
   display: inline-flex;
   flex-direction: column;
   gap: 2px;
-  min-width: 158px;
+  min-width: 155px;
 }
 
 .brand-pill-card:hover {
-  background: var(--pink-soft);
-  border-color: var(--pink);
+  border-color: var(--black);
 }
 
 .brand-pill-card.active {
@@ -696,26 +619,28 @@ button {
 }
 
 .brand-card-name {
-  font-family: var(--font-main);
-  font-size: 14px;
-  font-weight: 700;
+  font-family: var(--font-brand);
+  font-size: 22px;
+  font-weight: 800;
   letter-spacing: 0.02em;
   text-transform: uppercase;
-  line-height: 1.2;
+  line-height: 0.95;
 }
 
 .brand-card-count {
-  font-size: 11px;
+  font-size: 10px;
   opacity: 0.65;
 }
 
 .brand-card-country {
-  font-size: 11px;
+  font-size: 10px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
   color: var(--black-muted);
 }
 
 .brand-pill-card.active .brand-card-country {
-  color: var(--pink);
+  color: rgba(255, 255, 255, 0.72);
 }
 
 .brand-card-tagline {
@@ -723,7 +648,8 @@ button {
 }
 
 .active-brand-banner {
-  background: var(--pink-soft);
+  background: var(--paper);
+  border-left: 3px solid var(--red);
   padding: 14px 18px;
   margin-bottom: 22px;
   display: flex;
@@ -737,7 +663,7 @@ button {
 .products-grid {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 28px 18px;
+  gap: 28px 16px;
 }
 
 .product-card {
@@ -748,7 +674,7 @@ button {
 .product-media {
   position: relative;
   aspect-ratio: 3 / 4;
-  background: var(--off-white);
+  background: var(--paper);
   overflow: hidden;
   cursor: pointer;
 }
@@ -766,8 +692,8 @@ button {
 
 .product-badges {
   position: absolute;
-  bottom: 10px;
-  left: 10px;
+  bottom: 8px;
+  left: 8px;
   display: flex;
   gap: 6px;
   pointer-events: none;
@@ -775,21 +701,22 @@ button {
 
 .badge-origin,
 .badge-status {
-  background: rgba(255, 255, 255, 0.92);
-  padding: 3px 8px;
-  font-size: 10px;
-  font-weight: 600;
-  letter-spacing: 0.06em;
+  background: var(--white);
+  padding: 3px 7px;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
   text-transform: uppercase;
   color: var(--black);
 }
 
 .badge-status.preorder {
-  background: var(--pink);
+  background: var(--red);
+  color: var(--white);
 }
 
 .product-body {
-  padding: 12px 2px 4px;
+  padding: 10px 0 2px;
   display: flex;
   flex-direction: column;
   flex: 1;
@@ -805,10 +732,10 @@ button {
 
 .product-brand {
   font-size: 10px;
-  letter-spacing: 0.1em;
+  letter-spacing: 0.12em;
   text-transform: uppercase;
   color: var(--black-muted);
-  font-weight: 700;
+  font-weight: 800;
 }
 
 .product-section-chip {
@@ -819,9 +746,9 @@ button {
 
 .product-title {
   margin: 0 0 10px;
-  font-size: 14px;
-  font-weight: 500;
-  line-height: 1.35;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.3;
   color: var(--black);
   cursor: pointer;
 }
@@ -836,18 +763,18 @@ button {
 
 .price-eur {
   font-size: 15px;
-  font-weight: 700;
+  font-weight: 800;
   color: var(--black);
 }
 
 .price-rub {
-  font-size: 12px;
+  font-size: 11px;
   color: var(--black-muted);
 }
 
 .btn-add-mini {
-  width: 32px;
-  height: 32px;
+  width: 30px;
+  height: 30px;
   padding: 0;
   border: 1px solid var(--black);
   background: var(--white);
@@ -858,12 +785,13 @@ button {
   font-size: 17px;
   font-weight: 500;
   line-height: 1;
-  transition: background-color 0.16s ease, color 0.16s ease;
+  transition: background-color 0.16s ease, color 0.16s ease, border-color 0.16s ease;
 }
 
 .btn-add-mini:hover {
-  background: var(--black);
-  color: var(--pink);
+  background: var(--red);
+  border-color: var(--red);
+  color: var(--white);
 }
 
 /* Shared Buttons */
@@ -876,18 +804,17 @@ button {
   color: var(--white);
   border: 1px solid var(--black);
   padding: 10px 20px;
-  font-size: 12px;
-  font-weight: 700;
-  letter-spacing: 0.06em;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.1em;
   text-transform: uppercase;
   text-decoration: none;
-  transition: background-color 0.16s ease, color 0.16s ease, border-color 0.16s ease;
+  transition: background-color 0.16s ease, border-color 0.16s ease;
 }
 
 .btn-primary:hover {
-  background: var(--pink);
-  border-color: var(--pink);
-  color: var(--black);
+  background: var(--red);
+  border-color: var(--red);
 }
 
 .btn-outline {
@@ -899,16 +826,15 @@ button {
   color: var(--black);
   border: 1px solid var(--hairline-strong);
   padding: 9px 16px;
-  font-size: 12px;
-  font-weight: 600;
-  letter-spacing: 0.05em;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
   text-transform: uppercase;
   text-decoration: none;
-  transition: background-color 0.16s ease;
 }
 
 .btn-outline:hover {
-  background: var(--pink-soft);
+  border-color: var(--black);
 }
 
 .btn-danger {
@@ -921,68 +847,68 @@ button {
 }
 
 .btn-danger:hover {
-  background: var(--black);
+  background: var(--red);
+  border-color: var(--red);
   color: var(--white);
 }
 
 .empty-state {
   text-align: center;
   padding: 48px 20px;
-  background: var(--off-white);
-  color: var(--black-soft);
+  background: var(--paper);
 }
 
-/* Gabbriette BOOKING-Style Black Footer */
-.site-footer {
+/* Gabbriette Black Footer */
+.zine-footer {
   background: var(--black);
   color: var(--white);
   padding: 36px 0;
 }
 
-.footer-inner {
-  display: flex;
-  justify-content: space-between;
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1fr auto auto;
   align-items: center;
-  gap: 20px;
-  flex-wrap: wrap;
+  gap: 28px;
 }
 
 .footer-brand {
   font-family: var(--font-brand);
-  font-size: 34px;
+  font-size: 40px;
   font-weight: 900;
-  letter-spacing: 0.04em;
-  line-height: 0.95;
-  color: var(--pink);
+  letter-spacing: 0.02em;
+  line-height: 0.88;
+  color: var(--white);
 }
 
-.footer-note {
-  margin: 6px 0 0;
+.footer-col {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
   font-size: 10px;
+  font-weight: 600;
   letter-spacing: 0.14em;
-  text-transform: uppercase;
-  color: rgba(255, 255, 255, 0.56);
+  color: rgba(255, 255, 255, 0.62);
 }
 
 .footer-links {
-  display: flex;
-  gap: 20px;
+  flex-direction: row;
+  gap: 18px;
   flex-wrap: wrap;
 }
 
 .footer-link {
   background: none;
   border: none;
-  font-size: 11px;
-  font-weight: 700;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-  color: rgba(255, 255, 255, 0.72);
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  color: var(--white);
   padding: 0;
 }
 
 .footer-link:hover {
-  color: var(--pink);
+  color: var(--red);
 }
 
 /* Modals & Drawer */
@@ -991,8 +917,8 @@ button {
   position: fixed;
   inset: 0;
   z-index: 80;
-  background: rgba(10, 10, 10, 0.45);
-  backdrop-filter: blur(6px);
+  background: rgba(0, 0, 0, 0.55);
+  backdrop-filter: blur(4px);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -1007,8 +933,7 @@ button {
 .modal-card {
   position: relative;
   background: var(--white);
-  border: 1px solid var(--hairline);
-  box-shadow: 0 28px 70px rgba(10, 10, 10, 0.24);
+  border: 1px solid var(--black);
   max-height: 92vh;
   overflow: hidden;
   display: flex;
@@ -1031,14 +956,14 @@ button {
   z-index: 5;
   width: 34px;
   height: 34px;
-  border: 1px solid var(--hairline);
+  border: 1px solid var(--hairline-strong);
   background: var(--white);
 }
 
 .modal-close-inline {
   width: 34px;
   height: 34px;
-  border: 1px solid var(--hairline);
+  border: 1px solid var(--hairline-strong);
   background: var(--white);
 }
 
@@ -1049,7 +974,7 @@ button {
 }
 
 .product-modal-media {
-  background: var(--off-white);
+  background: var(--paper);
   min-height: 400px;
 }
 
@@ -1069,7 +994,7 @@ button {
 .eyebrow-sm {
   display: block;
   font-size: 10px;
-  letter-spacing: 0.12em;
+  letter-spacing: 0.14em;
   text-transform: uppercase;
   color: var(--black-muted);
   font-weight: 700;
@@ -1083,7 +1008,7 @@ button {
 }
 
 .size-chip {
-  background: var(--off-white);
+  background: var(--paper);
   border: 1px solid var(--hairline);
   padding: 6px 14px;
   font-size: 12px;
@@ -1100,7 +1025,7 @@ button {
   width: min(430px, 100%);
   height: 100%;
   background: var(--white);
-  border-left: 1px solid var(--hairline);
+  border-left: 1px solid var(--black);
   display: flex;
   flex-direction: column;
 }
@@ -1115,9 +1040,9 @@ button {
 
 .drawer-header h3 {
   margin: 0;
-  font-family: var(--font-main);
-  font-size: 18px;
-  font-weight: 700;
+  font-size: 16px;
+  font-weight: 800;
+  letter-spacing: 0.04em;
   text-transform: uppercase;
 }
 
@@ -1134,7 +1059,7 @@ button {
   display: grid;
   grid-template-columns: 68px 1fr;
   gap: 12px;
-  background: var(--off-white);
+  background: var(--paper);
   padding: 10px;
 }
 
@@ -1169,7 +1094,7 @@ button {
 .drawer-footer {
   padding: 16px 22px 22px;
   border-top: 1px solid var(--hairline);
-  background: var(--off-white);
+  background: var(--paper);
   display: flex;
   flex-direction: column;
   gap: 10px;
@@ -1178,7 +1103,8 @@ button {
 .total-row {
   display: flex;
   justify-content: space-between;
-  font-size: 13px;
+  font-size: 12px;
+  font-weight: 600;
   margin-bottom: 4px;
 }
 
@@ -1200,9 +1126,9 @@ button {
 
 .admin-header h2 {
   margin: 0;
-  font-family: var(--font-main);
-  font-size: 18px;
-  font-weight: 700;
+  font-size: 16px;
+  font-weight: 800;
+  letter-spacing: 0.04em;
   text-transform: uppercase;
 }
 
@@ -1215,7 +1141,7 @@ button {
 .server-status-pill {
   font-size: 11px;
   padding: 4px 10px;
-  background: var(--pink-soft);
+  background: var(--paper);
   color: var(--black);
 }
 
@@ -1223,7 +1149,7 @@ button {
   display: flex;
   gap: 18px;
   padding: 10px 24px;
-  background: var(--off-white);
+  background: var(--paper);
   border-bottom: 1px solid var(--hairline);
   overflow-x: auto;
 }
@@ -1232,26 +1158,16 @@ button {
   border: none;
   background: transparent;
   padding: 6px 0;
-  font-size: 13px;
-  font-weight: 500;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
   color: var(--black-muted);
   white-space: nowrap;
-  position: relative;
 }
 
 .admin-tab.active {
-  color: var(--black);
-  font-weight: 700;
-}
-
-.admin-tab.active::after {
-  content: "";
-  position: absolute;
-  left: 0;
-  right: 0;
-  bottom: -2px;
-  height: 2px;
-  background: var(--pink);
+  color: var(--red);
 }
 
 .admin-body {
@@ -1268,15 +1184,15 @@ button {
 }
 
 .admin-panel {
-  background: var(--off-white);
+  background: var(--paper);
   padding: 18px;
 }
 
 .admin-panel h3 {
   margin: 0 0 14px;
-  font-family: var(--font-main);
-  font-size: 16px;
-  font-weight: 700;
+  font-size: 14px;
+  font-weight: 800;
+  letter-spacing: 0.06em;
   text-transform: uppercase;
 }
 
@@ -1348,11 +1264,10 @@ button {
   transform: translateX(-50%);
   z-index: 120;
   background: var(--black);
-  color: var(--pink);
+  color: var(--white);
   padding: 10px 18px;
   font-size: 12px;
   font-weight: 600;
-  letter-spacing: 0.04em;
 }
 
 @media (max-width: 1080px) {
@@ -1365,38 +1280,35 @@ button {
 }
 
 @media (max-width: 820px) {
-  .header-inner {
-    grid-template-columns: auto 1fr auto;
+  .zine-top-links {
+    gap: 10px;
   }
-  .header-nav {
+  .zine-substrip {
     display: none;
   }
-  .brand-wordmark {
-    text-align: left;
-  }
-  .masthead-grid,
-  .zine-split-block,
-  .zine-split-block--cosmetics {
+  .dazed-hero,
+  .dazed-feature,
+  .dazed-triple-block,
+  .footer-grid {
     grid-template-columns: 1fr;
-    gap: 24px;
+    gap: 20px;
   }
-  .masthead-photo {
-    min-height: 290px;
+  .dazed-hero-photo {
+    height: 240px;
   }
-  .zine-collage-btn {
-    padding: 0 0 24px 24px;
+  .collage-tall {
+    height: 300px;
   }
-  .zine-collage-btn--left {
-    padding: 0 24px 24px 0;
+  .collage-small {
+    height: 160px;
   }
-  .collage-main-photo {
-    height: 310px;
+  .triple-photo {
+    height: 240px;
   }
-  .collage-inset-photo {
-    width: 130px;
-    height: 165px;
+  .triple-photo--small {
+    height: 150px;
   }
-  .dark-thumb-strip {
+  .strip-grid {
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }
   .products-grid {

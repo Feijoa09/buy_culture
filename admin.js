@@ -235,7 +235,7 @@
         </p>
         ${
           !serverOnline
-            ? `<div style="padding: 12px 14px; background: var(--off-white); border: 1px solid var(--black); font-size: 13px; margin-bottom: 14px;">
+            ? `<div style="padding: 12px 14px; background: var(--paper); border: 1px solid var(--black); font-size: 13px; margin-bottom: 14px;">
                 Для автоматического скачивания страниц с других сайтов запустите локальный сервер командой:
                 <code>python3 server.py</code> (из папки проекта).
               </div>`
