@@ -16,6 +16,7 @@
   <!-- Dazed Red Glow Top Masthead -->
   <header class="zine-header">
     <div class="zine-red-bar">
+      <div class="zine-red-blur-word" aria-hidden="true">BUY CULTURE</div>
       <div class="container zine-top-row">
         <button type="button" class="zine-menu-word" data-nav="home" id="site-logo-link">
           menu
@@ -43,12 +44,15 @@
     <!-- PAGE 1: Pure Dazed x Gabbriette Editorial Magazine -->
     <section class="home-view" id="home-view">
       <div class="container">
-        <!-- Dazed Split Masthead: [ Photo ] [ BUY CULTURE ] -->
+        <!-- Dazed Split Masthead: [ Close-up Photo ] [ BUY CULTURE ] -->
         <div class="dazed-hero">
           <div class="dazed-hero-photo">
-            <img src="assets/images/prod-coat.jpg" alt="BUY CULTURE" loading="eager" />
+            <img src="assets/images/dazed-closeup.jpg" alt="BUY CULTURE" loading="eager" />
           </div>
           <div class="dazed-hero-wordmark" id="site-name">BUY<br />CULTURE</div>
+          <svg class="dazed-ink-line" viewBox="0 0 600 120" fill="none" aria-hidden="true">
+            <path d="M180 105 C 260 25, 340 45, 580 55" stroke="#000" stroke-width="1.3" />
+          </svg>
         </div>
 
         <!-- Block 1: ОДЕЖДА (Dazed Asymmetric Collage + Red X + R E A D M O R E) -->
@@ -61,7 +65,7 @@
             <div class="collage-tall">
               <img
                 id="hero-img-clothing"
-                src="assets/images/hero-clothing.jpg"
+                src="assets/images/editorial-clothing.jpg"
                 alt="Одежда из европейских бутиков"
                 loading="eager"
               />
@@ -90,7 +94,13 @@
         </article>
       </div>
 
-      <!-- Gabbriette Full-Bleed Black Filmstrip -->
+      <!-- Gabbriette Eyes Crop + Black Filmstrip -->
+      <div class="container">
+        <div class="gabbriette-eyes-crop">
+          <img src="assets/images/gabbriette-eyes.jpg" alt="Editorial gaze" loading="lazy" />
+        </div>
+      </div>
+
       <section class="gabbriette-strip">
         <div class="container">
           <div class="strip-meta">
@@ -99,13 +109,16 @@
           </div>
           <div class="strip-grid">
             <button type="button" class="strip-item" data-select-section="clothing">
+              <img src="assets/images/editorial-clothing.jpg" alt="Runway" loading="lazy" />
+            </button>
+            <button type="button" class="strip-item" data-select-section="clothing">
               <img src="assets/images/prod-coat.jpg" alt="Totême" loading="lazy" />
             </button>
             <button type="button" class="strip-item" data-select-section="clothing">
               <img src="assets/images/prod-bag.jpg" alt="Jacquemus" loading="lazy" />
             </button>
-            <button type="button" class="strip-item" data-select-section="clothing">
-              <img src="assets/images/prod-dress.jpg" alt="Max Mara" loading="lazy" />
+            <button type="button" class="strip-item" data-select-section="cosmetics">
+              <img src="assets/images/editorial-cosmetics.jpg" alt="Beauty" loading="lazy" />
             </button>
             <button type="button" class="strip-item" data-select-section="cosmetics">
               <img src="assets/images/prod-perfume.jpg" alt="Byredo" loading="lazy" />
@@ -113,14 +126,11 @@
             <button type="button" class="strip-item" data-select-section="cosmetics">
               <img src="assets/images/prod-cream.jpg" alt="Augustinus Bader" loading="lazy" />
             </button>
-            <button type="button" class="strip-item" data-select-section="cosmetics">
-              <img src="assets/images/prod-lipstick.jpg" alt="Sisley" loading="lazy" />
-            </button>
           </div>
         </div>
       </section>
 
-      <!-- Block 2: КОСМЕТИКА (Dazed 3-Photo Editorial Strip) -->
+      <!-- Block 2: КОСМЕТИКА (Dazed 3-Photo Editorial Strip with overlaid READ MORE) -->
       <div class="container">
         <article class="dazed-triple-block">
           <div class="dazed-triple-left">
@@ -151,13 +161,15 @@
             <div class="triple-photo">
               <img
                 id="hero-img-cosmetics"
-                src="assets/images/hero-cosmetics.jpg"
+                src="assets/images/editorial-cosmetics.jpg"
                 alt="Косметика"
                 loading="eager"
               />
+              <span class="triple-overlay-word triple-overlay-word--white">О Т К Р Ы Т Ь</span>
             </div>
             <div class="triple-photo">
               <img src="assets/images/prod-perfume.jpg" alt="Byredo" loading="eager" />
+              <span class="triple-overlay-word triple-overlay-word--red">К А Т А Л О Г</span>
             </div>
           </div>
         </article>

@@ -5,12 +5,12 @@
     "heroEyebrow": "ЕВРОПА · СЕЛЕКТ ДЛЯ БАЙЕРОВ",
     "heroTitle": "Одежда и косметика",
     "heroSubtitle": "Прямой выкуп из европейских бутиков",
-    "clothingButtonTitle": "Одежда",
-    "clothingButtonSubtitle": "Totême, Jacquemus, Max Mara, Acne Studios",
-    "clothingButtonImage": "assets/images/hero-clothing.jpg",
-    "cosmeticsButtonTitle": "Косметика",
-    "cosmeticsButtonSubtitle": "Byredo, Augustinus Bader, Sisley, Diptyque",
-    "cosmeticsButtonImage": "assets/images/hero-cosmetics.jpg",
+    "clothingButtonTitle": "ОДЕЖДА ИЗ ЕВРОПЕЙСКИХ БУТИКОВ",
+    "clothingButtonSubtitle": "Totême, Jacquemus, Max Mara, Acne Studios — прямой выкуп с чеками из флагманов Парижа, Милана и Стокгольма.",
+    "clothingButtonImage": "assets/images/editorial-clothing.jpg",
+    "cosmeticsButtonTitle": "КОСМЕТИКА И ПАРФЮМЕРИЯ:",
+    "cosmeticsButtonSubtitle": "BYREDO · AUGUSTINUS BADER · SISLEY · DIPTYQUE — НИШЕВЫЙ УХОД И АРОМАТЫ ИЗ БУТИКОВ ЕВРОПЫ.",
+    "cosmeticsButtonImage": "assets/images/editorial-cosmetics.jpg",
     "eurToRub": 103.5,
     "buyerFeePercent": 10,
     "telegramHandle": "buyculture_buyer",
@@ -139,7 +139,7 @@
         "S/M",
         "M/L"
       ],
-      "image": "assets/images/hero-clothing.jpg",
+      "image": "assets/images/editorial-clothing.jpg",
       "sourceUrl": "https://www.acnestudios.com",
       "description": "Невесомый объёмный джемпер из вычесанного мохера и кашемира. Выкупается напрямую во флагманском бутике в Стокгольме с полным комплектом упаковки."
     },
@@ -203,7 +203,7 @@
       "sizes": [
         "Set 75 ml + 190 g"
       ],
-      "image": "assets/images/hero-cosmetics.jpg",
+      "image": "assets/images/editorial-cosmetics.jpg",
       "sourceUrl": "https://www.diptyqueparis.com",
       "description": "Подарочный сет из бутика на бульваре Сен-Жермен: свежая цветочная композиция дамасской розы и личи в сочетании с культовой парфюмированной свечой."
     }

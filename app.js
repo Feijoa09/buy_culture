@@ -198,9 +198,7 @@
     const pageTitleEl = document.getElementById("catalog-page-title");
     if (pageTitleEl) {
       pageTitleEl.textContent =
-        state.activeSection === "cosmetics"
-          ? s.cosmeticsButtonTitle || "КОСМЕТИКА"
-          : s.clothingButtonTitle || "ОДЕЖДА";
+        state.activeSection === "cosmetics" ? "КОСМЕТИКА" : "ОДЕЖДА";
     }
 
     document.querySelectorAll("[data-nav]").forEach((el) => {
