@@ -1,13 +1,13 @@
 :root {
   --white: #ffffff;
-  --off-white: #f7f7f7;
-  --black: #0d0d0d;
-  --black-soft: rgba(13, 13, 13, 0.72);
-  --black-muted: rgba(13, 13, 13, 0.46);
+  --off-white: #f6f6f6;
+  --black: #0a0a0a;
+  --black-soft: rgba(10, 10, 10, 0.72);
+  --black-muted: rgba(10, 10, 10, 0.45);
   --pink: #e8c2c8;
   --pink-soft: #f5e6e8;
-  --hairline: rgba(13, 13, 13, 0.1);
-  --hairline-strong: rgba(13, 13, 13, 0.24);
+  --hairline: rgba(10, 10, 10, 0.11);
+  --hairline-strong: rgba(10, 10, 10, 0.25);
 
   --font-brand: "Big Shoulders Display", sans-serif;
   --font-main: "Manrope", -apple-system, BlinkMacSystemFont, sans-serif;
@@ -63,13 +63,13 @@ button {
   position: sticky;
   top: 0;
   z-index: 40;
-  background: rgba(255, 255, 255, 0.92);
+  background: rgba(255, 255, 255, 0.94);
   backdrop-filter: blur(12px);
   border-bottom: 1px solid var(--hairline);
 }
 
 .header-inner {
-  min-height: 64px;
+  min-height: 62px;
   display: grid;
   grid-template-columns: 1fr auto 1fr;
   align-items: center;
@@ -79,16 +79,16 @@ button {
 .header-nav {
   display: flex;
   align-items: center;
-  gap: 24px;
+  gap: 22px;
 }
 
 .nav-link {
   background: none;
   border: none;
   padding: 4px 0;
-  font-size: 12px;
-  font-weight: 600;
-  letter-spacing: 0.06em;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
   text-transform: uppercase;
   color: var(--black-muted);
   position: relative;
@@ -125,9 +125,9 @@ button {
 .brand-name {
   font-family: var(--font-brand);
   font-size: 36px;
-  font-weight: 800;
-  letter-spacing: 0.04em;
-  line-height: 0.9;
+  font-weight: 900;
+  letter-spacing: 0.03em;
+  line-height: 0.88;
   text-transform: uppercase;
 }
 
@@ -145,7 +145,7 @@ button {
   background: var(--black);
   color: var(--white);
   border: none;
-  padding: 8px 15px;
+  padding: 7px 14px;
   font-size: 11px;
   font-weight: 700;
   letter-spacing: 0.08em;
@@ -160,8 +160,8 @@ button {
 
 .cart-badge {
   background: rgba(255, 255, 255, 0.22);
-  min-width: 19px;
-  height: 19px;
+  min-width: 18px;
+  height: 18px;
   padding: 0 5px;
   display: inline-flex;
   align-items: center;
@@ -171,192 +171,269 @@ button {
 }
 
 .btn-cart:hover .cart-badge {
-  background: rgba(13, 13, 13, 0.14);
+  background: rgba(10, 10, 10, 0.15);
 }
 
-/* PAGE 1: Gabbriette Editorial Home */
+/* PAGE 1: Dazed x Gabbriette Masthead & Collage */
 .home-view {
-  padding-top: 18px;
+  padding-top: 20px;
 }
 
-.editorial-meta-strip {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 12px;
-  font-size: 10px;
-  font-weight: 600;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-  color: var(--black-muted);
-  padding-bottom: 22px;
+.masthead-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.05fr;
+  gap: 24px;
+  align-items: stretch;
+  padding-bottom: 52px;
   border-bottom: 1px solid var(--hairline);
 }
 
-.editorial-hero-grid {
-  display: grid;
-  grid-template-columns: 1.3fr 0.7fr;
-  gap: 32px;
-  align-items: end;
-  padding: 28px 0 36px;
+.masthead-photo {
+  position: relative;
+  min-height: 410px;
+  max-height: 460px;
+  overflow: hidden;
+  background: var(--off-white);
 }
 
-.hero-eyebrow {
-  margin: 0 0 8px;
-  font-size: 11px;
+.masthead-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.masthead-photo-label {
+  position: absolute;
+  left: 16px;
+  bottom: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.pink-display-sm {
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--pink);
+  background: rgba(10, 10, 10, 0.78);
+  padding: 4px 10px;
+  width: fit-content;
+}
+
+.micro-line {
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  color: var(--white);
+  background: rgba(10, 10, 10, 0.65);
+  padding: 3px 10px;
+  width: fit-content;
+}
+
+.masthead-type {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 4px 0;
+}
+
+.masthead-meta-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  font-size: 10px;
   font-weight: 700;
   letter-spacing: 0.14em;
   text-transform: uppercase;
   color: var(--black-muted);
 }
 
-.hero-title {
-  margin: 0 0 10px;
-  font-family: var(--font-main);
-  font-size: clamp(34px, 5vw, 58px);
-  font-weight: 800;
-  line-height: 0.94;
-  letter-spacing: -0.03em;
+.masthead-giant-title {
+  font-family: var(--font-brand);
+  font-size: clamp(78px, 10.5vw, 146px);
+  font-weight: 900;
+  line-height: 0.8;
+  letter-spacing: -0.01em;
   text-transform: uppercase;
-  color: var(--pink);
+  color: var(--black);
+  margin: 14px 0;
+  user-select: none;
+}
+
+.masthead-bottom {
+  border-top: 1px solid var(--hairline);
+  padding-top: 14px;
+}
+
+.hero-title {
+  margin: 0 0 6px;
+  font-size: 16px;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--black);
 }
 
 .hero-subtitle {
   margin: 0;
-  font-size: 13px;
+  font-size: 12px;
   color: var(--black-soft);
-  max-width: 480px;
+  max-width: 440px;
 }
 
-.editorial-hero-right {
-  display: flex;
-  justify-content: flex-end;
+/* Asymmetric Zine Split Blocks (ОДЕЖДА & КОСМЕТИКА) */
+.zine-split-block {
+  display: grid;
+  grid-template-columns: 0.95fr 1.15fr;
+  gap: 40px;
+  align-items: center;
+  padding: 56px 0;
 }
 
-.hero-manifesto {
+.zine-split-block--cosmetics {
+  grid-template-columns: 1.15fr 0.95fr;
+}
+
+.zine-copy-col {
   display: flex;
   flex-direction: column;
-  gap: 6px;
+  gap: 14px;
+}
+
+.zine-index {
   font-size: 10px;
   font-weight: 700;
-  letter-spacing: 0.12em;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--black-muted);
+}
+
+.zine-pink-heading {
+  margin: 0;
+  font-family: var(--font-main);
+  font-size: clamp(42px, 5.4vw, 68px);
+  font-weight: 800;
+  line-height: 0.9;
+  letter-spacing: -0.04em;
+  text-transform: uppercase;
+  color: var(--pink);
+}
+
+.zine-bold-lead {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.4;
+  letter-spacing: 0.01em;
   text-transform: uppercase;
   color: var(--black);
-  border-left: 2px solid var(--pink);
-  padding-left: 14px;
+  max-width: 440px;
 }
 
-/* Dual Asymmetric Editorial Photo Buttons (Gabbriette style) */
-.dual-editorial-grid {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 34px;
-  align-items: start;
-  padding-bottom: 56px;
-}
-
-.editorial-choice-card {
+.zine-meta-row {
   display: flex;
-  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+  padding-top: 14px;
+  border-top: 1px solid var(--hairline);
+}
+
+.zine-count {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--black-muted);
+}
+
+.zine-read-more {
+  background: none;
+  border: none;
+  padding: 4px 0;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--black);
+  transition: color 0.18s ease, transform 0.18s ease;
+}
+
+.zine-read-more:hover {
+  color: var(--pink);
+  transform: translateX(4px);
+}
+
+/* Overlapping 2-Photo Collage Buttons */
+.zine-collage-btn {
+  position: relative;
+  display: block;
   width: 100%;
-  padding: 0;
+  padding: 0 0 36px 44px;
   border: none;
   background: transparent;
   text-align: left;
 }
 
-.editorial-choice-card--offset {
-  margin-top: 38px;
+.zine-collage-btn--left {
+  padding: 0 44px 36px 0;
 }
 
-.choice-header {
-  display: flex;
-  justify-content: space-between;
-  align-items: baseline;
-  gap: 12px;
-  margin-bottom: 8px;
-}
-
-.choice-pink-title {
-  margin: 0;
-  font-family: var(--font-main);
-  font-size: clamp(30px, 3.8vw, 46px);
-  font-weight: 800;
-  line-height: 0.94;
-  letter-spacing: -0.03em;
-  text-transform: uppercase;
-  color: var(--pink);
-  transition: color 0.2s ease;
-}
-
-.editorial-choice-card:hover .choice-pink-title {
-  color: var(--black);
-}
-
-.choice-count {
-  font-size: 10px;
-  font-weight: 700;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-  color: var(--black-muted);
-}
-
-.choice-photo-wrap {
+.collage-main-photo {
   width: 100%;
-  height: 390px;
+  height: 410px;
   overflow: hidden;
   background: var(--off-white);
 }
 
-.choice-photo-wrap img {
+.collage-main-photo img {
   width: 100%;
   height: 100%;
   object-fit: cover;
   transition: transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
-.editorial-choice-card:hover .choice-photo-wrap img {
+.zine-collage-btn:hover .collage-main-photo img {
   transform: scale(1.035);
 }
 
-.choice-footer {
-  padding-top: 12px;
-  display: flex;
-  justify-content: space-between;
-  align-items: baseline;
-  gap: 12px;
-  border-bottom: 1px solid var(--hairline);
-  padding-bottom: 12px;
+.collage-inset-photo {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 175px;
+  height: 220px;
+  overflow: hidden;
+  background: var(--off-white);
+  box-shadow: 0 18px 40px rgba(10, 10, 10, 0.18);
+  border: 4px solid var(--white);
 }
 
-.choice-sub {
-  margin: 0;
-  font-size: 11px;
-  font-weight: 600;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
-  color: var(--black-soft);
+.collage-inset-photo--right {
+  left: auto;
+  right: 0;
 }
 
-.choice-read-more {
-  font-size: 11px;
-  font-weight: 800;
-  letter-spacing: 0.14em;
-  color: var(--black);
-  white-space: nowrap;
-  transition: color 0.18s ease, transform 0.18s ease;
+.collage-inset-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
-.editorial-choice-card:hover .choice-read-more {
-  color: var(--pink);
-  transform: translateX(4px);
+.zine-collage-btn:hover .collage-inset-photo img {
+  transform: scale(1.05);
 }
 
-/* Dark Editorial Strip (Gabbriette THE RUNWAY / MOOD band) */
+/* Full-Bleed Black Archive Strip (Gabbriette THE RUNWAY / ARCHIVE) */
 .dark-editorial-band {
   background: var(--black);
   color: var(--white);
-  padding: 28px 0 36px;
+  padding: 28px 0 34px;
 }
 
 .dark-band-head {
@@ -364,26 +441,26 @@ button {
   justify-content: space-between;
   align-items: baseline;
   gap: 12px;
-  margin-bottom: 16px;
+  margin-bottom: 14px;
 }
 
 .dark-band-title {
   font-size: 12px;
-  font-weight: 700;
+  font-weight: 800;
   letter-spacing: 0.14em;
   color: var(--pink);
 }
 
 .dark-band-note {
   font-size: 10px;
-  letter-spacing: 0.12em;
+  letter-spacing: 0.14em;
   color: rgba(255, 255, 255, 0.54);
 }
 
 .dark-thumb-strip {
   display: grid;
   grid-template-columns: repeat(6, minmax(0, 1fr));
-  gap: 10px;
+  gap: 8px;
 }
 
 .dark-thumb {
@@ -428,7 +505,7 @@ button {
   padding: 4px 0;
   font-size: 11px;
   font-weight: 700;
-  letter-spacing: 0.1em;
+  letter-spacing: 0.12em;
   text-transform: uppercase;
   color: var(--black-soft);
   transition: color 0.16s ease, transform 0.16s ease;
@@ -442,10 +519,10 @@ button {
 .catalog-page-title {
   margin: 0;
   font-family: var(--font-main);
-  font-size: clamp(32px, 4.2vw, 50px);
+  font-size: clamp(34px, 4.5vw, 54px);
   font-weight: 800;
-  line-height: 0.96;
-  letter-spacing: -0.03em;
+  line-height: 0.92;
+  letter-spacing: -0.04em;
   text-transform: uppercase;
   color: var(--pink);
 }
@@ -473,9 +550,9 @@ button {
   border: none;
   background: transparent;
   padding: 4px 0;
-  font-size: 13px;
-  font-weight: 600;
-  letter-spacing: 0.04em;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
   text-transform: uppercase;
   color: var(--black-muted);
   display: inline-flex;
@@ -565,9 +642,9 @@ button {
 .brands-heading {
   margin: 0;
   font-family: var(--font-main);
-  font-size: 13px;
+  font-size: 12px;
   font-weight: 700;
-  letter-spacing: 0.12em;
+  letter-spacing: 0.14em;
   text-transform: uppercase;
   color: var(--black-muted);
 }
@@ -781,7 +858,7 @@ button {
   font-size: 17px;
   font-weight: 500;
   line-height: 1;
-  transition: background-color 0.16s ease, color 0.16s ease, border-color 0.16s ease;
+  transition: background-color 0.16s ease, color 0.16s ease;
 }
 
 .btn-add-mini:hover {
@@ -855,12 +932,11 @@ button {
   color: var(--black-soft);
 }
 
-/* Gabbriette Dark Footer */
+/* Gabbriette BOOKING-Style Black Footer */
 .site-footer {
   background: var(--black);
   color: var(--white);
-  border-top: 1px solid rgba(255, 255, 255, 0.08);
-  padding: 32px 0;
+  padding: 36px 0;
 }
 
 .footer-inner {
@@ -873,17 +949,17 @@ button {
 
 .footer-brand {
   font-family: var(--font-brand);
-  font-size: 32px;
-  font-weight: 800;
+  font-size: 34px;
+  font-weight: 900;
   letter-spacing: 0.04em;
-  line-height: 1;
+  line-height: 0.95;
   color: var(--pink);
 }
 
 .footer-note {
   margin: 6px 0 0;
-  font-size: 11px;
-  letter-spacing: 0.1em;
+  font-size: 10px;
+  letter-spacing: 0.14em;
   text-transform: uppercase;
   color: rgba(255, 255, 255, 0.56);
 }
@@ -897,9 +973,9 @@ button {
 .footer-link {
   background: none;
   border: none;
-  font-size: 12px;
-  font-weight: 600;
-  letter-spacing: 0.06em;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
   text-transform: uppercase;
   color: rgba(255, 255, 255, 0.72);
   padding: 0;
@@ -915,7 +991,7 @@ button {
   position: fixed;
   inset: 0;
   z-index: 80;
-  background: rgba(13, 13, 13, 0.45);
+  background: rgba(10, 10, 10, 0.45);
   backdrop-filter: blur(6px);
   display: flex;
   align-items: center;
@@ -932,7 +1008,7 @@ button {
   position: relative;
   background: var(--white);
   border: 1px solid var(--hairline);
-  box-shadow: 0 28px 70px rgba(13, 13, 13, 0.22);
+  box-shadow: 0 28px 70px rgba(10, 10, 10, 0.24);
   max-height: 92vh;
   overflow: hidden;
   display: flex;
@@ -1298,25 +1374,27 @@ button {
   .brand-wordmark {
     text-align: left;
   }
-  .editorial-meta-strip {
-    display: none;
-  }
-  .editorial-hero-grid {
+  .masthead-grid,
+  .zine-split-block,
+  .zine-split-block--cosmetics {
     grid-template-columns: 1fr;
-    gap: 18px;
+    gap: 24px;
   }
-  .editorial-hero-right {
-    justify-content: flex-start;
+  .masthead-photo {
+    min-height: 290px;
   }
-  .dual-editorial-grid {
-    grid-template-columns: 1fr;
-    gap: 28px;
+  .zine-collage-btn {
+    padding: 0 0 24px 24px;
   }
-  .editorial-choice-card--offset {
-    margin-top: 0;
+  .zine-collage-btn--left {
+    padding: 0 24px 24px 0;
   }
-  .choice-photo-wrap {
-    height: 300px;
+  .collage-main-photo {
+    height: 310px;
+  }
+  .collage-inset-photo {
+    width: 130px;
+    height: 165px;
   }
   .dark-thumb-strip {
     grid-template-columns: repeat(3, minmax(0, 1fr));

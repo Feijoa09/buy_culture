@@ -7,13 +7,13 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
-    href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800&family=Manrope:wght@400;500;600;700;800&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&family=Manrope:wght@400;500;600;700;800&display=swap"
     rel="stylesheet"
   />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <!-- Editorial Header -->
+  <!-- Minimalist Magazine Top Bar (Dazed / Gabbriette) -->
   <header class="site-header">
     <div class="container header-inner">
       <nav class="header-nav" aria-label="Разделы">
@@ -37,47 +37,62 @@
   </header>
 
   <main id="top">
-    <!-- PAGE 1: Gabbriette Editorial Magazine Home -->
+    <!-- PAGE 1: Gabbriette x Dazed Magazine Concept -->
     <section class="home-view" id="home-view">
+      <!-- Top Dazed-style Split Masthead: Full-Bleed Photo + Giant Condensed Title -->
       <div class="container">
-        <!-- Top Micro Meta Strip -->
-        <div class="editorial-meta-strip">
-          <span id="site-tagline">PARIS · MILAN · STOCKHOLM</span>
-          <span id="announcement-text">ДОСТАВКА ИЗ ЕВРОПЫ 7–14 ДНЕЙ</span>
-          <span id="eur-rate-pill">1 € = 103.5 ₽</span>
-        </div>
-
-        <!-- Asymmetric Editorial Intro (Gabbriette top block) -->
-        <div class="editorial-hero-grid">
-          <div class="editorial-hero-left">
-            <p class="hero-eyebrow" id="hero-eyebrow">ЕВРОПА · СЕЛЕКТ ДЛЯ БАЙЕРОВ</p>
-            <h1 class="hero-title" id="hero-title">ОДЕЖДА И КОСМЕТИКА</h1>
-            <p class="hero-subtitle" id="hero-subtitle">
-              Прямой выкуп из официальных европейских бутиков с чеками и быстрой авиадоставкой.
-            </p>
+        <div class="masthead-grid">
+          <div class="masthead-photo">
+            <img src="assets/images/prod-coat.jpg" alt="European Fashion Select" loading="eager" />
+            <div class="masthead-photo-label">
+              <span class="pink-display-sm" id="hero-eyebrow">ЕВРОПА · СЕЛЕКТ ДЛЯ БАЙЕРОВ</span>
+              <span class="micro-line" id="site-tagline">PARIS · MILAN · STOCKHOLM</span>
+            </div>
           </div>
-          <div class="editorial-hero-right">
-            <div class="hero-manifesto">
-              <span>01 / ОРИГИНАЛЫ ИЗ БУТИКОВ</span>
-              <span>02 / ПРОЗРАЧНЫЙ КУРС EUR → RUB</span>
-              <span>03 / ЗАЯВКА БАЙЕРУ В TELEGRAM</span>
+
+          <div class="masthead-type">
+            <div class="masthead-meta-row">
+              <span id="announcement-text">ДОСТАВКА 7–14 ДНЕЙ</span>
+              <span id="eur-rate-pill">1 € = 103.5 ₽</span>
+            </div>
+            <div class="masthead-giant-title" aria-hidden="true">BUY<br />CULTURE</div>
+            <div class="masthead-bottom">
+              <h1 class="hero-title" id="hero-title">ОДЕЖДА И КОСМЕТИКА</h1>
+              <p class="hero-subtitle" id="hero-subtitle">
+                Прямой выкуп оригиналов из бутиков Европы с чеками и быстрой авиадоставкой.
+              </p>
             </div>
           </div>
         </div>
 
-        <!-- Two Asymmetric Editorial Photo Buttons (ОДЕЖДА / КОСМЕТИКА) -->
-        <div class="dual-editorial-grid" role="group" aria-label="Выбор раздела: Одежда или Косметика">
+        <!-- SECTION 01: ОДЕЖДА (Asymmetric Gabbriette "HELLO PEOPLE / ABOUT ME" Collage) -->
+        <div class="zine-split-block zine-split-block--clothing">
+          <div class="zine-copy-col">
+            <div class="zine-index">01 / FASHION</div>
+            <h2 class="zine-pink-heading" id="label-clothing-title">ОДЕЖДА</h2>
+            <p class="zine-bold-lead" id="label-clothing-sub">
+              TOTÊME, JACQUEMUS, MAX MARA, ACNE STUDIOS — ПРЯМОЙ ВЫКУП В ПАРИЖЕ, МИЛАНЕ И СТОКГОЛЬМЕ.
+            </p>
+            <div class="zine-meta-row">
+              <span class="zine-count" id="count-clothing-badge">4 ПОЗИЦИИ</span>
+              <button
+                type="button"
+                class="zine-read-more"
+                id="hero-btn-clothing"
+                data-select-section="clothing"
+              >
+                О Т К Р Ы Т Ь &nbsp; О Д Е Ж Д У &nbsp; →
+              </button>
+            </div>
+          </div>
+
           <button
             type="button"
-            class="editorial-choice-card"
-            id="hero-btn-clothing"
+            class="zine-collage-btn"
             data-select-section="clothing"
+            aria-label="Открыть раздел Одежда"
           >
-            <div class="choice-header">
-              <h2 class="choice-pink-title" id="label-clothing-title">ОДЕЖДА</h2>
-              <span class="choice-count" id="count-clothing-badge">04 ПОЗИЦИИ</span>
-            </div>
-            <div class="choice-photo-wrap">
+            <div class="collage-main-photo">
               <img
                 id="hero-img-clothing"
                 src="assets/images/hero-clothing.jpg"
@@ -85,47 +100,18 @@
                 loading="eager"
               />
             </div>
-            <div class="choice-footer">
-              <p class="choice-sub" id="label-clothing-sub">
-                Totême, Jacquemus, Max Mara, Acne Studios
-              </p>
-              <span class="choice-read-more">О Т К Р Ы Т Ь &nbsp; →</span>
-            </div>
-          </button>
-
-          <button
-            type="button"
-            class="editorial-choice-card editorial-choice-card--offset"
-            id="hero-btn-cosmetics"
-            data-select-section="cosmetics"
-          >
-            <div class="choice-header">
-              <h2 class="choice-pink-title" id="label-cosmetics-title">КОСМЕТИКА</h2>
-              <span class="choice-count" id="count-cosmetics-badge">04 ПОЗИЦИИ</span>
-            </div>
-            <div class="choice-photo-wrap">
-              <img
-                id="hero-img-cosmetics"
-                src="assets/images/hero-cosmetics.jpg"
-                alt="Косметика и парфюмерия из Европы"
-                loading="eager"
-              />
-            </div>
-            <div class="choice-footer">
-              <p class="choice-sub" id="label-cosmetics-sub">
-                Byredo, Augustinus Bader, Sisley, Diptyque
-              </p>
-              <span class="choice-read-more">О Т К Р Ы Т Ь &nbsp; →</span>
+            <div class="collage-inset-photo">
+              <img src="assets/images/prod-bag.jpg" alt="Аксессуары из Парижа" loading="eager" />
             </div>
           </button>
         </div>
       </div>
 
-      <!-- Gabbriette Signature Dark Lookbook Strip -->
+      <!-- Full-Bleed Black Archive Strip (Gabbriette THE RUNWAY / ARCHIVE band) -->
       <div class="dark-editorial-band">
         <div class="container">
           <div class="dark-band-head">
-            <span class="dark-band-title">ARCHIVE / CURATED</span>
+            <span class="dark-band-title">THE ARCHIVE</span>
             <span class="dark-band-note">ПАРИЖ · МИЛАН · СТОКГОЛЬМ · МЮНХЕН</span>
           </div>
           <div class="dark-thumb-strip">
@@ -147,6 +133,49 @@
             <button type="button" class="dark-thumb" data-select-section="cosmetics">
               <img src="assets/images/prod-lipstick.jpg" alt="Sisley" loading="lazy" />
             </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- SECTION 02: КОСМЕТИКА (Asymmetric Dazed x Gabbriette Reversed Collage) -->
+      <div class="container">
+        <div class="zine-split-block zine-split-block--cosmetics">
+          <button
+            type="button"
+            class="zine-collage-btn zine-collage-btn--left"
+            data-select-section="cosmetics"
+            aria-label="Открыть раздел Косметика"
+          >
+            <div class="collage-main-photo">
+              <img
+                id="hero-img-cosmetics"
+                src="assets/images/hero-cosmetics.jpg"
+                alt="Косметика и парфюмерия из Европы"
+                loading="eager"
+              />
+            </div>
+            <div class="collage-inset-photo collage-inset-photo--right">
+              <img src="assets/images/prod-perfume.jpg" alt="Нишевая парфюмерия" loading="eager" />
+            </div>
+          </button>
+
+          <div class="zine-copy-col">
+            <div class="zine-index">02 / BEAUTY &amp; SCENT</div>
+            <h2 class="zine-pink-heading" id="label-cosmetics-title">КОСМЕТИКА</h2>
+            <p class="zine-bold-lead" id="label-cosmetics-sub">
+              BYREDO, AUGUSTINUS BADER, SISLEY, DIPTYQUE — НИШЕВАЯ ПАРФЮМЕРИЯ И КЛЕТОЧНЫЙ УХОД.
+            </p>
+            <div class="zine-meta-row">
+              <span class="zine-count" id="count-cosmetics-badge">4 ПОЗИЦИИ</span>
+              <button
+                type="button"
+                class="zine-read-more"
+                id="hero-btn-cosmetics"
+                data-select-section="cosmetics"
+              >
+                О Т К Р Ы Т Ь &nbsp; К О С М Е Т И К У &nbsp; →
+              </button>
+            </div>
           </div>
         </div>
       </div>
@@ -205,7 +234,7 @@
     </section>
   </main>
 
-  <!-- Gabbriette Dark Booking-Style Footer -->
+  <!-- Gabbriette BOOKING-Style Black Footer -->
   <footer class="site-footer">
     <div class="container footer-inner">
       <div>
