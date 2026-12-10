@@ -64,6 +64,13 @@
       "tagline": "Корейский уход и хиты Sephora"
     },
     {
+      "id": "body-bath",
+      "name": "Body & Bath",
+      "section": "cosmetics",
+      "country": "Уход для тела · Sephora Рим",
+      "tagline": "Кремы, мисты, скрабы и уход для тела"
+    },
+    {
       "id": "zara-beauty",
       "name": "Zara Beauty",
       "section": "cosmetics",
@@ -6363,6 +6370,3531 @@
       "image": "assets/uploads/kbeauty-264.jpg",
       "sourceUrl": "https://www.sephora.it/p/nutritious-melting-soft-creme-mask---maschera-viso-P10048599.html",
       "description": "Корейский уход / хит Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-001",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "SOL DE JANEIRO — Brazilian Crush Body Fragrance Mist",
+      "priceEur": 26,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-001.jpg",
+      "sourceUrl": "https://www.sephora.it/p/brazilian-crush-body-fragrance-mist---spray-profumato-corpo-P3347006.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-002",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "SOL DE JANEIRO — Bum Bum Jet Set",
+      "priceEur": 24.75,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-002.jpg",
+      "sourceUrl": "https://www.sephora.it/p/bum-bum-jet-set---mini-set-per-la-cura-dei-capelli-P10014446.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-003",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "SOL DE JANEIRO — Body Badalada™ Vitamin-Infused Lotion 62",
+      "priceEur": 15,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-003.jpg",
+      "sourceUrl": "https://www.sephora.it/p/body-badalada--vitamin-infused-lotion-62---lozione-idratante-leggera-P1000213749.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-004",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "SOL DE JANEIRO — Bom Dia Bright  Jet Set",
+      "priceEur": 23.1,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-004.jpg",
+      "sourceUrl": "https://www.sephora.it/p/bom-dia-bright--jet-set---set-per-il-corpo-P10052742.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-005",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "SOL DE JANEIRO — Delicia Drench  Jet Set",
+      "priceEur": 24.75,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-005.jpg",
+      "sourceUrl": "https://www.sephora.it/p/delicia-drench--jet-set---set-per-il-corpo-P1000205590.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-006",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "SEPHORA COLLECTION — Mini Mist Ornament",
+      "priceEur": 8.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-006.jpeg",
+      "sourceUrl": "https://www.sephora.it/p/mini-mist-ornament---cofanetto-crema-e-mist-corpo-e-capelli-alla-ciliegia-P1000215870.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-007",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "SEPHORA COLLECTION — Feeling Cherry",
+      "priceEur": 18.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-007.jpeg",
+      "sourceUrl": "https://www.sephora.it/p/feeling-cherry---set-duo-crema-mani-e-olio-per-labbra-al-profumo-di-ciliegia-P1000215863.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-008",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "SOL DE JANEIRO — Beija Flor Jet Set",
+      "priceEur": 24.75,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-008.jpg",
+      "sourceUrl": "https://www.sephora.it/p/beija-flor-jet-set---set-di-prodotti-per-il-corpo-P10052396.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-009",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "SOL DE JANEIRO — Body E Sol",
+      "priceEur": 40,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-009.jpg",
+      "sourceUrl": "https://www.sephora.it/p/body-e-sol---set-con-lozione-idratante-e-mist-profumata-P1000215615.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-010",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "SEPHORA COLLECTION — Bath E Body Set",
+      "priceEur": 16.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-010.jpg",
+      "sourceUrl": "https://www.sephora.it/p/bath-e-body-set---cofanetto-bagno-e-corpo-vaniglia-e-latte-di-mandorla-P1000215853.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-011",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "SEPHORA COLLECTION — Crema Mani Idratante",
+      "priceEur": 7.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-011.jpeg",
+      "sourceUrl": "https://www.sephora.it/p/crema-mani-idratante---12h-di-idratazione-P1000213192.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-012",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "SEPHORA COLLECTION — Spray Detergente Mani",
+      "priceEur": 5.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-012.jpeg",
+      "sourceUrl": "https://www.sephora.it/p/spray-detergente-mani---formula-non-appiccicosa-e-ad-asciugatura-rapida-P1000213193.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-013",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "RITUALS — The Ritual Of Sakura",
+      "priceEur": 25.9,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-013.jpg",
+      "sourceUrl": "https://www.sephora.it/p/the-ritual-of-sakura---cofanetto-regalo-s-bagno-e-corpo-P1000215897.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-014",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "SEPHORA COLLECTION — Moisturizing Smoothing Hand Masks",
+      "priceEur": 5.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-014.jpeg",
+      "sourceUrl": "https://www.sephora.it/p/moisturizing-smoothing-hand-masks---maschera-mani-idratazione-15-minuti-P1000215861.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-015",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "RITUALS — The Ritual Of Sakura",
+      "priceEur": 39.9,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-015.jpg",
+      "sourceUrl": "https://www.sephora.it/p/the-ritual-of-sakura---cofanetto-regalo-m-bath-e-body-P1000215894.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-016",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "RITUALS — The Ritual Of Ayurveda",
+      "priceEur": 25.9,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-016.jpg",
+      "sourceUrl": "https://www.sephora.it/p/the-ritual-of-ayurveda---cofanetto-regalo-s-bagno-e-corpo-P1000215898.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-017",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "SEPHORA COLLECTION — Nourishing E Repairing Foot Masks",
+      "priceEur": 5.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-017.jpeg",
+      "sourceUrl": "https://www.sephora.it/p/nourishing-e-repairing-foot-masks---maschere-piedi-nutrienti-riparatrici-P1000215856.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-018",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "SEPHORA COLLECTION — Bath Bomb Set",
+      "priceEur": 9.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-018.jpeg",
+      "sourceUrl": "https://www.sephora.it/p/bath-bomb-set---set-di-bombe-da-bagno-profumo-pampepato-P1000215862.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-019",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "RITUALS — The Ritual Of Yozakura",
+      "priceEur": 25.9,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-019.jpg",
+      "sourceUrl": "https://www.sephora.it/p/the-ritual-of-yozakura---cofanetto-regalo-s-bath-e-body-P1000215991.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-020",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "SOL DE JANEIRO — Livin  A Vida Cheirosa",
+      "priceEur": 39,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-020.jpg",
+      "sourceUrl": "https://www.sephora.it/p/livin--a-vida-cheirosa---set-di-mist-profumate-P1000215983.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-021",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "SEPHORA COLLECTION — Hand Cream Duo",
+      "priceEur": 15.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-021.jpeg",
+      "sourceUrl": "https://www.sephora.it/p/hand-cream-duo---set-duo-di-creme-mani-idratanti-vaniglia-e-peonia-P1000215865.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-022",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "RITUALS — The Ritual Of Yozakura",
+      "priceEur": 39.9,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-022.jpeg",
+      "sourceUrl": "https://www.sephora.it/p/the-ritual-of-yozakura---cofanetto-regalo-m-bath-e-body-P1000215993.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-023",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "SOL DE JANEIRO — Splash Of Sol",
+      "priceEur": 40,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-023.jpg",
+      "sourceUrl": "https://www.sephora.it/p/splash-of-sol---set-con-lozione-corpo-rinfrescante-e-mist-profumata-P1000215981.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-024",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "GISOU — Brume Cheveux E Corps",
+      "priceEur": 29,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-024.jpg",
+      "sourceUrl": "https://www.sephora.it/p/brume-cheveux-e-corps---honey-dew-P1000214745.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-025",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "RITUALS — The Ritual Of Ayurveda",
+      "priceEur": 39.9,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-025.jpeg",
+      "sourceUrl": "https://www.sephora.it/p/the-ritual-of-ayurveda---cofanetto-regalo-m-bagno-e-corpo-P1000215992.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-026",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "SEPHORA COLLECTION — Balsamo Per Le Mani",
+      "priceEur": 4.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-026.jpg",
+      "sourceUrl": "https://www.sephora.it/p/balsamo-per-le-mani---10-ore-d-idratazione-P10057541.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-027",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "SOL DE JANEIRO — Body Badalada  Moisture Melting Lotion",
+      "priceEur": 15,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-027.jpg",
+      "sourceUrl": "https://www.sephora.it/p/body-badalada--moisture-melting-lotion---lozione-idratazione-intensa-24-ore-P1000213900.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-028",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "PHLUR — Vanilla Skin",
+      "priceEur": 28,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-028.jpg",
+      "sourceUrl": "https://www.sephora.it/p/vanilla-skin---mist-profumata-per-corpo-e-capelli-P10062738.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-029",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "RITUALS — Rituals Homme",
+      "priceEur": 25.9,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-029.jpeg",
+      "sourceUrl": "https://www.sephora.it/p/rituals-homme---cofanetto-regalo-s-bath-e-body-P1000215998.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-030",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "SOL DE JANEIRO — Cofanetto Get Ready With Me",
+      "priceEur": 30,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-030.jpg",
+      "sourceUrl": "https://www.sephora.it/p/cofanetto-get-ready-with-me---routine-trattamento-post-doccia-corpo-e-capelli-P1000217064.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-031",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "SOL DE JANEIRO — Brazilian Crush Cheirosa 71 Hair E Body Perfume Mist",
+      "priceEur": 26,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-031.jpg",
+      "sourceUrl": "https://www.sephora.it/p/brazilian-crush-cheirosa-71-hair-e-body-perfume-mist-P10049102.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-032",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "SOL DE JANEIRO — Body Badalada  Skin Refresh Water Lotion 48",
+      "priceEur": 19.5,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-032.jpg",
+      "sourceUrl": "https://www.sephora.it/p/body-badalada--skin-refresh-water-lotion-48---lozione-idratante-rinfrescante-P1000213642.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-033",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "SOL DE JANEIRO — Duo Corps Gourmand et Réconfortant 71",
+      "priceEur": 49,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-033.jpg",
+      "sourceUrl": "https://www.sephora.it/p/duo-corps-gourmand-et-r%C3%A9confortant-71---cofanetto-di-trattamento-per-il-corpo-P10062914.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-034",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "GISOU — Brume Cheveux E Corps",
+      "priceEur": 29,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-034.jpg",
+      "sourceUrl": "https://www.sephora.it/p/brume-cheveux-e-corps---cherry-glaze-P1000214744.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-035",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "SOL DE JANEIRO — Delicia Drench  Body Butter",
+      "priceEur": 22,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-035.jpg",
+      "sourceUrl": "https://www.sephora.it/p/delicia-drench--body-butter---burro-per-il-corpo-P1000202867.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-036",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "SOL DE JANEIRO — Brazilian Crush Cheirosa 68",
+      "priceEur": 26,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-036.jpg",
+      "sourceUrl": "https://www.sephora.it/p/brazilian-crush-cheirosa-68-perfume-mist-P10026082.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-037",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "RITUALS — The Ritual Of Karma",
+      "priceEur": 25.9,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-037.jpg",
+      "sourceUrl": "https://www.sephora.it/p/the-ritual-of-karma---cofanetto-regalo-s-bagno-e-corpo-P1000215895.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-038",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "SOL DE JANEIRO — Cheirosa Anywhere",
+      "priceEur": 49,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-038.jpg",
+      "sourceUrl": "https://www.sephora.it/p/cheirosa-anywhere---set-con-balsami-gel-profumati-e-mist-profumate-P1000215982.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-039",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "SEPHORA COLLECTION — Gel Doccia Delicato",
+      "priceEur": 9.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-039.jpeg",
+      "sourceUrl": "https://www.sephora.it/p/gel-doccia-delicato---detergente-e-idratante-P1000213195.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-040",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "SOL DE JANEIRO — Cheirosa 48 Perfume Mist",
+      "priceEur": 26,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-040.jpg",
+      "sourceUrl": "https://www.sephora.it/p/cheirosa-48-perfume-mist---spray-profumato-corpo-e-capelli-P10061509.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-041",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "RITUALS — Rituals Homme",
+      "priceEur": 39.9,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-041.jpeg",
+      "sourceUrl": "https://www.sephora.it/p/rituals-homme---cofanetto-regalo-m-bath-e-body-P1000215999.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-042",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "SEPHORA COLLECTION — Latte Per Il Corpo Idratante 24H",
+      "priceEur": 10.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-042.jpeg",
+      "sourceUrl": "https://www.sephora.it/p/latte-per-il-corpo-idratante-24h---nutriente-e-levigante-P1000213190.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-043",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "SEPHORA COLLECTION — Maschere Imbevute Per I Piedi",
+      "priceEur": 5.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-043.jpg",
+      "sourceUrl": "https://www.sephora.it/p/maschere-imbevute-per-i-piedi---idratazione-intensa-in-20-minuti-P10057543.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-044",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "SOL DE JANEIRO — Brazilian Bum Bum Cream",
+      "priceEur": 22,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-044.jpg",
+      "sourceUrl": "https://www.sephora.it/p/brazilian-bum-bum-cream---crema-corpo-brasiliana-bum-bum-P2947004.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-045",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "DIOR — Sauvage – Eau de Toilette Uomo, Note speziate, legnose e ambrate",
+      "priceEur": 80,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-045.jpg",
+      "sourceUrl": "https://www.sephora.it/p/sauvage---eau-de-toilette-P2266017.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-046",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "RITUALS — Rituals Homme",
+      "priceEur": 35.9,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-046.jpeg",
+      "sourceUrl": "https://www.sephora.it/p/rituals-homme---cofanetto-regalo-m-bagnoecorpo-P1000209234.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-047",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "RITUALS — The Ritual of Sakura",
+      "priceEur": 16.9,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-047.jpeg",
+      "sourceUrl": "https://www.sephora.it/p/the-ritual-of-sakura---scrub-per-il-corpo-P1000214517.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-048",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "RITUALS — The Ritual of Yozakura",
+      "priceEur": 59,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-048.jpeg",
+      "sourceUrl": "https://www.sephora.it/p/the-ritual-of-yozakura---large-gift-set-P1000212243.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-049",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "RITUALS — The Ritual of Yozakura",
+      "priceEur": 16.9,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-049.jpeg",
+      "sourceUrl": "https://www.sephora.it/p/the-ritual-of-yozakura---scrub-corpo-allo-zucchero-rosa-P1000214518.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-050",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "PATCHOLOGY — PoshPeel Pedicure",
+      "priceEur": 15.9,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-050.jpg",
+      "sourceUrl": "https://www.sephora.it/p/poshpeel-pedicure---maschera-in-tessuto-per-i-piedi-P3110020.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-051",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "RITUALS — The Ritual of Yozakura",
+      "priceEur": 10.9,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-051.jpeg",
+      "sourceUrl": "https://www.sephora.it/p/the-ritual-of-yozakura----gel-docciaschiuma-P1000206438.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-052",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "RITUALS — The Ritual Of Yozakura",
+      "priceEur": 35.9,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-052.jpeg",
+      "sourceUrl": "https://www.sephora.it/p/the-ritual-of-yozakura---cofanetto-m-bagno-e-corpo-P1000209228.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-053",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "RITUALS — Rituals",
+      "priceEur": 29.9,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-053.jpeg",
+      "sourceUrl": "https://www.sephora.it/p/rituals---cofanetto-regalo-bestseller-P1000215994.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-054",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "SEPHORA COLLECTION — Bath E Body Set",
+      "priceEur": 29.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-054.jpg",
+      "sourceUrl": "https://www.sephora.it/p/bath-e-body-set---cofanetto-bagno-e-corpo-peonia-e-zenzero-P1000215851.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-055",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "RITUALS — Rituals",
+      "priceEur": 49.9,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-055.jpeg",
+      "sourceUrl": "https://www.sephora.it/p/rituals---cofanetto-regalo-essenziali-scintillanti-P1000215995.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-056",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "VALENTINO — Born In Roma Vanilla Bliss",
+      "priceEur": 49,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-056.jpg",
+      "sourceUrl": "https://www.sephora.it/p/born-in-roma-vanilla-bliss---acqua-profumata-per-capelli-e-corpo-P1000214375.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-057",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "FENTY SKIN — Allover Body Mist Vanilla Flowers",
+      "priceEur": 19.9,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-057.jpg",
+      "sourceUrl": "https://www.sephora.it/p/allover-body-mist-vanilla-flowers---bruma-profumata-per-il-corpo-P10063844.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-058",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "SOL DE JANEIRO — Cheirosa 87",
+      "priceEur": 26,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-058.jpg",
+      "sourceUrl": "https://www.sephora.it/p/rio-radiance---spray-profumato-P10049235.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-059",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "RITUALS — The Ritual Of Sakura",
+      "priceEur": 69.9,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-059.jpg",
+      "sourceUrl": "https://www.sephora.it/p/the-ritual-of-sakura---cofanetto-regalo-l-bath-e-body-P1000215997.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-060",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "MERCI HANDY — Gel Detergente Mani",
+      "priceEur": 3.5,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-060.jpg",
+      "sourceUrl": "https://www.sephora.it/p/gel-detergente-mani---collezione-zodiaco-P4030090.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-061",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "PHLUR — Heavy Cream",
+      "priceEur": 28,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-061.jpg",
+      "sourceUrl": "https://www.sephora.it/p/heavy-cream---mist-profumata-per-corpo-e-capelli-P10062721.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-062",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "SOL DE JANEIRO — Brazilian 4Play Shower Cream Gel",
+      "priceEur": 11,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-062.jpg",
+      "sourceUrl": "https://www.sephora.it/p/brazilian-4play-shower-cream-gel---gel-crema-P10049826.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-063",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "SEPHORA COLLECTION — Bomba Da Bagno Effervescente",
+      "priceEur": 3.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-063.jpeg",
+      "sourceUrl": "https://www.sephora.it/p/bomba-da-bagno-effervescente---colora-e-profuma-il-tuo-bagno-P1000213191.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-064",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "MERCI HANDY — Hand Cleansing Spray",
+      "priceEur": 8,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-064.jpg",
+      "sourceUrl": "https://www.sephora.it/p/hand-cleansing-spray---spray-detergente-mani-P1000211909.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-065",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "SEPHORA COLLECTION — Burro Montato Per Il Corpo Nutriente",
+      "priceEur": 14.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-065.jpeg",
+      "sourceUrl": "https://www.sephora.it/p/burro-montato-per-il-corpo-nutriente---idratazione-24-ore-su-24-P1000213189.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-066",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "RITUALS — The Ritual of Ayurveda",
+      "priceEur": 10.9,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-066.jpg",
+      "sourceUrl": "https://www.sephora.it/p/the-ritual-of-ayurveda-foaming-shower-gel---docciaschiuma-in-gel-P3108004.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-067",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "RITUALS — The Ritual of Karma",
+      "priceEur": 16.9,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-067.jpeg",
+      "sourceUrl": "https://www.sephora.it/p/the-ritual-of-karma---scrub-per-il-corpo-P1000214522.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-068",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "CHANEL — LA CRÈME MAIN TEXTURE RICHE",
+      "priceEur": 64,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-068.jpg",
+      "sourceUrl": "https://www.sephora.it/p/la-cr%C3%A8me-main-texture-riche---nutre%2C-protegge%2C-illumina-P1000203006.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-069",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "SOL DE JANEIRO — Coffret Cheirosa Cuties 62",
+      "priceEur": 30,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-069.jpg",
+      "sourceUrl": "https://www.sephora.it/p/coffret-cheirosa-cuties-62---set-balsamo-gel-profumato-e-mist-P1000214754.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-070",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "SEPHORA COLLECTION — Spray Profumato",
+      "priceEur": 14.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-070.jpeg",
+      "sourceUrl": "https://www.sephora.it/p/spray-profumato---corpo-e-capelli-P1000213194.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-071",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "FENTY SKIN — Butta Drop Body Milk Vanilla Dream",
+      "priceEur": 35,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-071.jpeg",
+      "sourceUrl": "https://www.sephora.it/p/butta-drop-body-milk-vanilla-dream---latte-corpo-P10063861.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-072",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "SOL DE JANEIRO — Glowmotions Glow Oil",
+      "priceEur": 29.9,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-072.jpg",
+      "sourceUrl": "https://www.sephora.it/p/glowmotions-glow-oil---olio-corpo-scintillante-e-nutriente-P1000205603.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-073",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "RITUALS — The Ritual of Karma",
+      "priceEur": 13.9,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-073.jpg",
+      "sourceUrl": "https://www.sephora.it/p/the-ritual-of-karma---balsamo-per-le-mani-P1000215054.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-074",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "RITUALS — The Ritual of Yozakura",
+      "priceEur": 25,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-074.jpeg",
+      "sourceUrl": "https://www.sephora.it/p/the-ritual-of-yozakura---crema-corpo-P1000209177.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-075",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "PHLUR — Cashmere Skin",
+      "priceEur": 28,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-075.jpg",
+      "sourceUrl": "https://www.sephora.it/p/cashmere-skin---mist-corpo-e-capelli-P10063403.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-076",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "RITUALS — The Ritual of Yozakura",
+      "priceEur": 23,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-076.jpeg",
+      "sourceUrl": "https://www.sephora.it/p/the-ritual-of-yozakura---acqua-profumata-per-corpo-e-capelli-P1000206752.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-077",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "SEPHORA COLLECTION — Maschera Mani, Guanti Imbevuti",
+      "priceEur": 5.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-077.jpg",
+      "sourceUrl": "https://www.sephora.it/p/maschera-mani%2C-guanti-imbevuti---mani-idratate-in-15-minuti-P10057542.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-078",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "OUAI — Instant Ouai-cation",
+      "priceEur": 36,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-078.jpg",
+      "sourceUrl": "https://www.sephora.it/p/instant-ouai-cation---set-di-mist-corpo-e-capelli-P1000214357.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-079",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "DIOR — J’adore Les Adorables",
+      "priceEur": 72,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-079.jpg",
+      "sourceUrl": "https://www.sephora.it/p/j%E2%80%99adore-les-adorables---latte-corpo-P10056898.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-080",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "SUMMER FRIDAYS — Marshmallow Minis",
+      "priceEur": 39,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-080.jpg",
+      "sourceUrl": "https://www.sephora.it/p/marshmallow-minis---set-corpo%2C-labbra-e-mist-%28edizione-limitata%29-P1000214468.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-081",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "CHANEL — N°5",
+      "priceEur": 105,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-081.jpg",
+      "sourceUrl": "https://www.sephora.it/p/n%C2%B05---n%C2%B05-la-crema-per-il-corpo-P10012638.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-082",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "DIOR — Miss Dior Crema Corpo Confortevole – Crema idratante profumata per il corpo",
+      "priceEur": 92,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-082.jpeg",
+      "sourceUrl": "https://www.sephora.it/p/miss-dior-crema-corpo-confortevole-%E2%80%93-crema-idratante-profumata-per-il-corpo-P1000213988.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-083",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "RITUALS — Private Collection",
+      "priceEur": 69.9,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-083.jpeg",
+      "sourceUrl": "https://www.sephora.it/p/private-collection---cofanetto-precious-amber-P1000211576.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-084",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "SEPHORA COLLECTION — Spray Profumato",
+      "priceEur": 14.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-084.jpeg",
+      "sourceUrl": "https://www.sephora.it/p/spray-profumato---corpo-e-capelli-P10064195.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-085",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "RITUALS — The Ritual Of Mehr",
+      "priceEur": 10.9,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-085.jpeg",
+      "sourceUrl": "https://www.sephora.it/p/the-ritual-of-mehr---gel-docciaschiuma-P10057499.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-086",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "RITUALS — The Ritual of Yozakura",
+      "priceEur": 14,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-086.jpeg",
+      "sourceUrl": "https://www.sephora.it/p/the-ritual-of-yozakura---mousse-idratante-per-il-corpo-P10063560.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-087",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "SEPHORA COLLECTION — Spray Profumato",
+      "priceEur": 14.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-087.jpeg",
+      "sourceUrl": "https://www.sephora.it/p/spray-profumato---corpo-e-capelli-P10064193.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-088",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "RITUALS — The Ritual of Ayurveda",
+      "priceEur": 9.9,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-088.jpg",
+      "sourceUrl": "https://www.sephora.it/p/the-ritual-of-ayurveda---olio-doccia-P1000206746.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-089",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "SALT AND STONE — Body Wash",
+      "priceEur": 39,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-089.jpg",
+      "sourceUrl": "https://www.sephora.it/p/body-wash---gel-doccia-bergamotto-e-hinoki-P10054509.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-090",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "SOL DE JANEIRO — Bom Dia Bright™",
+      "priceEur": 11,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-090.jpg",
+      "sourceUrl": "https://www.sephora.it/p/bom-dia-bright----gel-doccia-scrub-agli-aha-bha-P10047823.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-091",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "FENTY SKIN — Butta Drop Body Cream",
+      "priceEur": 42,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-091.jpg",
+      "sourceUrl": "https://www.sephora.it/p/butta-drop-body-cream---lozione-e-crema-corpo-salted-caramel-P10062490.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-092",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "BALI BODY — Clear Self Tanning Gel",
+      "priceEur": 31,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-092.jpg",
+      "sourceUrl": "https://www.sephora.it/p/clear-self-tanning-gel---gel-autoabbronzante-trasparente-P1000214387.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-093",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "OUAI — Fragrance Mist Ibiza",
+      "priceEur": 34,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-093.jpg",
+      "sourceUrl": "https://www.sephora.it/p/fragrance-mist-ibiza---mist-profumata-per-capelli-e-corpo-P1000210634.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-094",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "RITUALS — The Ritual of Ayurveda",
+      "priceEur": 13.9,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-094.jpg",
+      "sourceUrl": "https://www.sephora.it/p/the-ritual-of-ayurveda---balsamo-per-le-mani-P1000215003.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-095",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "RITUALS — The Ritual of Sakura",
+      "priceEur": 23,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-095.jpeg",
+      "sourceUrl": "https://www.sephora.it/p/the-ritual-of-sakura---spray-corpo-e-capelli-P10057500.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-096",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "SOL DE JANEIRO — Bum Bum Body Scrub",
+      "priceEur": 39.9,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-096.jpg",
+      "sourceUrl": "https://www.sephora.it/p/bum-bum-body-scrub---scrub-corpo-P10057697.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-097",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "CHANEL — N°5",
+      "priceEur": 65,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-097.jpg",
+      "sourceUrl": "https://www.sephora.it/p/n%C2%B05----il-deodorante-vaporizzatore-P10012639.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-098",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "RITUALS — The Ritual of Karma Foaming Shower Gel",
+      "priceEur": 10.9,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-098.jpg",
+      "sourceUrl": "https://www.sephora.it/p/the-ritual-of-karma-foaming-shower-gel---docciasciuma-in-gel-P10051172.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-099",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "FENTY SKIN — Butta Drop Vanilla Dream",
+      "priceEur": 42,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-099.jpg",
+      "sourceUrl": "https://www.sephora.it/p/butta-drop-vanilla-dream---crema-corpo-P1000212063.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-100",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "MERCI HANDY — Detergente",
+      "priceEur": 3,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-100.jpg",
+      "sourceUrl": "https://www.sephora.it/p/detergente---gel-per-le-mani-P10061574.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-101",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "SOL DE JANEIRO — Delicia Drench™ Shower Oil",
+      "priceEur": 11,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-101.jpg",
+      "sourceUrl": "https://www.sephora.it/p/delicia-drench--shower-oil---olio-per-doccia-P1000205585.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-102",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "SEPHORA COLLECTION — Esfoliante",
+      "priceEur": 17.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-102.jpeg",
+      "sourceUrl": "https://www.sephora.it/p/esfoliante---scrub-esfoliante-corpo-agli-aha-P1000211844.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-103",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "MERCI HANDY — Hand Cleansing Gel",
+      "priceEur": 3.5,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-103.jpg",
+      "sourceUrl": "https://www.sephora.it/p/hand-cleansing-gel-P2226001.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-104",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "CLARINS — Il Rituale Corpo Clarins",
+      "priceEur": 49,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-104.jpg",
+      "sourceUrl": "https://www.sephora.it/p/il-rituale-corpo-clarins---set-idratazione-P1000215890.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-105",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "FENTY SKIN — Butta Drop Body Milk Amber Bouquet",
+      "priceEur": 35,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-105.jpeg",
+      "sourceUrl": "https://www.sephora.it/p/butta-drop-body-milk-amber-bouquet---latte-corpo-P10064322.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-106",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "SEPHORA COLLECTION — Olio Doccia Schiuma Nutriente",
+      "priceEur": 10.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-106.jpeg",
+      "sourceUrl": "https://www.sephora.it/p/olio-doccia-schiuma-nutriente---detergente-e-nutriente-P1000213187.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-107",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "SALT AND STONE — Deodorant",
+      "priceEur": 23,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-107.jpg",
+      "sourceUrl": "https://www.sephora.it/p/deodorant---deodorante-sandalo-e-vetiver-P10054503.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-108",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "SEPHORA COLLECTION — Spray Profumato",
+      "priceEur": 14.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-108.jpeg",
+      "sourceUrl": "https://www.sephora.it/p/spray-profumato---corpo-e-capelli-P10064194.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-109",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "CHANEL — BLEU DE CHANEL",
+      "priceEur": 52.5,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-109.jpg",
+      "sourceUrl": "https://www.sephora.it/p/bleu-de-chanel---deodorante-vaporizzatore-P114113.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-110",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "SUMMER FRIDAYS — Body Butter Balm Vanilla",
+      "priceEur": 20,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-110.jpg",
+      "sourceUrl": "https://www.sephora.it/p/body-butter-balm---balsamo-idratante-per-il-corpo-P1000214410.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-111",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "MERCI HANDY — Spray Mains Nettoyant La Folie Douce",
+      "priceEur": 8,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-111.jpg",
+      "sourceUrl": "https://www.sephora.it/p/spray-mains-nettoyant-la-folie-douce---pulisci-le-tue-mani-con-stile--P1000216989.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-112",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "RITUALS — The Ritual of Karma",
+      "priceEur": 25,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-112.jpeg",
+      "sourceUrl": "https://www.sephora.it/p/the-ritual-of-karma---crema-corpo-P1000209179.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-113",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "CHANEL — COCO MADEMOISELLE",
+      "priceEur": 71.38,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-113.jpg",
+      "sourceUrl": "https://www.sephora.it/p/coco-mademoiselle---gel-schiumogeno-per-la-doccia-P114117.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-114",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "SOL DE JANEIRO — Beija Flor™ Elasti-Cream",
+      "priceEur": 22,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-114.jpg",
+      "sourceUrl": "https://www.sephora.it/p/beija-flor--elasti-cream---crema-idratante-ricca-per-il-corpo-P10025610.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-115",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "RITUALS — The Ritual of Karma",
+      "priceEur": 9.9,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-115.jpg",
+      "sourceUrl": "https://www.sephora.it/p/the-ritual-of-karma---olio-doccia-P1000206445.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-116",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "SALT AND STONE — Deodorant",
+      "priceEur": 23,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-116.jpg",
+      "sourceUrl": "https://www.sephora.it/p/deodorant---deodorante-bergamotto-e-hinoki-P10054504.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-117",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "PHLUR — Vanilla Skin",
+      "priceEur": 23,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-117.jpg",
+      "sourceUrl": "https://www.sephora.it/p/vanilla-skin---deodorante-P10062739.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-118",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "RESPIRE — Deodorante Rosa Peonia",
+      "priceEur": 14.9,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-118.jpg",
+      "sourceUrl": "https://www.sephora.it/p/deodorante-rosa-peonia---efficacia-48-ore-P1000207320.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-119",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "COLLISTAR — Fluido Idratazione+Talasso Doccia Sublime Idra Illuminante",
+      "priceEur": 37,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-119.jpg",
+      "sourceUrl": "https://www.sephora.it/p/fluido-idratazione%2Btalasso-doccia-sublime-idra-illuminante---set-body-P1000216379.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-120",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "RESPIRE — Deodorante Stick Fiore Di Cotone",
+      "priceEur": 13,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-120.jpg",
+      "sourceUrl": "https://www.sephora.it/p/deodorante-stick-fiore-di-cotone---efficacia-48-ore-P1000203283.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-121",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "SOL DE JANEIRO — Rio Deo",
+      "priceEur": 20,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-121.jpg",
+      "sourceUrl": "https://www.sephora.it/p/rio-deo---deodorante-ricaricabile-prugna-e-vaniglia-P10048415.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-122",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "THE ORDINARY — Siero corpo all'acido salicilico 0,5%",
+      "priceEur": 19.9,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-122.jpeg",
+      "sourceUrl": "https://www.sephora.it/p/siero-corpo-all-acido-salicilico-0%2C5%25---siero-anti-imperfezioni-per-il-corpo-P1000203490.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-123",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "CLARINS — Eau Dynamisante",
+      "priceEur": 64.5,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-123.jpeg",
+      "sourceUrl": "https://www.sephora.it/p/eau-dynamisante---acqua-di-trattamento-P10048157.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-124",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "SUMMER FRIDAYS — Body Fragrance Mist Vanilla",
+      "priceEur": 27,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-124.jpg",
+      "sourceUrl": "https://www.sephora.it/p/body-fragrance-mist---mist-profumata-per-il-corpo-P1000214409.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-125",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "SALT AND STONE — The Santal Set",
+      "priceEur": 59,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-125.jpg",
+      "sourceUrl": "https://www.sephora.it/p/the-santal-set---il-cofanetto-sandalo-P1000216315.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-126",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "RITUALS — The Ritual of Ayurveda",
+      "priceEur": 16.9,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-126.jpg",
+      "sourceUrl": "https://www.sephora.it/p/the-ritual-of-ayurveda-body-scrub---scrub-corpo-P3108005.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-127",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "COLLISTAR — Talasso Doccia Rassodante + Crema Rassodante Intensiva",
+      "priceEur": 39,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-127.jpg",
+      "sourceUrl": "https://www.sephora.it/p/talasso-doccia-rassodante-%2B-crema-rassodante-intensiva---set-body-P1000216382.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-128",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "SALT AND STONE — Deodorant",
+      "priceEur": 23,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-128.jpg",
+      "sourceUrl": "https://www.sephora.it/p/deodorant---deodorante-rosa-nera-e-oud-P10062322.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-129",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "SEPHORA COLLECTION — Spazzola Per Il Corpo A Secco",
+      "priceEur": 12.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-129.jpg",
+      "sourceUrl": "https://www.sephora.it/p/spazzola-per-il-corpo-a-secco---accessorio-esfoliante-per-il-corpo-P10024400.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-130",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "BALI BODY — Luxe Tanning Mitt",
+      "priceEur": 13.9,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-130.jpg",
+      "sourceUrl": "https://www.sephora.it/p/luxe-tanning-mitt---guanto-applicatore-per-autoabbronzante-P1000207089.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-131",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "BALI BODY — Deep Violet Tanning Mousse",
+      "priceEur": 34.9,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-131.jpg",
+      "sourceUrl": "https://www.sephora.it/p/deep-violet-tanning-mousse---mousse-autoabbronzante-viola-scuro-P1000211233.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-132",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "PHLUR — Beach Skin",
+      "priceEur": 28,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-132.jpg",
+      "sourceUrl": "https://www.sephora.it/p/beach-skin---mist-corpo-e-capelli-P10063142.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-133",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "OUAI — St Barts",
+      "priceEur": 34,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-133.jpg",
+      "sourceUrl": "https://www.sephora.it/p/st-barts---spray-per-corpo-e-capelli-P1000205635.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-134",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "MERCI HANDY — Gel Detergenti Mani",
+      "priceEur": 3.5,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-134.jpg",
+      "sourceUrl": "https://www.sephora.it/p/gel-detergenti-mani---unicorn-edition-P3073089.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-135",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "LANOLIPS — Lano Lips 101 Ointment",
+      "priceEur": 16,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-135.jpg",
+      "sourceUrl": "https://www.sephora.it/p/lano-lips-101-ointment---multibalsamo-alla-noce-di-cocco-P3340041.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-136",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "RITUALS — The Ritual of Sakura",
+      "priceEur": 25,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-136.jpeg",
+      "sourceUrl": "https://www.sephora.it/p/the-ritual-of-sakura---crema-corpo-P1000209176.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-137",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "PATCHOLOGY — Rosé Toes",
+      "priceEur": 15.9,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-137.jpg",
+      "sourceUrl": "https://www.sephora.it/p/ros%C3%A9-toes---maschera-riparatrice-piedi-P10046061.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-138",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "RITUALS — The Ritual of Ayurveda",
+      "priceEur": 13.9,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-138.jpeg",
+      "sourceUrl": "https://www.sephora.it/p/the-ritual-of-ayurveda---mousse-idratante-per-il-corpo-P1000213252.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-139",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "CHANEL — CHANCE EAU TENDRE",
+      "priceEur": 70,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-139.jpg",
+      "sourceUrl": "https://www.sephora.it/p/chance-eau-tendre---crema-idratante-per-il-corpo-P2884002.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-140",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "SALT AND STONE — Deodorant",
+      "priceEur": 23,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-140.jpg",
+      "sourceUrl": "https://www.sephora.it/p/deodorant---deodorante-neroli-e-basilico-P10054505.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-141",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "CLINIQUE — Dry Form",
+      "priceEur": 22.05,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-141.jpg",
+      "sourceUrl": "https://www.sephora.it/p/dry-form---antitraspirante-deodorante-P28903.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-142",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "SEPHORA COLLECTION — Hydrate",
+      "priceEur": 19.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-142.jpeg",
+      "sourceUrl": "https://www.sephora.it/p/hydrate---burro-corpo-nutriente-con-burro-di-karit%C3%A9-P1000211637.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-143",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "RITUALS — The Ritual of Sakura",
+      "priceEur": 19,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-143.jpg",
+      "sourceUrl": "https://www.sephora.it/p/the-ritual-of-sakura---set-viaggio-P1000209478.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-144",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "BALI BODY — Violet 1 Hour Express",
+      "priceEur": 34,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-144.jpg",
+      "sourceUrl": "https://www.sephora.it/p/violet-1-hour-express---autoabbronzante-express-P1000212319.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-145",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "RARE BEAUTY — Find Comfort Feel Seen",
+      "priceEur": 32,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-145.jpg",
+      "sourceUrl": "https://www.sephora.it/p/find-comfort-feel-seen---mist-profumata-per-corpo-e-capelli-P1000212329.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-146",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "FACE D — CREMA MANI IDRATANTE",
+      "priceEur": 9,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-146.jpg",
+      "sourceUrl": "https://www.sephora.it/p/crema-mani-idratante---crema-mani-P1000212346.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-147",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "SOL DE JANEIRO — Limonada Gelada Perfume Mist",
+      "priceEur": 27,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-147.jpg",
+      "sourceUrl": "https://www.sephora.it/p/limonada-gelada-perfume-mist---mist-profumata-per-corpo-e-capelli-P1000212675.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-148",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "RITUALS — The Ritual of Sakura",
+      "priceEur": 14,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-148.jpeg",
+      "sourceUrl": "https://www.sephora.it/p/the-ritual-of-sakura----mousse-lozione-corpo-P1000203058.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-149",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "RITUALS — Rituals Homme",
+      "priceEur": 25.9,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-149.jpg",
+      "sourceUrl": "https://www.sephora.it/p/rituals-homme---cofanetto-regalo-s-bagnoecorpo-P1000209233.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-150",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "FENTY SKIN — Butta Drop",
+      "priceEur": 22,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-150.jpg",
+      "sourceUrl": "https://www.sephora.it/p/butta-drop---mousse-corpo-in-formula-oleosa-P10016432.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-151",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "EGYPTIAN MAGIC — Egyptian Magic",
+      "priceEur": 26,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-151.jpg",
+      "sourceUrl": "https://www.sephora.it/p/egyptian-magic---balsamo-multiuso-per-la-pelle-P3233001.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-152",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "RITUALS — The Ritual of Karma",
+      "priceEur": 22.9,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-152.jpg",
+      "sourceUrl": "https://www.sephora.it/p/the-ritual-of-karma---olio-scintillante-corpo-P1000213154.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-153",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "RITUALS — The Ritual of Sakura- Deodorante Naturale",
+      "priceEur": 9.9,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-153.jpeg",
+      "sourceUrl": "https://www.sephora.it/p/the-ritual-of-sakura--deodorante-naturale-P1000208185.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-154",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "CALVIN KLEIN — CK Silky Coconut Unisex",
+      "priceEur": 26,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-154.jpg",
+      "sourceUrl": "https://www.sephora.it/p/ck-silky-coconut-unisex---hair-e-body-perfume-mist-P1000209236.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-155",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "SEPHORA COLLECTION — Bath E Body Set",
+      "priceEur": 36.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-155.jpg",
+      "sourceUrl": "https://www.sephora.it/p/bath-e-body-set---cofanetto-bagno-e-corpo-zucchero-di-orzo-e-pino-ghiacciato-P1000215852.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-156",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "FENTY SKIN — Butta Drop Body Cream Amber Bouquet",
+      "priceEur": 42,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-156.jpeg",
+      "sourceUrl": "https://www.sephora.it/p/butta-drop-body-cream-amber-bouquet---trattamento-corpo-idratante-P10064321.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-157",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "SOL DE JANEIRO — Beija Flor",
+      "priceEur": 24,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-157.jpg",
+      "sourceUrl": "https://www.sephora.it/p/beija-flor---gel-doccia-P10052539.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-158",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "LE MONDE GOURMAND — Sel Océan",
+      "priceEur": 35,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-158.jpg",
+      "sourceUrl": "https://www.sephora.it/p/sel-oc%C3%A9an---spray-profumato-per-capelli-e-corpo-P1000210031.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-159",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "LE MONDE GOURMAND — Lait De Coco",
+      "priceEur": 35,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-159.jpg",
+      "sourceUrl": "https://www.sephora.it/p/lait-de-coco---spray-profumato-per-capelli-e-corpo-P1000209646.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-160",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "DIOR — J'adore Les Adorables – Olio scintillante per il corpo",
+      "priceEur": 89,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-160.jpg",
+      "sourceUrl": "https://www.sephora.it/p/j-adore-les-adorables-%E2%80%93-olio-scintillante-per-il-corpo%5Ct%5Ct-P10062966.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-161",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "MOROCCANOIL — Acqua Profumata Per Corpo E Capelli",
+      "priceEur": 36.5,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-161.jpg",
+      "sourceUrl": "https://www.sephora.it/p/acqua-profumata-per-corpo-e-capelli---acqua-per-il-corpo-P10017854.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-162",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "ACQUA DI PARMA — Colonia C.L.U.B. – Cofanetto Regalo",
+      "priceEur": 173,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-162.jpg",
+      "sourceUrl": "https://www.sephora.it/p/colonia-c.l.u.b.-%E2%80%93-cofanetto-regalo-P1000216871.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-163",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "RARE BEAUTY — Find Comfort Awaken Confidence",
+      "priceEur": 32,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-163.jpg",
+      "sourceUrl": "https://www.sephora.it/p/find-comfort-awaken-confidence---spray-profumato-per-corpo-e-capelli-P10061268.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-164",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "PHLUR — Matcha Milk",
+      "priceEur": 28,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-164.jpg",
+      "sourceUrl": "https://www.sephora.it/p/matcha-milk---mist-corpo-e-capelli-P1000214117.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-165",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "PHLUR — Vanilla Nectar",
+      "priceEur": 28,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-165.jpg",
+      "sourceUrl": "https://www.sephora.it/p/vanilla-nectar---mist-corpo-e-capelli-P10062736.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-166",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "LANCÔME — Bocage",
+      "priceEur": 27.3,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-166.jpg",
+      "sourceUrl": "https://www.sephora.it/p/bocage---deodorante-biglia-P14722.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-167",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "DIOR — Sauvage",
+      "priceEur": 59,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-167.jpg",
+      "sourceUrl": "https://www.sephora.it/p/sauvage---gel-doccia-P10023755.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-168",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "RITUALS — The Ritual Of Ayurveda",
+      "priceEur": 25.9,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-168.jpg",
+      "sourceUrl": "https://www.sephora.it/p/the-ritual-of-ayurveda---cofanetto-regalo-s-bagno-e-corpo-P1000209229.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-169",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "SALT AND STONE — Deodorant",
+      "priceEur": 23,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-169.jpg",
+      "sourceUrl": "https://www.sephora.it/p/deodorant---deodorante-zafferano-e-cedro-P1000205805.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-170",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "BYOMA — Blemish Control Body Lotion",
+      "priceEur": 22,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-170.jpg",
+      "sourceUrl": "https://www.sephora.it/p/blemish-control-body-lotion---lozione-corpo-anti-imperfezioni-P1000209370.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-171",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "RITUALS — The Ritual of Yozakura",
+      "priceEur": 22.9,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-171.jpg",
+      "sourceUrl": "https://www.sephora.it/p/the-ritual-of-yozakura---olio-corpo-illuminante-P1000206743.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-172",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "CALVIN KLEIN — Calvin Klein Cotton Musk Hair & Body Perfume Mist",
+      "priceEur": 26,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-172.jpg",
+      "sourceUrl": "https://www.sephora.it/p/ck-cotton-musk---unisex-hair-e-body-perfume-mist-P1000209239.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-173",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "SOL DE JANEIRO — Rio Deo 40",
+      "priceEur": 20,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-173.jpg",
+      "sourceUrl": "https://www.sephora.it/p/rio-deo-40---deodorante-ricaricabile-prugna-e-vaniglia-P10047824.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-174",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "RITUALS — Rituals Homme",
+      "priceEur": 18.9,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-174.jpg",
+      "sourceUrl": "https://www.sephora.it/p/rituals-homme---set-da-viaggio-P1000215832.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-175",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "FENTY SKIN — Allover Body Mist Hey Bouquet",
+      "priceEur": 19.9,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-175.jpg",
+      "sourceUrl": "https://www.sephora.it/p/allover-body-mist-hey-bouquet---bruma-profumata-per-il-corpo-P10063843.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-176",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "FACE D — Fast Exfoliating Body Scrub",
+      "priceEur": 19,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-176.jpg",
+      "sourceUrl": "https://www.sephora.it/p/fast-exfoliating-body-scrub---scrub-corpo-P10026394.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-177",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "KIEHL'S SINCE 1851 — Creme de Corps Soy Milk Honey Whipped Body Butter",
+      "priceEur": 45,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-177.jpg",
+      "sourceUrl": "https://www.sephora.it/p/creme-de-corps-soy-milk-honey-whipped-body-butter---burro-corpo-P10011757.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-178",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "HERMÈS — Terre d'Hermès",
+      "priceEur": 44.9,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-178.jpg",
+      "sourceUrl": "https://www.sephora.it/p/terre-d-herm%C3%A8s---deodorante-stick-senza-alcool-P1626019.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-179",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "NARCISO RODRIGUEZ — for her",
+      "priceEur": 63,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-179.jpg",
+      "sourceUrl": "https://www.sephora.it/p/for-her---il-suo-latte-per-il-corpo-P79112.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-180",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "DIOR — Fahrenheit – Gel doccia profumato da uomo – Corpo e capelli, flacone",
+      "priceEur": 49,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-180.jpg",
+      "sourceUrl": "https://www.sephora.it/p/fahrenheit---gel-doccia-P2313002.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-181",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "CAROLINA HERRERA — Good Girl",
+      "priceEur": 59.5,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-181.jpg",
+      "sourceUrl": "https://www.sephora.it/p/good-girl---body-cream-P2700016.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-182",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "DIOR — J’adore – Deodorante profumato spray per donna da – Note floreali",
+      "priceEur": 57,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-182.jpg",
+      "sourceUrl": "https://www.sephora.it/p/j-adore---d%C3%A9odorant-parfum%C3%A9-P61654.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-183",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "PAULA'S CHOICE — Skin Perfecting – Latter Corpo Esfoliante 2% BHA",
+      "priceEur": 39,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-183.jpg",
+      "sourceUrl": "https://www.sephora.it/p/skin-perfecting---latte-scrub-corpo-2%25-bha-P10036264.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-184",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "RESPIRE — Deodorante Stick Dolcezza Monoï",
+      "priceEur": 13,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-184.jpg",
+      "sourceUrl": "https://www.sephora.it/p/deodorante-stick-dolcezza-mono%C3%AF---efficacia-48-ore-P1000203286.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-185",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "RESPIRE — Deodorante Roll On",
+      "priceEur": 13,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-185.jpg",
+      "sourceUrl": "https://www.sephora.it/p/deodorante-roll-on---deodorante-ai-fiori-di-cotone-efficacia-24h-P10049496.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-186",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "RITUALS — The Ritual of Yozakura",
+      "priceEur": 10.9,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-186.jpeg",
+      "sourceUrl": "https://www.sephora.it/p/the-ritual-of-yozakura---crema-antitraspirante-48h-P1000214516.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-187",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "CHANEL — CHANCE EAU TENDRE",
+      "priceEur": 105,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-187.jpg",
+      "sourceUrl": "https://www.sephora.it/p/chance-eau-tendre---latte-idratante-per-il-corpo-P1000212231.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-188",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "TOM FORD — Lost Cherry",
+      "priceEur": 105,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-188.jpg",
+      "sourceUrl": "https://www.sephora.it/p/lost-cherry---all-over-body-spray-P10012625.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-189",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "TOM FORD — Fucking Fabulous",
+      "priceEur": 105,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-189.jpg",
+      "sourceUrl": "https://www.sephora.it/p/fucking-fabulous---body-spray-P10001501.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-190",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "BALI BODY — Abbronzatura Espressa 1H",
+      "priceEur": 33,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-190.jpg",
+      "sourceUrl": "https://www.sephora.it/p/abbronzatura-espressa-1h-P10014253.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-191",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "DIOR — Dior Homme – Deodorante spray da uomo – Deodorante profumato spray 150 ml",
+      "priceEur": 47,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-191.jpg",
+      "sourceUrl": "https://www.sephora.it/p/dior-homme---deodorante-spray-P4008129.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-192",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "JO MALONE LONDON — English Pear & Freesia",
+      "priceEur": 94,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-192.jpeg",
+      "sourceUrl": "https://www.sephora.it/p/english-pear-e-freesia---body-cr%C3%A8me-P3339011.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-193",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "BALI BODY — Mousse Auto Abbronzante",
+      "priceEur": 29.9,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-193.jpg",
+      "sourceUrl": "https://www.sephora.it/p/mousse-auto-abbronzante-P3608008.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-194",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "TOM FORD — Tobacco Vanille",
+      "priceEur": 84,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-194.jpg",
+      "sourceUrl": "https://www.sephora.it/p/tobacco-vanille---spray-corpo-P3267007.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-195",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "CHANEL — COCO MADEMOISELLE",
+      "priceEur": 80,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-195.jpg",
+      "sourceUrl": "https://www.sephora.it/p/coco-mademoiselle---emulsione-idratante-per-il-corpo-P114116.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-196",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "KIEHL'S SINCE 1851 — Ultimate Strength Hand Salve",
+      "priceEur": 21,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-196.jpg",
+      "sourceUrl": "https://www.sephora.it/p/ultimate-strength-hand-salve---trattamento-mani-P10011738.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-197",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "SOL DE JANEIRO — Beija Flor Rio Deo",
+      "priceEur": 20,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-197.jpg",
+      "sourceUrl": "https://www.sephora.it/p/beija-flor-rio-deo---deodorante-P10052540.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-198",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "SOL DE JANEIRO — Delicia Drench™ Rio Deo 56",
+      "priceEur": 18,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-198.jpg",
+      "sourceUrl": "https://www.sephora.it/p/delicia-drench--rio-deo-56---deodorante-P1000205591.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-199",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "RITUALS — The Ritual of Sakura",
+      "priceEur": 18.9,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-199.jpeg",
+      "sourceUrl": "https://www.sephora.it/p/the-ritual-of-sakura---ricarica-di-crema-per-il-corpo-P1000210704.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-200",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "THE ORDINARY — Emulsione viso e corpo con niacinamide 5%",
+      "priceEur": 16,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-200.jpeg",
+      "sourceUrl": "https://www.sephora.it/p/emulsione-viso-e-corpo-con-niacinamide-5%25---emulsione-leggera-P1000203492.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-201",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "DIOR — J’adore Les Adorables",
+      "priceEur": 62,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-201.jpg",
+      "sourceUrl": "https://www.sephora.it/p/j%E2%80%99adore-les-adorables---gel-doccia-P10056893.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-202",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "RITUALS — The Ritual of Sakura",
+      "priceEur": 10.9,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-202.jpeg",
+      "sourceUrl": "https://www.sephora.it/p/the-ritual-of-sakura---crema-antitraspirante-48-ore-P1000214521.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-203",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "RESPIRE — Deodorante Roll On",
+      "priceEur": 13,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-203.jpg",
+      "sourceUrl": "https://www.sephora.it/p/deodorante-roll-on---deodorante-all-aloe-efficacia-24h-P10049497.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-204",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "JO MALONE LONDON — Myrrh & Tonka",
+      "priceEur": 58,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-204.jpeg",
+      "sourceUrl": "https://www.sephora.it/p/myrrh-e-tonka---spray-per-il-corpo-P10062708.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-205",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "UNBOTTLED — Gel Doccia Senza Flacone Alla Farina D Avena E Mandorle Dolci",
+      "priceEur": 10,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-205.jpg",
+      "sourceUrl": "https://www.sephora.it/p/gel-doccia-senza-flacone-alla-farina-d-avena-e-mandorle-dolci---sapone-per-il-corpo-P10023255.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-206",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "SEPHORA COLLECTION — Detergente Mani Esfoliante Delicato",
+      "priceEur": 9.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-206.jpeg",
+      "sourceUrl": "https://www.sephora.it/p/detergente-mani-esfoliante-delicato---gel-detergente-purificante-P1000213188.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-207",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "DIOR — Hypnotic Poison",
+      "priceEur": 57,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-207.jpg",
+      "sourceUrl": "https://www.sephora.it/p/hyptonic-poison---deodorante-profumato---vaporizzatore-P115623.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-208",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "CHANEL — ALLURE HOMME SPORT",
+      "priceEur": 52.5,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-208.jpg",
+      "sourceUrl": "https://www.sephora.it/p/allure-homme-sport---deodorante-stick-P96087.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-209",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "VALENTINO — Born In Roma Golden Coconut",
+      "priceEur": 49,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-209.jpg",
+      "sourceUrl": "https://www.sephora.it/p/born-in-roma-golden-coconut---acqua-profumata-per-capelli-e-corpo-P1000214374.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-210",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "PRADA — Paradoxe Hand",
+      "priceEur": 59,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-210.jpg",
+      "sourceUrl": "https://www.sephora.it/p/paradoxe-hand---triple-care-hand-cream---crema-mani-P1000213717.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-211",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "MERCI HANDY — Space Berries",
+      "priceEur": 3,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-211.jpeg",
+      "sourceUrl": "https://www.sephora.it/p/space-berries---gel-detergente-mani-P10047202.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-212",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "COLLISTAR — Corpo",
+      "priceEur": 42,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-212.jpg",
+      "sourceUrl": "https://www.sephora.it/p/corpo---crema-rassodante-rimodellante-intensiva-P1000213347.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-213",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "TARTE — Key Largo Glow Bronzing Drops",
+      "priceEur": 39.9,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-213.jpg",
+      "sourceUrl": "https://www.sephora.it/p/key-largo-glow-bronzing-drops---gocce-abbronzanti-P10058353.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-214",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "RITUALS — The Ritual Of Karma",
+      "priceEur": 39.9,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-214.jpg",
+      "sourceUrl": "https://www.sephora.it/p/the-ritual-of-karma---cofanetto-regalo-m-bagno-e-corpo-P1000215896.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-215",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "SUMMER FRIDAYS — Body Fragrance Mist",
+      "priceEur": 39,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-215.jpg",
+      "sourceUrl": "https://www.sephora.it/p/body-fragrance-mist---mist-profumata-per-il-corpo-pistachio-milk-jumbo-P1000218150.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-216",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "PHLUR — Berry Cream",
+      "priceEur": 39,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-216.jpg",
+      "sourceUrl": "https://www.sephora.it/p/berry-cream---mist-corpo-e-capelli-P1000214118.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-217",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "RITUALS — The Ritual Of Karma",
+      "priceEur": 35.9,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-217.jpeg",
+      "sourceUrl": "https://www.sephora.it/p/the-ritual-of-karma---cofanetto-regalo-m-bagno-e-corpo-P1000209232.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-218",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "LE MONDE GOURMAND — Fruit Du Dragon",
+      "priceEur": 35,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-218.jpg",
+      "sourceUrl": "https://www.sephora.it/p/fruit-du-dragon---spray-profumato-per-capelli-e-corpo-P1000209653.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-219",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "VALENTINO — Born In Roma Caramel Crush",
+      "priceEur": 49,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-219.jpg",
+      "sourceUrl": "https://www.sephora.it/p/born-in-roma-caramel-crush---acqua-profumata-per-capelli-e-corpo-P1000214376.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-220",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "COLLISTAR — Gocce Magiche Corpo Gambe",
+      "priceEur": 33,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-220.jpg",
+      "sourceUrl": "https://www.sephora.it/p/gocce-magiche-corpo-gambe---concentrato-autoabbronzante-P1730027.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-221",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "DIOR — Fahrenheit – Deodorante spray in metallo – Deodorante profumato da uomo",
+      "priceEur": 47,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-221.jpg",
+      "sourceUrl": "https://www.sephora.it/p/fahrenheit---d%C3%A9odorant-vaporisateur-m%C3%A9tal-P111987.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-222",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "FENTY SKIN — Allover Body Mist Green Raspberry",
+      "priceEur": 32,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-222.jpg",
+      "sourceUrl": "https://www.sephora.it/p/allover-body-mist-green-raspberry---brume-profumata-per-il-corpo-P1000213008.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-223",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "JEAN PAUL GAULTIER — Le Male",
+      "priceEur": 44.5,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-223.jpg",
+      "sourceUrl": "https://www.sephora.it/p/le-male---deodorante-spray-P72427.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-224",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "CLARINS — Crema Giovinezza Mani",
+      "priceEur": 30.5,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-224.jpg",
+      "sourceUrl": "https://www.sephora.it/p/crema-giovinezza-mani---crema-per-le-mani-P10017519.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-225",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "OUAI — St Barts Scalp E Body Scrub",
+      "priceEur": 26.5,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-225.jpg",
+      "sourceUrl": "https://www.sephora.it/p/st-barts-scalp-e-body-scrub---scrub-per-cuoio-capelluto-P10017221.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-226",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "BALI BODY — Self Tanning Milk",
+      "priceEur": 33,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-226.jpg",
+      "sourceUrl": "https://www.sephora.it/p/self-tanning-milk---latte-autoabbronzante-P10061554.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-227",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "RITUALS — The Ritual Of Karma",
+      "priceEur": 25.9,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-227.jpeg",
+      "sourceUrl": "https://www.sephora.it/p/the-ritual-of-karma---cofanetto-regalo-s-bagno-e-corpo-P1000209231.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-228",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "PHLUR — Rose Whip",
+      "priceEur": 23,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-228.jpg",
+      "sourceUrl": "https://www.sephora.it/p/rose-whip---deodorante-P1000214159.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-229",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "RITUALS — The Ritual of Ayurveda",
+      "priceEur": 23,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-229.jpg",
+      "sourceUrl": "https://www.sephora.it/p/the-ritual-of-ayurveda-body-mist---profumo-per-il-corpo-P3108009.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-230",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "FACE D — Crema Corpo Idratante Rassodante",
+      "priceEur": 21.5,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-230.jpg",
+      "sourceUrl": "https://www.sephora.it/p/crema-corpo-idratante-rassodante-P10016556.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-231",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "THE ORDINARY — Fattori naturali di idratazione + inulina",
+      "priceEur": 19.9,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-231.jpg",
+      "sourceUrl": "https://www.sephora.it/p/fattori-naturali-di-idratazione-%2B-inulina---lozione-per-il-corpo-P1000203491.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-232",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "PHLUR — Paradise Nectar",
+      "priceEur": 28,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-232.jpg",
+      "sourceUrl": "https://www.sephora.it/p/paradise-nectar---mist-corpo-e-capelli-formato-viaggio-P1000214116.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-233",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "BYOMA — Blemish Clearing Body Wash",
+      "priceEur": 19,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-233.jpg",
+      "sourceUrl": "https://www.sephora.it/p/blemish-clearing-body-wash---detergente-per-il-corpo-anti-imperfezioni-P1000209369.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-234",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "FABLE & MANE — Hair E Body Fragrance Mist Madurai Jasmine",
+      "priceEur": 26,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-234.jpg",
+      "sourceUrl": "https://www.sephora.it/p/hair-e-body-fragrance-mist-madurai-jasmine---mist-profumata-madurai-jasmine-P1000213557.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bodybath-235",
+      "section": "cosmetics",
+      "brandId": "body-bath",
+      "name": "FABLE & MANE — Hair E Body Fragrance Mist Kerala Coconut",
+      "priceEur": 26,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/bodybath-235.jpg",
+      "sourceUrl": "https://www.sephora.it/p/hair-e-body-fragrance-mist-kerala-coconut---mist-profumata-kerala-coconut-P1000213556.html",
+      "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
     }
   ]
 }
