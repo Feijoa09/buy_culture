@@ -14236,6 +14236,2058 @@
       "image": "assets/uploads/bershka-217.jpg",
       "sourceUrl": "https://www.bershka.com/it/maglietta-maniche-lunghe-raglan-c0p228633809.html?colorId=600",
       "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-218",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Giacca In Velluto Juicy Couture X Bershka",
+      "priceEur": 39.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-218.jpg",
+      "sourceUrl": "https://www.bershka.com/it/giacca-in-velluto-juicy-couture-x-bershka-c0p233109738.html?colorId=906",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-219",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Borsa Con Texture Juicy Couture X Bershka",
+      "priceEur": 45.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-219.jpg",
+      "sourceUrl": "https://www.bershka.com/it/borsa-con-texture-juicy-couture-x-bershka-c0p231378805.html?colorId=902",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-220",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Cintura Con Fibbia Juicy Couture X Bershka",
+      "priceEur": 25.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-220.jpg",
+      "sourceUrl": "https://www.bershka.com/it/cintura-con-fibbia-juicy-couture-x-bershka-c0p245329722.html?colorId=902&stylismId=1",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-221",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Maglia Con Colletto A Bottoni Juicy Couture X Bershka",
+      "priceEur": 39.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-221.jpg",
+      "sourceUrl": "https://www.bershka.com/it/maglia-con-colletto-a-bottoni-juicy-couture-x-bershka-c0p245329721.html?colorId=902&stylismId=1",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-222",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Giacca In Velluto Juicy Couture X Bershka",
+      "priceEur": 39.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-222.jpg",
+      "sourceUrl": "https://www.bershka.com/it/giacca-in-velluto-juicy-couture-x-bershka-c0p245330236.html?colorId=906&stylismId=1",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-223",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Pantaloni In Velluto Juicy Couture X Bershka",
+      "priceEur": 49.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-223.jpg",
+      "sourceUrl": "https://www.bershka.com/it/pantaloni-in-velluto-juicy-couture-x-bershka-c0p245329718.html?colorId=906&stylismId=1",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-224",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Borsa Con Texture Juicy Couture X Bershka",
+      "priceEur": 45.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-224.jpg",
+      "sourceUrl": "https://www.bershka.com/it/borsa-con-texture-juicy-couture-x-bershka-c0p245329719.html?colorId=902&stylismId=1",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-225",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Maglietta Maniche Lunghe Harry Potter",
+      "priceEur": 25.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-225.jpg",
+      "sourceUrl": "https://www.bershka.com/it/maglietta-maniche-lunghe-harry-potter-c0p247848990.html?colorId=300",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-226",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Maglietta Maniche Lunghe Harry Potter",
+      "priceEur": 25.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-226.jpg",
+      "sourceUrl": "https://www.bershka.com/it/maglietta-maniche-lunghe-harry-potter-c0p247848991.html?colorId=400",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-227",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Bershka Series — Vestito Mini Asimmetrico Marina Sena",
+      "priceEur": 45.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-227.jpg",
+      "sourceUrl": "https://www.bershka.com/it/vestito-mini-asimmetrico-marina-sena-c0p230834564.html?colorId=122",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-228",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Felpa Cappuccio The Office",
+      "priceEur": 39.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-228.jpg",
+      "sourceUrl": "https://www.bershka.com/it/felpa-cappuccio-the-office-c0p231378808.html?colorId=251",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-229",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Maglietta Oversize Con Stampa Olivia Rodrigo",
+      "priceEur": 19.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-229.jpg",
+      "sourceUrl": "https://www.bershka.com/it/maglietta-oversize-con-stampa-olivia-rodrigo-c0p227229879.html?colorId=251",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-230",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Giacca Cappuccio Stampa Shrek",
+      "priceEur": 39.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-230.jpg",
+      "sourceUrl": "https://www.bershka.com/it/giacca-cappuccio-stampa-shrek-c0p229089097.html?colorId=505",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-231",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Maglietta Maniche Lunghe Stampa Katseye",
+      "priceEur": 25.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-231.jpg",
+      "sourceUrl": "https://www.bershka.com/it/maglietta-maniche-lunghe-stampa-katseye-c0p231948401.html?colorId=251",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-232",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Jeans Baggy Fit Juicy Couture X Bershka",
+      "priceEur": 49.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-232.jpg",
+      "sourceUrl": "https://www.bershka.com/it/jeans-baggy-fit-juicy-couture-x-bershka-c0p232962114.html?colorId=428",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-233",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Borsa Katseye",
+      "priceEur": 45.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-233.jpg",
+      "sourceUrl": "https://www.bershka.com/it/borsa-katseye-c0p252966200.html?colorId=800",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-234",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Felpa Cappuccio Eminem",
+      "priceEur": 45.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-234.jpg",
+      "sourceUrl": "https://www.bershka.com/it/felpa-cappuccio-eminem-c0p229730157.html?colorId=807",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-235",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Felpa Collo Rotondo Stampa Bt21",
+      "priceEur": 29.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-235.jpg",
+      "sourceUrl": "https://www.bershka.com/it/felpa-collo-rotondo-stampa-bt21-c0p237446978.html?colorId=462",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-236",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — T-Shirt Maniche Corte Hunger Games",
+      "priceEur": 22.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-236.jpg",
+      "sourceUrl": "https://www.bershka.com/it/t-shirt-maniche-corte-hunger-games-c0p248848019.html?colorId=810",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-237",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Giubbotto Con Cappuccio Samuel Almansa By Toxic Arts",
+      "priceEur": 99.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-237.jpg",
+      "sourceUrl": "https://www.bershka.com/it/giubbotto-con-cappuccio-samuel-almansa-by-toxic-arts-c0p231422950.html?colorId=902",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-238",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Maglietta Oversize Stampa Katseye",
+      "priceEur": 19.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-238.jpg",
+      "sourceUrl": "https://www.bershka.com/it/maglietta-oversize-stampa-katseye-c0p229465991.html?colorId=251",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-239",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Felpa Con Cappuccio Stampa Paul Frank",
+      "priceEur": 45.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-239.jpg",
+      "sourceUrl": "https://www.bershka.com/it/felpa-con-cappuccio-stampa-paul-frank-c0p247653648.html?colorId=400",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-240",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Maglietta A Maniche Corte Avengers",
+      "priceEur": 17.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-240.jpg",
+      "sourceUrl": "https://www.bershka.com/it/maglietta-a-maniche-corte-avengers-c0p248663269.html?colorId=251",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-241",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Felpa Cappuccio Eminem",
+      "priceEur": 39.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-241.jpg",
+      "sourceUrl": "https://www.bershka.com/it/felpa-cappuccio-eminem-c0p233590594.html?colorId=251",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-242",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Maglietta Maniche Lunghe Stampa Spider-Man",
+      "priceEur": 19.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-242.jpg",
+      "sourceUrl": "https://www.bershka.com/it/maglietta-maniche-lunghe-stampa-spider-man-c0p238644118.html?colorId=251",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-243",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Maglietta Oversize A Maniche Corte Con Stampa Eminem",
+      "priceEur": 19.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-243.jpg",
+      "sourceUrl": "https://www.bershka.com/it/maglietta-oversize-a-maniche-corte-con-stampa-eminem-c0p235814533.html?colorId=800",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-244",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Maglietta Aderente Spider-Man",
+      "priceEur": 17.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-244.jpg",
+      "sourceUrl": "https://www.bershka.com/it/maglietta-aderente-spider-man-c0p252968059.html?colorId=800",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-245",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Maglietta Aderente Spider-Man",
+      "priceEur": 17.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-245.jpg",
+      "sourceUrl": "https://www.bershka.com/it/maglietta-aderente-spider-man-c0p252966134.html?colorId=600",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-246",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Pantaloni Jogger Fit Samuel Almansa By Toxic Arts",
+      "priceEur": 59.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-246.jpg",
+      "sourceUrl": "https://www.bershka.com/it/pantaloni-jogger-fit-samuel-almansa-by-toxic-arts-c0p239260033.html?colorId=400",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-247",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Maglia Collo Rotondo Samuel Almansa By Toxic Arts",
+      "priceEur": 59.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-247.jpg",
+      "sourceUrl": "https://www.bershka.com/it/maglia-collo-rotondo-samuel-almansa-by-toxic-arts-c0p234955775.html?colorId=802",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-248",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Maglietta A Maniche Corte Print Katseye",
+      "priceEur": 19.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-248.jpg",
+      "sourceUrl": "https://www.bershka.com/it/maglietta-a-maniche-corte-print-katseye-c0p247654150.html?colorId=251",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-249",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Maglietta Oversize A Maniche Corte Spider-Man",
+      "priceEur": 19.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-249.jpg",
+      "sourceUrl": "https://www.bershka.com/it/maglietta-oversize-a-maniche-corte-spider-man-c0p241396321.html?colorId=800",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-250",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Maglietta A Maniche Corte Aderente Juicy Couture X Bershka",
+      "priceEur": 17.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-250.jpg",
+      "sourceUrl": "https://www.bershka.com/it/maglietta-a-maniche-corte-aderente-juicy-couture-x-bershka-c0p231838507.html?colorId=251",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-251",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Maglietta A Maniche Corte Con Baschina Le Sserafim",
+      "priceEur": 25.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-251.jpg",
+      "sourceUrl": "https://www.bershka.com/it/maglietta-a-maniche-corte-con-baschina-le-sserafim-c0p240004625.html?colorId=251",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-252",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Maglietta Maniche Lunghe Oversize Stampa Looney Tunes",
+      "priceEur": 25.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-252.jpg",
+      "sourceUrl": "https://www.bershka.com/it/maglietta-maniche-lunghe-oversize-stampa-looney-tunes-c0p234955769.html?colorId=251",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-253",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Sneakers Pelle Charm Samuel Almansa By Toxic Arts",
+      "priceEur": 49.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-253.jpg",
+      "sourceUrl": "https://www.bershka.com/it/sneakers-pelle-charm-samuel-almansa-by-toxic-arts-c0p247653676.html?colorId=100",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-254",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Felpa Cappuccio Lavata Planet Hollywood",
+      "priceEur": 45.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-254.jpg",
+      "sourceUrl": "https://www.bershka.com/it/felpa-cappuccio-lavata-planet-hollywood-c0p238682557.html?colorId=810",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-255",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Maglietta Stampa Spider-Man",
+      "priceEur": 22.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-255.jpg",
+      "sourceUrl": "https://www.bershka.com/it/maglietta-stampa-spider-man-c0p231041827.html?colorId=600&stylismId=33",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-256",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Polo Maniche Lunghe Oversize Stampa Looney Tunes",
+      "priceEur": 39.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-256.jpg",
+      "sourceUrl": "https://www.bershka.com/it/polo-maniche-lunghe-oversize-stampa-looney-tunes-c0p238315285.html?colorId=600",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-257",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Maglia Con Colletto A Bottoni Juicy Couture X Bershka",
+      "priceEur": 39.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-257.jpg",
+      "sourceUrl": "https://www.bershka.com/it/maglia-con-colletto-a-bottoni-juicy-couture-x-bershka-c0p229386315.html?colorId=902",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-258",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Maglietta A Maniche Corte Oversize Gracie Abrams",
+      "priceEur": 19.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-258.jpg",
+      "sourceUrl": "https://www.bershka.com/it/maglietta-a-maniche-corte-oversize-gracie-abrams-c0p233590599.html?colorId=251",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-259",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Maglietta A Contrasto Stampa Spider-Man",
+      "priceEur": 22.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-259.jpg",
+      "sourceUrl": "https://www.bershka.com/it/maglietta-a-contrasto-stampa-spider-man-c0p231041825.html?colorId=800&stylismId=33",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-260",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Top Senza Maniche In Pizzo Aries X Bershka",
+      "priceEur": 19.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-260.jpg",
+      "sourceUrl": "https://www.bershka.com/it/top-senza-maniche-in-pizzo-aries-x-bershka-c0p238329773.html?colorId=800",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-261",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Maglietta A Maniche Corte Bt21",
+      "priceEur": 19.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-261.jpg",
+      "sourceUrl": "https://www.bershka.com/it/maglietta-a-maniche-corte-bt21-c0p236401933.html?colorId=106",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-262",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Maglietta Boxy Fit Spider-Man",
+      "priceEur": 19.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-262.jpg",
+      "sourceUrl": "https://www.bershka.com/it/maglietta-boxy-fit-spider-man-c0p230329805.html?colorId=600&stylismId=33",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-263",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Maglietta Oversize Stampa Pitbull",
+      "priceEur": 19.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-263.jpg",
+      "sourceUrl": "https://www.bershka.com/it/maglietta-oversize-stampa-pitbull-c0p226927117.html?colorId=800",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-264",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Maglietta A Maniche Corte Stampa The Office",
+      "priceEur": 17.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-264.jpg",
+      "sourceUrl": "https://www.bershka.com/it/maglietta-a-maniche-corte-stampa-the-office-c0p243093340.html?colorId=106",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-265",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Maglietta Maniche Corte Spider-Man",
+      "priceEur": 17.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-265.jpg",
+      "sourceUrl": "https://www.bershka.com/it/maglietta-maniche-corte-spider-man-c0p238646249.html?colorId=600",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-266",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Fascia Per Capelli Juicy Couture X Bershka",
+      "priceEur": 15.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-266.jpg",
+      "sourceUrl": "https://www.bershka.com/it/fascia-per-capelli-juicy-couture-x-bershka-c0p230270431.html?colorId=800",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-267",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Berretto Beanie In Maglia Spider-Man",
+      "priceEur": 19.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-267.jpg",
+      "sourceUrl": "https://www.bershka.com/it/berretto-beanie-in-maglia-spider-man-c0p243759688.html?colorId=200",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-268",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Borsa A Spalla Britney Spears",
+      "priceEur": 35.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-268.jpg",
+      "sourceUrl": "https://www.bershka.com/it/borsa-a-spalla-britney-spears-c0p242977129.html?colorId=400",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-269",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Pantaloni Baggy Aries X Bershka",
+      "priceEur": 69.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-269.jpg",
+      "sourceUrl": "https://www.bershka.com/it/pantaloni-baggy-aries-x-bershka-c0p242077880.html?colorId=800&stylismId=33",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-270",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Maglietta A Maniche Lunghe A Righe Aries X Bershka",
+      "priceEur": 35.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-270.jpg",
+      "sourceUrl": "https://www.bershka.com/it/maglietta-a-maniche-lunghe-a-righe-aries-x-bershka-c0p242077868.html?colorId=462&stylismId=35",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-271",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Giacca Bomber In Pelle Aries X Bershka",
+      "priceEur": 189,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-271.jpg",
+      "sourceUrl": "https://www.bershka.com/it/giacca-bomber-in-pelle-aries-x-bershka-c0p242077863.html?colorId=700&stylismId=34",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-272",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — T-Shirt Maniche Lunghe Effetto Lavato Aries X Bershka",
+      "priceEur": 35.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-272.jpg",
+      "sourceUrl": "https://www.bershka.com/it/t-shirt-maniche-lunghe-effetto-lavato-aries-x-bershka-c0p242077861.html?colorId=810&stylismId=34",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-273",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Camicia A Maniche Corte In Pizzo Aries X Bershka",
+      "priceEur": 45.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-273.jpg",
+      "sourceUrl": "https://www.bershka.com/it/camicia-a-maniche-corte-in-pizzo-aries-x-bershka-c0p242077854.html?colorId=800&stylismId=33",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-274",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Berretto Toppa Borchie Aries X Bershka",
+      "priceEur": 22.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-274.jpg",
+      "sourceUrl": "https://www.bershka.com/it/berretto-toppa-borchie-aries-x-bershka-c0p242077852.html?colorId=600&stylismId=33",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-275",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Jeans Jacquard Aries X Bershka",
+      "priceEur": 69.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-275.jpg",
+      "sourceUrl": "https://www.bershka.com/it/jeans-jacquard-aries-x-bershka-c0p242077850.html?colorId=800&stylismId=33",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-276",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Cardigan A Righe Dettagli Aries X Bershka",
+      "priceEur": 69.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-276.jpg",
+      "sourceUrl": "https://www.bershka.com/it/cardigan-a-righe-dettagli-aries-x-bershka-c0p242077406.html?colorId=800&stylismId=34",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-277",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Camicia Maniche Lunghe Righe Aries X Bershka",
+      "priceEur": 45.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-277.jpg",
+      "sourceUrl": "https://www.bershka.com/it/camicia-maniche-lunghe-righe-aries-x-bershka-c0p242077403.html?colorId=710&stylismId=33",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-278",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Giubbotto Con Cappuccio Aries X Bershka",
+      "priceEur": 99.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-278.jpg",
+      "sourceUrl": "https://www.bershka.com/it/giubbotto-con-cappuccio-aries-x-bershka-c0p242077385.html?colorId=800&stylismId=33",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-279",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Cintura In Tessuto Con Borchie Aries X Bershka",
+      "priceEur": 25.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-279.jpg",
+      "sourceUrl": "https://www.bershka.com/it/cintura-in-tessuto-con-borchie-aries-x-bershka-c0p242077384.html?colorId=040&stylismId=33",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-280",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Maglia Collo Rotondo Lana Aries X Bershka",
+      "priceEur": 59.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-280.jpg",
+      "sourceUrl": "https://www.bershka.com/it/maglia-collo-rotondo-lana-aries-x-bershka-c0p242077381.html?colorId=802&stylismId=33",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-281",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Borsa Tote Con Borchie Aries X Bershka",
+      "priceEur": 79.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-281.jpg",
+      "sourceUrl": "https://www.bershka.com/it/borsa-tote-con-borchie-aries-x-bershka-c0p242077379.html?colorId=800&stylismId=33",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-282",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Pantaloni Jogger Effetto Lavaggio Aries X Bershka",
+      "priceEur": 45.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-282.jpg",
+      "sourceUrl": "https://www.bershka.com/it/pantaloni-jogger-effetto-lavaggio-aries-x-bershka-c0p242077378.html?colorId=810&stylismId=33",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-283",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Maglietta A Maniche Lunghe Aries X Bershka",
+      "priceEur": 35.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-283.jpg",
+      "sourceUrl": "https://www.bershka.com/it/maglietta-a-maniche-lunghe-aries-x-bershka-c0p242077377.html?colorId=165&stylismId=33",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-284",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Felpa Cappuccio Effetto Lavaggio Aries X Bershka",
+      "priceEur": 59.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-284.jpg",
+      "sourceUrl": "https://www.bershka.com/it/felpa-cappuccio-effetto-lavaggio-aries-x-bershka-c0p242077376.html?colorId=810&stylismId=33",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-285",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Maglietta Maniche Lunghe Stampa Aries X Bershka",
+      "priceEur": 35.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-285.jpg",
+      "sourceUrl": "https://www.bershka.com/it/maglietta-maniche-lunghe-stampa-aries-x-bershka-c0p242077375.html?colorId=600&stylismId=33",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-286",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Giubbotto Con Cappuccio Stampa Aries X Bershka",
+      "priceEur": 99.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-286.jpg",
+      "sourceUrl": "https://www.bershka.com/it/giubbotto-con-cappuccio-stampa-aries-x-bershka-c0p242077374.html?colorId=800&stylismId=33",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-287",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Cover Per Iphone Esther Bunny",
+      "priceEur": 17.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-287.jpg",
+      "sourceUrl": "https://www.bershka.com/it/cover-per-iphone-esther-bunny-c0p241798224.html?colorId=607",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-288",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Maglietta A Maniche Corte Stampa Scream",
+      "priceEur": 17.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-288.jpg",
+      "sourceUrl": "https://www.bershka.com/it/maglietta-a-maniche-corte-stampa-scream-c0p241507350.html?colorId=251",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-289",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Maglietta A Maniche Corte Samuel Almansa By Toxic Arts",
+      "priceEur": 17.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-289.jpg",
+      "sourceUrl": "https://www.bershka.com/it/maglietta-a-maniche-corte-samuel-almansa-by-toxic-arts-c0p241247239.html?colorId=906",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-290",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Maglietta A Maniche Lunghe Samuel Almansa X Toxic Arts",
+      "priceEur": 25.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-290.jpg",
+      "sourceUrl": "https://www.bershka.com/it/maglietta-a-maniche-lunghe-samuel-almansa-x-toxic-arts-c0p241247238.html?colorId=251",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-291",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Felpa Cappuccio Oversize Stampa Le Sserafim",
+      "priceEur": 45.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-291.jpg",
+      "sourceUrl": "https://www.bershka.com/it/felpa-cappuccio-oversize-stampa-le-sserafim-c0p240149456.html?colorId=800",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-292",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Sciarpa In Maglia Samuel Almansa By Toxic Arts",
+      "priceEur": 35.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-292.jpg",
+      "sourceUrl": "https://www.bershka.com/it/sciarpa-in-maglia-samuel-almansa-by-toxic-arts-c0p239260031.html?colorId=902",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-293",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Felpa Con Cappuccio Effetto Lavato Samuel Almansa By Toxic Arts",
+      "priceEur": 59.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-293.jpg",
+      "sourceUrl": "https://www.bershka.com/it/felpa-con-cappuccio-effetto-lavato-samuel-almansa-by-toxic-arts-c0p239114318.html?colorId=400",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-294",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Maglietta Maniche Corte Con Stampa Spider-Man",
+      "priceEur": 17.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-294.jpg",
+      "sourceUrl": "https://www.bershka.com/it/maglietta-maniche-corte-con-stampa-spider-man-c0p238644119.html?colorId=800",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-295",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Maglietta A Maniche Corte Scooby-Doo",
+      "priceEur": 19.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-295.jpg",
+      "sourceUrl": "https://www.bershka.com/it/maglietta-a-maniche-corte-scooby-doo-c0p238524026.html?colorId=800",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-296",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Vestito A Maniche Corte In Pizzo Aries X Bershka",
+      "priceEur": 29.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-296.jpg",
+      "sourceUrl": "https://www.bershka.com/it/vestito-a-maniche-corte-in-pizzo-aries-x-bershka-c0p238329772.html?colorId=800",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-297",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Jeans Barrel Fit Samuel Almansa By Toxic Arts",
+      "priceEur": 45.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-297.jpg",
+      "sourceUrl": "https://www.bershka.com/it/jeans-barrel-fit-samuel-almansa-by-toxic-arts-c0p237768553.html?colorId=401",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-298",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Felpa Con Zip Dallas Cowboy Cheerleaders",
+      "priceEur": 39.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-298.jpg",
+      "sourceUrl": "https://www.bershka.com/it/felpa-con-zip-dallas-cowboy-cheerleaders-c0p236288793.html?colorId=401",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-299",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Maglietta A Maniche Corte Dallas Cowboy Cheerleaders",
+      "priceEur": 19.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-299.jpg",
+      "sourceUrl": "https://www.bershka.com/it/maglietta-a-maniche-corte-dallas-cowboy-cheerleaders-c0p235500690.html?colorId=251",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-300",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Maglietta Oversize Maniche Corte Looney Tunes",
+      "priceEur": 25.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-300.jpg",
+      "sourceUrl": "https://www.bershka.com/it/maglietta-oversize-maniche-corte-looney-tunes-c0p235374315.html?colorId=810",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-301",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Vestito Mini A Maniche Lunghe Stampa Aries X Bershka",
+      "priceEur": 35.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-301.jpg",
+      "sourceUrl": "https://www.bershka.com/it/vestito-mini-a-maniche-lunghe-stampa-aries-x-bershka-c0p235319930.html?colorId=200",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-302",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Maglietta A Maniche Lunghe Fitted Aries X Bershka",
+      "priceEur": 25.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-302.jpg",
+      "sourceUrl": "https://www.bershka.com/it/maglietta-a-maniche-lunghe-fitted-aries-x-bershka-c0p235319928.html?colorId=600",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-303",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Giacca Con Zip Samuel Almansa By Toxic Arts",
+      "priceEur": 79.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-303.jpg",
+      "sourceUrl": "https://www.bershka.com/it/giacca-con-zip-samuel-almansa-by-toxic-arts-c0p234955768.html?colorId=700",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-304",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Maglietta Oversize Maniche Corte Practical Magic",
+      "priceEur": 19.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-304.jpg",
+      "sourceUrl": "https://www.bershka.com/it/maglietta-oversize-maniche-corte-practical-magic-c0p234951999.html?colorId=810",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-305",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Maglietta A Maniche Corte Con Stampa My Little Pet Shop",
+      "priceEur": 17.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-305.jpg",
+      "sourceUrl": "https://www.bershka.com/it/maglietta-a-maniche-corte-con-stampa-my-little-pet-shop-c0p234583809.html?colorId=700",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-306",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Maglietta Oversize Maniche Corte Hilary Duff",
+      "priceEur": 19.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-306.jpg",
+      "sourceUrl": "https://www.bershka.com/it/maglietta-oversize-maniche-corte-hilary-duff-c0p233943367.html?colorId=251",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-307",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Cappellino Ricamato Juicy Couture X Bershka",
+      "priceEur": 22.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-307.jpg",
+      "sourceUrl": "https://www.bershka.com/it/cappellino-ricamato-juicy-couture-x-bershka-c0p233769152.html?colorId=700",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-308",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Maglietta Oversize A Maniche Corte Marina Sena",
+      "priceEur": 22.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-308.jpg",
+      "sourceUrl": "https://www.bershka.com/it/maglietta-oversize-a-maniche-corte-marina-sena-c0p233632268.html?colorId=712",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-309",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Maglietta A Maniche Corte Oversize Con Stampa Marina Sena",
+      "priceEur": 19.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-309.jpg",
+      "sourceUrl": "https://www.bershka.com/it/maglietta-a-maniche-corte-oversize-con-stampa-marina-sena-c0p232637589.html?colorId=700",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-310",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Cintura Paul Frank",
+      "priceEur": 22.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-310.jpg",
+      "sourceUrl": "https://www.bershka.com/it/cintura-paul-frank-c0p231838500.html?colorId=606",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-311",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Maglietta A Maniche Corte Raglan Con Stampa Shrek",
+      "priceEur": 17.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-311.jpg",
+      "sourceUrl": "https://www.bershka.com/it/maglietta-a-maniche-corte-raglan-con-stampa-shrek-c0p231799618.html?colorId=251",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-312",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Bermuda Jort Cargo Tecnica Marina Sena",
+      "priceEur": 45.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-312.jpg",
+      "sourceUrl": "https://www.bershka.com/it/bermuda-jort-cargo-tecnica-marina-sena-c0p231509802.html?colorId=710",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-313",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Gonna Asimmetrica Con Frange Marina Sena",
+      "priceEur": 49.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-313.jpg",
+      "sourceUrl": "https://www.bershka.com/it/gonna-asimmetrica-con-frange-marina-sena-c0p231509801.html?colorId=812",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-314",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Giubbotto Oversize Con Tasche Marina Sena",
+      "priceEur": 69.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-314.jpg",
+      "sourceUrl": "https://www.bershka.com/it/giubbotto-oversize-con-tasche-marina-sena-c0p228237709.html?colorId=710",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-315",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Maglietta Oversize Zootropolis",
+      "priceEur": 19.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-315.jpg",
+      "sourceUrl": "https://www.bershka.com/it/maglietta-oversize-zootropolis-c0p226931772.html?colorId=251",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-316",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Top Halter Ed Hardy X Bershka",
+      "priceEur": 19.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-316.jpg",
+      "sourceUrl": "https://www.bershka.com/it/top-halter-ed-hardy-x-bershka-c0p226931546.html?colorId=600",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-317",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Bermuda Lunga Ed Hardy X Bershka",
+      "priceEur": 49.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-317.jpg",
+      "sourceUrl": "https://www.bershka.com/it/bermuda-lunga-ed-hardy-x-bershka-c0p226931507.html?colorId=725",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-318",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Cappellino Ricamato Ed Hardy X Bershka",
+      "priceEur": 19.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-318.jpg",
+      "sourceUrl": "https://www.bershka.com/it/cappellino-ricamato-ed-hardy-x-bershka-c0p226931447.html?colorId=800",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-319",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Maglietta Oversize Stampa Bini",
+      "priceEur": 19.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-319.jpg",
+      "sourceUrl": "https://www.bershka.com/it/maglietta-oversize-stampa-bini-c0p226931393.html?colorId=251",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-320",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — T-Shirt Oversize Con Stampa Sabrina Carpenter",
+      "priceEur": 19.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-320.jpg",
+      "sourceUrl": "https://www.bershka.com/it/t-shirt-oversize-con-stampa-sabrina-carpenter-c0p226931309.html?colorId=800",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-321",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Giubbotto Ricamato Ed Hardy X Bershka",
+      "priceEur": 65.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-321.jpg",
+      "sourceUrl": "https://www.bershka.com/it/giubbotto-ricamato-ed-hardy-x-bershka-c0p226931278.html?colorId=725",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-322",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Maglietta Oversize Con Stampa Bt21",
+      "priceEur": 19.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-322.jpg",
+      "sourceUrl": "https://www.bershka.com/it/maglietta-oversize-con-stampa-bt21-c0p226927302.html?colorId=251",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-323",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Maglietta A Maniche Corte Stampa Ed Hardy X Bershka",
+      "priceEur": 19.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-323.jpg",
+      "sourceUrl": "https://www.bershka.com/it/maglietta-a-maniche-corte-stampa-ed-hardy-x-bershka-c0p226927279.html?colorId=600",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-324",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — T-Shirt Oversize Eminem",
+      "priceEur": 19.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-324.jpg",
+      "sourceUrl": "https://www.bershka.com/it/t-shirt-oversize-eminem-c0p226927272.html?colorId=251",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-325",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Body Chain Marina Sena",
+      "priceEur": 29.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-325.jpg",
+      "sourceUrl": "https://www.bershka.com/it/body-chain-marina-sena-c0p226927086.html?colorId=303",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-326",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Maglietta Oversize Jade",
+      "priceEur": 19.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-326.jpg",
+      "sourceUrl": "https://www.bershka.com/it/maglietta-oversize-jade-c0p226927039.html?colorId=251",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-327",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Felpa Con Cappuccio Stampa Ed Hardy X Bershka",
+      "priceEur": 39.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-327.jpg",
+      "sourceUrl": "https://www.bershka.com/it/felpa-con-cappuccio-stampa-ed-hardy-x-bershka-c0p226926995.html?colorId=251",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-328",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Canotta Stampa Ed Hardy X Bershka",
+      "priceEur": 19.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-328.jpg",
+      "sourceUrl": "https://www.bershka.com/it/canotta-stampa-ed-hardy-x-bershka-c0p226926852.html?colorId=251",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-329",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Maglietta A Maniche Corte Stampa Ed Hardy X Bershka",
+      "priceEur": 19.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-329.jpg",
+      "sourceUrl": "https://www.bershka.com/it/maglietta-a-maniche-corte-stampa-ed-hardy-x-bershka-c0p226926775.html?colorId=505",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-330",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Maglietta Stampa Toy Story",
+      "priceEur": 15.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-330.jpg",
+      "sourceUrl": "https://www.bershka.com/it/maglietta-stampa-toy-story-c0p226926735.html?colorId=400",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-331",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Shorts Ricamati Ed Hardy X Bershka",
+      "priceEur": 35.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-331.jpg",
+      "sourceUrl": "https://www.bershka.com/it/shorts-ricamati-ed-hardy-x-bershka-c0p226926656.html?colorId=598",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
     }
   ]
 }
