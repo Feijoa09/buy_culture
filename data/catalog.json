@@ -310200,6 +310200,538 @@
       "badge": "VS IT",
       "image": "https://www.victoriassecret.com/p/380x507/png/zz/26/03/31/02/112862432HMN_OM_F.jpg",
       "sourceUrl": "https://www.victoriassecret.com/it/vs/bras-catalog/5000011350?brand=vs&collectionId=93086774-07e5-45cf-95ed-d079e7ae9745&limit=180&orderBy=REC&priceType=sale&productId=&stackId=7c7f0859-0bc0-4ed8-bdc8-f5616835a5f1&genericId=11286243&choice=2HMN&product_position=111&stack_position=2&stack_count=2&dataSource=automated-collection"
+    },
+    {
+      "id": "vs-2700308047",
+      "brandId": "victoria-secret",
+      "section": "clothing",
+      "name": "Victoria's Secret — Stretch Cotton Bikini Panty",
+      "category": "Victoria's Secret",
+      "priceEur": 11.99,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS IT",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/26/09/28/02/112448557ZPY_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/panties-catalog/5000000008?brand=vs&collectionId=a90e2d93-fe2b-4f6c-9244-6be6020501e1&limit=180&orderBy=REC&priceType=sale&productId=&stackId=0b418341-6a23-404f-b9c0-de35edffd6b7&genericId=11244855&choice=7ZPY&product_position=129&stack_position=1&stack_count=2&dataSource=automated-collection"
+    },
+    {
+      "id": "vs-5567615539",
+      "brandId": "victoria-secret",
+      "section": "clothing",
+      "name": "Victoria's Secret — Stretch Cotton Bikini Panty",
+      "category": "Victoria's Secret",
+      "priceEur": 11.99,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS IT",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/26/09/18/00/112448557ZYS_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/panties-catalog/5000000008?brand=vs&collectionId=a90e2d93-fe2b-4f6c-9244-6be6020501e1&limit=180&orderBy=REC&priceType=sale&productId=&stackId=0b418341-6a23-404f-b9c0-de35edffd6b7&genericId=11244855&choice=7ZYS&product_position=130&stack_position=1&stack_count=2&dataSource=automated-collection"
+    },
+    {
+      "id": "vs-8322917198",
+      "brandId": "victoria-secret",
+      "section": "clothing",
+      "name": "Seamless — Seamless Hiphugger Panty",
+      "category": "Victoria's Secret",
+      "priceEur": 13.99,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS IT",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/26/09/08/23/1124536415CD_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/panties-catalog/5000000130?brand=vs&collectionId=a90e2d93-fe2b-4f6c-9244-6be6020501e1&limit=180&orderBy=REC&priceType=sale&productId=&stackId=0b418341-6a23-404f-b9c0-de35edffd6b7&genericId=11245364&choice=15CD&product_position=131&stack_position=1&stack_count=2&dataSource=automated-collection"
+    },
+    {
+      "id": "vs-740652178",
+      "brandId": "victoria-secret",
+      "section": "clothing",
+      "name": "Cotton — Logo Cotton Hiphugger Panty",
+      "category": "Victoria's Secret",
+      "priceEur": 13.99,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS IT",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/26/09/01/17/112463507SVO_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/panties-catalog/5000004816?brand=vs&collectionId=a90e2d93-fe2b-4f6c-9244-6be6020501e1&limit=180&orderBy=REC&priceType=sale&productId=&stackId=0b418341-6a23-404f-b9c0-de35edffd6b7&genericId=11246350&choice=7SVO&product_position=132&stack_position=1&stack_count=2&dataSource=automated-collection"
+    },
+    {
+      "id": "vs-9879965247",
+      "brandId": "victoria-secret",
+      "section": "clothing",
+      "name": "Cotton — Logo Cotton Hiphugger Panty",
+      "category": "Victoria's Secret",
+      "priceEur": 13.99,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS IT",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/26/09/01/17/112463507WFQ_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/panties-catalog/5000004816?brand=vs&collectionId=a90e2d93-fe2b-4f6c-9244-6be6020501e1&limit=180&orderBy=REC&priceType=sale&productId=&stackId=0b418341-6a23-404f-b9c0-de35edffd6b7&genericId=11246350&choice=7WFQ&product_position=133&stack_position=1&stack_count=2&dataSource=automated-collection"
+    },
+    {
+      "id": "vs-4638212521",
+      "brandId": "victoria-secret",
+      "section": "clothing",
+      "name": "Cotton — Logo Cotton Hiphugger Panty",
+      "category": "Victoria's Secret",
+      "priceEur": 13.99,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS IT",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/26/09/18/00/112463507WFR_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/panties-catalog/5000004816?brand=vs&collectionId=a90e2d93-fe2b-4f6c-9244-6be6020501e1&limit=180&orderBy=REC&priceType=sale&productId=&stackId=0b418341-6a23-404f-b9c0-de35edffd6b7&genericId=11246350&choice=7WFR&product_position=134&stack_position=1&stack_count=2&dataSource=automated-collection"
+    },
+    {
+      "id": "vs-4999830822",
+      "brandId": "victoria-secret",
+      "section": "clothing",
+      "name": "Top Seller — Very Sexy",
+      "category": "Victoria's Secret",
+      "priceEur": 27.99,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS IT",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/26/09/17/02/112505352Y5L_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/panties-catalog/5000007687?brand=vs&collectionId=a90e2d93-fe2b-4f6c-9244-6be6020501e1&limit=180&orderBy=REC&priceType=sale&productId=&stackId=0b418341-6a23-404f-b9c0-de35edffd6b7&genericId=11250535&choice=2Y5L&product_position=135&stack_position=1&stack_count=2&dataSource=automated-collection"
+    },
+    {
+      "id": "vs-7438037585",
+      "brandId": "victoria-secret",
+      "section": "clothing",
+      "name": "Dream Angels — Lace Brazilian Panty",
+      "category": "Victoria's Secret",
+      "priceEur": 21.99,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS IT",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/26/10/12/01/112506602HL2_OM_S.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/panties-catalog/5000007768?brand=vs&collectionId=a90e2d93-fe2b-4f6c-9244-6be6020501e1&limit=180&orderBy=REC&priceType=sale&productId=&stackId=0b418341-6a23-404f-b9c0-de35edffd6b7&genericId=11250660&choice=2HL2&product_position=136&stack_position=1&stack_count=2&dataSource=automated-collection"
+    },
+    {
+      "id": "vs-9236974345",
+      "brandId": "victoria-secret",
+      "section": "clothing",
+      "name": "Top Rated — Dream Angels",
+      "category": "Victoria's Secret",
+      "priceEur": 21.99,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS IT",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/26/09/24/01/112506604X0K_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/panties-catalog/5000007768?brand=vs&collectionId=a90e2d93-fe2b-4f6c-9244-6be6020501e1&limit=180&orderBy=REC&priceType=sale&productId=&stackId=0b418341-6a23-404f-b9c0-de35edffd6b7&genericId=11250660&choice=4X0K&product_position=137&stack_position=1&stack_count=2&dataSource=automated-collection"
+    },
+    {
+      "id": "vs-1006861914",
+      "brandId": "victoria-secret",
+      "section": "clothing",
+      "name": "Top Rated — Dream Angels",
+      "category": "Victoria's Secret",
+      "priceEur": 21.99,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS IT",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/26/09/24/01/112506607D80_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/panties-catalog/5000007768?brand=vs&collectionId=a90e2d93-fe2b-4f6c-9244-6be6020501e1&limit=180&orderBy=REC&priceType=sale&productId=&stackId=0b418341-6a23-404f-b9c0-de35edffd6b7&genericId=11250660&choice=7D80&product_position=138&stack_position=1&stack_count=2&dataSource=automated-collection"
+    },
+    {
+      "id": "vs-7797921213",
+      "brandId": "victoria-secret",
+      "section": "clothing",
+      "name": "Top Rated — Dream Angels",
+      "category": "Victoria's Secret",
+      "priceEur": 21.99,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS IT",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/26/10/13/22/1125066904M8_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/panties-catalog/5000000029?brand=vs&collectionId=a90e2d93-fe2b-4f6c-9244-6be6020501e1&limit=180&orderBy=REC&priceType=sale&productId=&stackId=0b418341-6a23-404f-b9c0-de35edffd6b7&genericId=11250669&choice=04M8&product_position=139&stack_position=1&stack_count=2&dataSource=automated-collection"
+    },
+    {
+      "id": "vs-8363254301",
+      "brandId": "victoria-secret",
+      "section": "clothing",
+      "name": "Low Stock — Dream Angels",
+      "category": "Victoria's Secret",
+      "priceEur": 21.99,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS IT",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/26/09/11/01/112506692HL2_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/panties-catalog/5000000029?brand=vs&collectionId=a90e2d93-fe2b-4f6c-9244-6be6020501e1&limit=180&orderBy=REC&priceType=sale&productId=&stackId=0b418341-6a23-404f-b9c0-de35edffd6b7&genericId=11250669&choice=2HL2&product_position=140&stack_position=1&stack_count=2&dataSource=automated-collection"
+    },
+    {
+      "id": "vs-6520341229",
+      "brandId": "victoria-secret",
+      "section": "clothing",
+      "name": "Top Seller — Dream Angels",
+      "category": "Victoria's Secret",
+      "priceEur": 21.99,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS IT",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/26/10/12/01/1125066974Q6_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/panties-catalog/5000000029?brand=vs&collectionId=a90e2d93-fe2b-4f6c-9244-6be6020501e1&limit=180&orderBy=REC&priceType=sale&productId=&stackId=0b418341-6a23-404f-b9c0-de35edffd6b7&genericId=11250669&choice=74Q6&product_position=141&stack_position=1&stack_count=2&dataSource=automated-collection"
+    },
+    {
+      "id": "vs-1904842089",
+      "brandId": "victoria-secret",
+      "section": "clothing",
+      "name": "Top Rated — Dream Angels",
+      "category": "Victoria's Secret",
+      "priceEur": 21.99,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS IT",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/26/09/06/16/112506702HMN_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/panties-catalog/5000000029?brand=vs&collectionId=a90e2d93-fe2b-4f6c-9244-6be6020501e1&limit=180&orderBy=REC&priceType=sale&productId=&stackId=0b418341-6a23-404f-b9c0-de35edffd6b7&genericId=11250670&choice=2HMN&product_position=142&stack_position=1&stack_count=2&dataSource=automated-collection"
+    },
+    {
+      "id": "vs-2092060259",
+      "brandId": "victoria-secret",
+      "section": "clothing",
+      "name": "Top Rated — Dream Angels",
+      "category": "Victoria's Secret",
+      "priceEur": 21.99,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS IT",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/26/09/11/01/1125067074Q6_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/panties-catalog/5000000029?brand=vs&collectionId=a90e2d93-fe2b-4f6c-9244-6be6020501e1&limit=180&orderBy=REC&priceType=sale&productId=&stackId=0b418341-6a23-404f-b9c0-de35edffd6b7&genericId=11250670&choice=74Q6&product_position=143&stack_position=1&stack_count=2&dataSource=automated-collection"
+    },
+    {
+      "id": "vs-1544516968",
+      "brandId": "victoria-secret",
+      "section": "clothing",
+      "name": "Top Rated — Victoria's Secret",
+      "category": "Victoria's Secret",
+      "priceEur": 11.99,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS IT",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/26/09/16/00/112508187ZYS_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/panties-catalog/5000009055?brand=vs&collectionId=a90e2d93-fe2b-4f6c-9244-6be6020501e1&limit=180&orderBy=REC&priceType=sale&productId=&stackId=0b418341-6a23-404f-b9c0-de35edffd6b7&genericId=11250818&choice=7ZYS&product_position=144&stack_position=1&stack_count=2&dataSource=automated-collection"
+    },
+    {
+      "id": "vs-436163361",
+      "brandId": "victoria-secret",
+      "section": "clothing",
+      "name": "Top Rated — Victoria's Secret",
+      "category": "Victoria's Secret",
+      "priceEur": 11.99,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS IT",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/26/09/24/01/1125081885JH_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/panties-catalog/5000009055?brand=vs&collectionId=a90e2d93-fe2b-4f6c-9244-6be6020501e1&limit=180&orderBy=REC&priceType=sale&productId=&stackId=0b418341-6a23-404f-b9c0-de35edffd6b7&genericId=11250818&choice=85JH&product_position=145&stack_position=1&stack_count=2&dataSource=automated-collection"
+    },
+    {
+      "id": "vs-3971437815",
+      "brandId": "victoria-secret",
+      "section": "clothing",
+      "name": "The Lacie — Lace Thong Panty",
+      "category": "Victoria's Secret",
+      "priceEur": 13.99,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS IT",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/26/09/01/17/112511407ZTF_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/panties-catalog/5000004431?brand=vs&collectionId=a90e2d93-fe2b-4f6c-9244-6be6020501e1&limit=180&orderBy=REC&priceType=sale&productId=&stackId=0b418341-6a23-404f-b9c0-de35edffd6b7&genericId=11251140&choice=7ZTF&product_position=146&stack_position=1&stack_count=2&dataSource=automated-collection"
+    },
+    {
+      "id": "vs-4449477721",
+      "brandId": "victoria-secret",
+      "section": "clothing",
+      "name": "Low Stock — Lace Trim",
+      "category": "Victoria's Secret",
+      "priceEur": 13.99,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS IT",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/26/10/13/22/112937697U0V_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/panties-catalog/5000000044?brand=vs&collectionId=a90e2d93-fe2b-4f6c-9244-6be6020501e1&limit=180&orderBy=REC&priceType=sale&productId=&stackId=0b418341-6a23-404f-b9c0-de35edffd6b7&genericId=11293769&choice=7U0V&product_position=147&stack_position=1&stack_count=2&dataSource=automated-collection"
+    },
+    {
+      "id": "vs-6805756435",
+      "brandId": "victoria-secret",
+      "section": "clothing",
+      "name": "Low Stock — Lace Trim",
+      "category": "Victoria's Secret",
+      "priceEur": 13.99,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS IT",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/26/10/13/22/112937727U0V_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/panties-catalog/5000000083?brand=vs&collectionId=a90e2d93-fe2b-4f6c-9244-6be6020501e1&limit=180&orderBy=REC&priceType=sale&productId=&stackId=0b418341-6a23-404f-b9c0-de35edffd6b7&genericId=11293772&choice=7U0V&product_position=148&stack_position=1&stack_count=2&dataSource=automated-collection"
+    },
+    {
+      "id": "vs-5900024312",
+      "brandId": "victoria-secret",
+      "section": "clothing",
+      "name": "Lace Trim — Cotton Lace-Trim Cheeky Panty",
+      "category": "Victoria's Secret",
+      "priceEur": 13.99,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS IT",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/26/10/01/00/112937727W2W_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/panties-catalog/5000000083?brand=vs&collectionId=a90e2d93-fe2b-4f6c-9244-6be6020501e1&limit=180&orderBy=REC&priceType=sale&productId=&stackId=0b418341-6a23-404f-b9c0-de35edffd6b7&genericId=11293772&choice=7W2W&product_position=149&stack_position=1&stack_count=2&dataSource=automated-collection"
+    },
+    {
+      "id": "vs-7744754363",
+      "brandId": "victoria-secret",
+      "section": "clothing",
+      "name": "Low Stock — Very Sexy",
+      "category": "Victoria's Secret",
+      "priceEur": 33.99,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS IT",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/26/09/24/01/112949676AZK_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/panties-catalog/1129496700?brand=vs&collectionId=a90e2d93-fe2b-4f6c-9244-6be6020501e1&limit=180&orderBy=REC&priceType=sale&productId=&stackId=0b418341-6a23-404f-b9c0-de35edffd6b7&genericId=11294967&choice=6AZK&product_position=150&stack_position=1&stack_count=2&dataSource=automated-collection"
+    },
+    {
+      "id": "vs-510028855",
+      "brandId": "victoria-secret",
+      "section": "clothing",
+      "name": "Low Stock — Very Sexy",
+      "category": "Victoria's Secret",
+      "priceEur": 33.99,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS IT",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/26/09/17/02/112949676BRS_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/panties-catalog/1129496700?brand=vs&collectionId=a90e2d93-fe2b-4f6c-9244-6be6020501e1&limit=180&orderBy=REC&priceType=sale&productId=&stackId=0b418341-6a23-404f-b9c0-de35edffd6b7&genericId=11294967&choice=6BRS&product_position=151&stack_position=1&stack_count=2&dataSource=automated-collection"
+    },
+    {
+      "id": "vs-9648769740",
+      "brandId": "victoria-secret",
+      "section": "clothing",
+      "name": "Very Sexy — Velvet Angel Embroidery Brazilian Panty",
+      "category": "Victoria's Secret",
+      "priceEur": 33.99,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS IT",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/26/10/12/01/112949707VRT_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/panties-catalog/1129497000?brand=vs&collectionId=a90e2d93-fe2b-4f6c-9244-6be6020501e1&limit=180&orderBy=REC&priceType=sale&productId=&stackId=0b418341-6a23-404f-b9c0-de35edffd6b7&genericId=11294970&choice=7VRT&product_position=152&stack_position=1&stack_count=2&dataSource=automated-collection"
+    },
+    {
+      "id": "vs-4319702866",
+      "brandId": "victoria-secret",
+      "section": "clothing",
+      "name": "Top Seller — Very Sexy",
+      "category": "Victoria's Secret",
+      "priceEur": 33.99,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS IT",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/26/10/01/00/112949717VRT_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/panties-catalog/1129497100?brand=vs&collectionId=a90e2d93-fe2b-4f6c-9244-6be6020501e1&limit=180&orderBy=REC&priceType=sale&productId=&stackId=0b418341-6a23-404f-b9c0-de35edffd6b7&genericId=11294971&choice=7VRT&product_position=153&stack_position=1&stack_count=2&dataSource=automated-collection&categoryOne=Top+Seller"
+    },
+    {
+      "id": "vs-5229254373",
+      "brandId": "victoria-secret",
+      "section": "clothing",
+      "name": "Very Sexy — Charm Chain V-String Panty",
+      "category": "Victoria's Secret",
+      "priceEur": 27.99,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS IT",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/26/09/17/02/1129497534Y5_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/panties-catalog/1129497500?brand=vs&collectionId=a90e2d93-fe2b-4f6c-9244-6be6020501e1&limit=180&orderBy=REC&priceType=sale&productId=&stackId=0b418341-6a23-404f-b9c0-de35edffd6b7&genericId=11294975&choice=34Y5&product_position=154&stack_position=1&stack_count=2&dataSource=automated-collection"
+    },
+    {
+      "id": "vs-5239764076",
+      "brandId": "victoria-secret",
+      "section": "clothing",
+      "name": "Very Sexy — Charm Chain V-String Panty",
+      "category": "Victoria's Secret",
+      "priceEur": 27.99,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS IT",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/26/09/01/17/1129497554A2_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/panties-catalog/1129497500?brand=vs&collectionId=a90e2d93-fe2b-4f6c-9244-6be6020501e1&limit=180&orderBy=REC&priceType=sale&productId=&stackId=0b418341-6a23-404f-b9c0-de35edffd6b7&genericId=11294975&choice=54A2&product_position=155&stack_position=1&stack_count=2&dataSource=automated-collection"
+    },
+    {
+      "id": "vs-5709380239",
+      "brandId": "victoria-secret",
+      "section": "clothing",
+      "name": "Very Sexy — Rose Lace Shine Low-Back Cheeky Panty",
+      "category": "Victoria's Secret",
+      "priceEur": 33.99,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS IT",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/26/10/13/22/1129506854A2_OM_B.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/panties-catalog/5000011674?brand=vs&collectionId=a90e2d93-fe2b-4f6c-9244-6be6020501e1&limit=180&orderBy=REC&priceType=sale&productId=&stackId=0b418341-6a23-404f-b9c0-de35edffd6b7&genericId=11295068&choice=54A2&product_position=156&stack_position=1&stack_count=2&dataSource=automated-collection"
     }
   ]
 }
