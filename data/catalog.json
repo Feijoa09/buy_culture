@@ -66,6 +66,606 @@
   ],
   "products": [
     {
+      "id": "sephora-01",
+      "section": "cosmetics",
+      "brandId": "sephora",
+      "name": "MERIT BEAUTY — Flush Balm",
+      "priceEur": 29,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/sephora-01.jpg",
+      "sourceUrl": "https://www.sephora.it/p/flush-balm---blush-in-crema-801577.html",
+      "description": "Оригинал из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "sephora-02",
+      "section": "cosmetics",
+      "brandId": "sephora",
+      "name": "WESTMAN ATELIER — Baby Cheeks",
+      "priceEur": 56,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/sephora-02.jpg",
+      "sourceUrl": "https://www.sephora.it/p/baby-cheeks---blush-crema-in-stick-737002.html",
+      "description": "Оригинал из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "sephora-03",
+      "section": "cosmetics",
+      "brandId": "sephora",
+      "name": "HOURGLASS — Ambient",
+      "priceEur": 49.9,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/sephora-03.jpg",
+      "sourceUrl": "https://www.sephora.it/p/ambient---blush-illuminante-291377.html",
+      "description": "Оригинал из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "sephora-04",
+      "section": "cosmetics",
+      "brandId": "sephora",
+      "name": "RHODE — Pocket Blush",
+      "priceEur": 33,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/sephora-04.jpg",
+      "sourceUrl": "https://www.sephora.it/p/pocket-blush---fard-in-crema-idratante-e-modulabile-821696.html",
+      "description": "Оригинал из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "sephora-05",
+      "section": "cosmetics",
+      "brandId": "sephora",
+      "name": "RARE BEAUTY — Soft Pinch",
+      "priceEur": 29,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/sephora-05.jpg",
+      "sourceUrl": "https://www.sephora.it/p/soft-pinch---blush-liquido-651746.html",
+      "description": "Оригинал из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "sephora-06",
+      "section": "cosmetics",
+      "brandId": "sephora",
+      "name": "HAUS LABS BY LADY GAGA — Color Fuse Longwear Glassy Lip + Cheek Balm Blush Stick",
+      "priceEur": 35,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/sephora-06.jpg",
+      "sourceUrl": "https://www.sephora.it/p/color-fuse-longwear-glassy-lip-%2B-cheek-balm-blush-stick---blush-crema-764247.html",
+      "description": "Оригинал из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "sephora-07",
+      "section": "cosmetics",
+      "brandId": "sephora",
+      "name": "KOSAS — Impressionist Multistick",
+      "priceEur": 37,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/sephora-07.jpg",
+      "sourceUrl": "https://www.sephora.it/p/impressionist-multistick---stick-cremoso-guance%2Blabbra-811346.html",
+      "description": "Оригинал из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "sephora-08",
+      "section": "cosmetics",
+      "brandId": "sephora",
+      "name": "BENEFIT COSMETICS — BADgal BANG!",
+      "priceEur": 33,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/sephora-08.jpg",
+      "sourceUrl": "https://www.sephora.it/p/badgal-bang----mascara-volumizzante-728695.html",
+      "description": "Оригинал из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "sephora-09",
+      "section": "cosmetics",
+      "brandId": "sephora",
+      "name": "SEPHORA COLLECTION — 12H Colorful",
+      "priceEur": 13.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/sephora-09.jpg",
+      "sourceUrl": "https://www.sephora.it/p/12h-colorful---ombretto-e-matita-733129.html",
+      "description": "Оригинал из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "sephora-10",
+      "section": "cosmetics",
+      "brandId": "sephora",
+      "name": "REM BEAUTY — At the Borderline Eyeliner Marker",
+      "priceEur": 23,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/sephora-10.jpg",
+      "sourceUrl": "https://www.sephora.it/p/at-the-borderline-eyeliner-marker---eyeliner-liquido-734205.html",
+      "description": "Оригинал из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "sephora-11",
+      "section": "cosmetics",
+      "brandId": "sephora",
+      "name": "MAKE UP FOR EVER — Aqua Resist Color Pencil",
+      "priceEur": 28.5,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/sephora-11.jpg",
+      "sourceUrl": "https://www.sephora.it/p/aqua-resist-color-pencil---matita-per-occhi-waterproof%2C-tenuta-estrema-24%C2%A0ore--797065.html",
+      "description": "Оригинал из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "sephora-12",
+      "section": "cosmetics",
+      "brandId": "sephora",
+      "name": "SEPHORA COLLECTION — Ombretti Colorful",
+      "priceEur": 7.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/sephora-12.jpg",
+      "sourceUrl": "https://www.sephora.it/p/ombretti-colorful---effetto-mat-709923.html",
+      "description": "Оригинал из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "sephora-13",
+      "section": "cosmetics",
+      "brandId": "sephora",
+      "name": "NABLA — Cupid's Arrow",
+      "priceEur": 19.5,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/sephora-13.jpg",
+      "sourceUrl": "https://www.sephora.it/p/cupid-s-arrow---eyeliner-564855.html",
+      "description": "Оригинал из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "sephora-14",
+      "section": "cosmetics",
+      "brandId": "sephora",
+      "name": "NABLA — Cupid's Arrow II",
+      "priceEur": 19.5,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/sephora-14.jpg",
+      "sourceUrl": "https://www.sephora.it/p/cupid-s-arrow---eyeliner-828528.html",
+      "description": "Оригинал из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "sephora-15",
+      "section": "cosmetics",
+      "brandId": "sephora",
+      "name": "TATCHA — The Water Cream",
+      "priceEur": 69,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/sephora-15.jpg",
+      "sourceUrl": "https://www.sephora.it/p/the-water-cream---crema-idratante-leggera-per-pori-affinati-P1000208975.html",
+      "description": "Оригинал из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "sephora-16",
+      "section": "cosmetics",
+      "brandId": "sephora",
+      "name": "LANEIGE — Bouncy & Firm Sleeping Mask",
+      "priceEur": 13.93,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/sephora-16.jpg",
+      "sourceUrl": "https://www.sephora.it/p/bouncy-e-firm-sleeping-mask---maschera-notte-rimpolpante-e-rassodante-P1000203036.html",
+      "description": "Оригинал из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "sephora-17",
+      "section": "cosmetics",
+      "brandId": "sephora",
+      "name": "BIODANCE — Collagen Peptide Jelly Serum Mist",
+      "priceEur": 18,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/sephora-17.jpg",
+      "sourceUrl": "https://www.sephora.it/p/collagen-peptide-jelly-serum-mist---mist-viso-rassodante-e-idratante-821600.html",
+      "description": "Оригинал из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "sephora-18",
+      "section": "cosmetics",
+      "brandId": "sephora",
+      "name": "FACE D — Pure Plump Hyaluronic Cream",
+      "priceEur": 34,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/sephora-18.jpg",
+      "sourceUrl": "https://www.sephora.it/p/pure-plump-hyaluronic-cream---crema-idratante-836618.html",
+      "description": "Оригинал из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "sephora-19",
+      "section": "cosmetics",
+      "brandId": "sephora",
+      "name": "MEDICUBE — Collagen Jelly Cream",
+      "priceEur": 18.9,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/sephora-19.jpg",
+      "sourceUrl": "https://www.sephora.it/p/collagen-jelly-cream---crema-viso-antiet%C3%A0-795643.html",
+      "description": "Оригинал из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "sephora-20",
+      "section": "cosmetics",
+      "brandId": "sephora",
+      "name": "MILK MAKEUP — Cooling Water Jelly Ice",
+      "priceEur": 34,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/sephora-20.jpg",
+      "sourceUrl": "https://www.sephora.it/p/cooling-water-jelly-ice---lenitivo-e-rinfrescante-alla-niacinamide%5Ct-757720.html",
+      "description": "Оригинал из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "sephora-21",
+      "section": "cosmetics",
+      "brandId": "sephora",
+      "name": "PHLUR — Heavy Cream",
+      "priceEur": 95,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/sephora-21.jpg",
+      "sourceUrl": "https://www.sephora.it/p/heavy-cream---eau-de-parfum-P1000216717.html",
+      "description": "Оригинал из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "sephora-22",
+      "section": "cosmetics",
+      "brandId": "sephora",
+      "name": "KAYALI — KAYALI VANILLA 28",
+      "priceEur": 33,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/sephora-22.jpg",
+      "sourceUrl": "https://www.sephora.it/p/kayali-vanilla28---eau-de-parfum-P3551017.html",
+      "description": "Оригинал из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "sephora-23",
+      "section": "cosmetics",
+      "brandId": "sephora",
+      "name": "PRADA — Les Infusions Amande",
+      "priceEur": 184,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/sephora-23.jpg",
+      "sourceUrl": "https://www.sephora.it/p/les-infusions-de-prada-amande---eau-de-parfum-P2227020.html",
+      "description": "Оригинал из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "sephora-24",
+      "section": "cosmetics",
+      "brandId": "sephora",
+      "name": "FUGAZZI FRAGRANCES — Angel Dust",
+      "priceEur": 95,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/sephora-24.jpg",
+      "sourceUrl": "https://www.sephora.it/p/angel-dust---eau-de-parfum-P1000204257.html",
+      "description": "Оригинал из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "sephora-25",
+      "section": "cosmetics",
+      "brandId": "sephora",
+      "name": "SOL DE JANEIRO — Cheirosa 91 Brume Parfumée Intense",
+      "priceEur": 34,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/sephora-25.jpg",
+      "sourceUrl": "https://www.sephora.it/p/cheirosa-91-brume-parfum%C3%A9e-intense---mist-intensa-per-il-corpo-e-i-capelli-P1000215979.html",
+      "description": "Оригинал из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "sephora-26",
+      "section": "cosmetics",
+      "brandId": "sephora",
+      "name": "GISOU — Honey Infused Hair Perfume",
+      "priceEur": 23,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/sephora-26.jpg",
+      "sourceUrl": "https://www.sephora.it/p/parfum-cheveux-au-miel---cherry-chocolate-formato-mini-viaggio-P1000215655.html",
+      "description": "Оригинал из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "sephora-27",
+      "section": "cosmetics",
+      "brandId": "sephora",
+      "name": "LE MONDE GOURMAND — Crème Brulee",
+      "priceEur": 32,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/sephora-27.jpg",
+      "sourceUrl": "https://www.sephora.it/p/cr%C3%A8me-brulee---eau-de-parfum-P1000216367.html",
+      "description": "Оригинал из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "sephora-28",
+      "section": "cosmetics",
+      "brandId": "sephora",
+      "name": "OUAI — Wave Spray",
+      "priceEur": 17.9,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/sephora-28.jpg",
+      "sourceUrl": "https://www.sephora.it/p/wave-spray---spray-ondulante-per-capelli-P1000207272.html",
+      "description": "Оригинал из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "sephora-29",
+      "section": "cosmetics",
+      "brandId": "sephora",
+      "name": "KÉRASTASE — Gloss Absolu Anti-Frizz Glaze Milk",
+      "priceEur": 38.25,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/sephora-29.jpg",
+      "sourceUrl": "https://www.sephora.it/p/gloss-absolu-anti-frizz-glaze-milk---spray-per-capelli-tendenti-al-crespo-764657.html",
+      "description": "Оригинал из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "sephora-30",
+      "section": "cosmetics",
+      "brandId": "sephora",
+      "name": "OLAPLEX — No.6 Bond Smoother®",
+      "priceEur": 22.4,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/sephora-30.jpeg",
+      "sourceUrl": "https://www.sephora.it/p/n%C2%B06-bond-smoother---crema-styling-riparatrice-senza-risciacquo-491440.html",
+      "description": "Оригинал из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "sephora-31",
+      "section": "cosmetics",
+      "brandId": "sephora",
+      "name": "FENTY HAIR — The Mista",
+      "priceEur": 32,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/sephora-31.jpeg",
+      "sourceUrl": "https://www.sephora.it/p/the-mista---spray-profumato-per-capelli-e-corpo-P1000210636.html",
+      "description": "Оригинал из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "sephora-32",
+      "section": "cosmetics",
+      "brandId": "sephora",
+      "name": "FENTY HAIR — The Water Boi",
+      "priceEur": 19.9,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/sephora-32.jpg",
+      "sourceUrl": "https://www.sephora.it/p/the-water-boi---spray-dopo-shampoo-riparatore-senza-risciacquo-P1000207913.html",
+      "description": "Оригинал из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "sephora-33",
+      "section": "cosmetics",
+      "brandId": "sephora",
+      "name": "COLOR WOW — Style on Steroids",
+      "priceEur": 35,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/sephora-33.jpg",
+      "sourceUrl": "https://www.sephora.it/p/style-on-steroids---spray-texturizzante-784351.html",
+      "description": "Оригинал из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "sephora-34",
+      "section": "cosmetics",
+      "brandId": "sephora",
+      "name": "AMIKA — un.done",
+      "priceEur": 29.9,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/sephora-34.jpg",
+      "sourceUrl": "https://www.sephora.it/p/un.done---spray-per-capelli-volumizzante-e-texturizzante-791784.html",
+      "description": "Оригинал из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "sephora-35",
+      "section": "cosmetics",
+      "brandId": "sephora",
+      "name": "ANUA — PDRN Hyaluronic Acid Capsule 100 Serum",
+      "priceEur": 31,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/sephora-35.jpg",
+      "sourceUrl": "https://www.sephora.it/p/pdrn-hyaluronic-acid-capsule-100%C2%A0serum---siero-idratante-con-acido-ialuronico-799263.html",
+      "description": "Оригинал из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "sephora-36",
+      "section": "cosmetics",
+      "brandId": "sephora",
+      "name": "MEDICUBE — PDRN Pink Peptide Serum",
+      "priceEur": 23,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/sephora-36.jpg",
+      "sourceUrl": "https://www.sephora.it/p/pdrn-pink-peptide-serum---siero-illuminante-antiet%C3%A0-801619.html",
+      "description": "Оригинал из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "sephora-37",
+      "section": "cosmetics",
+      "brandId": "sephora",
+      "name": "MEDICUBE — PDRN Pink Collagen Gel Mask",
+      "priceEur": 14.92,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/sephora-37.jpg",
+      "sourceUrl": "https://www.sephora.it/p/pdrn-pink-collagen-gel-mask---maschera-viso-in-gel-idratante-rigenerante-801615.html",
+      "description": "Оригинал из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "sephora-38",
+      "section": "cosmetics",
+      "brandId": "sephora",
+      "name": "INNISFREE — Retinol Green Tea PDRN Firming Serum",
+      "priceEur": 36,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/sephora-38.jpg",
+      "sourceUrl": "https://www.sephora.it/p/s%C3%A9rum-raffermissant-au-r%C3%A9tinol-et-pdrn--de-th%C3%A9-vert---siero-levigante-798302.html",
+      "description": "Оригинал из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "sephora-39",
+      "section": "cosmetics",
+      "brandId": "sephora",
+      "name": "BIODANCE — Caviar PDRN Jelly Serum Mist",
+      "priceEur": 18,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/sephora-39.jpg",
+      "sourceUrl": "https://www.sephora.it/p/biodance-caviar-pdrn-jelly-serum-mist---mist-glow-rassodante-821599.html",
+      "description": "Оригинал из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "sephora-40",
+      "section": "cosmetics",
+      "brandId": "sephora",
+      "name": "YEPODA — The Skinject Effect Essence",
+      "priceEur": 24,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/sephora-40.jpg",
+      "sourceUrl": "https://www.sephora.it/p/the-skinject-effect-essence---essenza-rigenerante-con-spicule-e-pdrn-799632.html",
+      "description": "Оригинал из Sephora (Рим, Италия) с чеком."
+    },
+    {
       "id": "zara-621369268",
       "section": "clothing",
       "brandId": "zara",
