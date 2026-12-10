@@ -116,6 +116,12 @@
       "name": "Victoria's Secret",
       "section": "clothing",
       "description": "Бельё, пижамы и аксессуары (victoriassecret.com/it)"
+    },
+    {
+      "id": "victorias-secret-beauty",
+      "name": "Victoria's Secret Beauty",
+      "section": "cosmetics",
+      "description": "Мисты, парфюм, лосьоны и косметички (victoriassecret.com/it)"
     }
   ],
   "products": [
@@ -311416,6 +311422,838 @@
       "badge": "VS IT",
       "image": "https://www.victoriassecret.com/p/380x507/png/zz/26/10/12/01/1128184354A2_OM_S.jpg",
       "sourceUrl": "https://www.victoriassecret.com/it/vs/panties-catalog/5000004817?brand=vs&collectionId=a90e2d93-fe2b-4f6c-9244-6be6020501e1&limit=180&orderBy=REC&priceType=regular&productId=&stackId=3b160570-e9d0-4abe-9ef1-6ffd59831833&genericId=11281843&choice=54A2&product_position=78&stack_position=2&stack_count=2&dataSource=automated-collection"
+    },
+    {
+      "id": "vsb-8414354511",
+      "brandId": "victorias-secret-beauty",
+      "section": "cosmetics",
+      "name": "Very Sexy Fine Fragrance Mist",
+      "category": "Victoria's Secret Beauty",
+      "priceEur": 27.99,
+      "sizes": [
+        "One Size"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS BEAUTY",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/25/08/19/00/112604252068_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/beauty-catalog/5000006635?brand=vs&collectionId=a2568284-edf0-4c2d-ba3b-f1458416816b&limit=180&orderBy=REC&priceType=regular&productId=&stackId=cc972ed2-9a43-449e-8989-89d50e914101&genericId=11260425&choice=2068&product_position=169&stack_position=1&stack_count=2&dataSource=automated-collection"
+    },
+    {
+      "id": "vsb-1129043436",
+      "brandId": "victorias-secret-beauty",
+      "section": "cosmetics",
+      "name": "Very Sexy Scarlet Eau de Parfum 1.7 oz — 2 Sizes",
+      "category": "Victoria's Secret Beauty",
+      "priceEur": 67.99,
+      "sizes": [
+        "One Size"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS BEAUTY",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/25/08/01/01/112604346854_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/beauty-catalog/5000010511?brand=vs&collectionId=a2568284-edf0-4c2d-ba3b-f1458416816b&limit=180&orderBy=REC&priceType=regular&productId=&stackId=cc972ed2-9a43-449e-8989-89d50e914101&genericId=11260434&choice=6854&product_position=170&stack_position=1&stack_count=2&dataSource=automated-collection"
+    },
+    {
+      "id": "vsb-6952573907",
+      "brandId": "victorias-secret-beauty",
+      "section": "cosmetics",
+      "name": "Very Sexy Scarlet Eau de Parfum 3.4 oz — 2 Sizes",
+      "category": "Victoria's Secret Beauty",
+      "priceEur": 90.99,
+      "sizes": [
+        "One Size"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS BEAUTY",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/25/08/22/00/112604336854_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/beauty-catalog/5000010511?brand=vs&collectionId=a2568284-edf0-4c2d-ba3b-f1458416816b&limit=180&orderBy=REC&priceType=regular&productId=&stackId=cc972ed2-9a43-449e-8989-89d50e914101&genericId=11260433&choice=6854&product_position=171&stack_position=1&stack_count=2&dataSource=automated-collection"
+    },
+    {
+      "id": "vsb-8366039299",
+      "brandId": "victorias-secret-beauty",
+      "section": "cosmetics",
+      "name": "Very Sexy Scarlet Eau de Parfum Travel Spray — or 3 for 2",
+      "category": "Victoria's Secret Beauty",
+      "priceEur": 22.99,
+      "sizes": [
+        "One Size"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS BEAUTY",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/25/07/14/02/112615136854_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/beauty-catalog/5000009801?brand=vs&collectionId=a2568284-edf0-4c2d-ba3b-f1458416816b&limit=180&orderBy=REC&priceType=regular&productId=&stackId=cc972ed2-9a43-449e-8989-89d50e914101&genericId=11261513&choice=6854&product_position=172&stack_position=1&stack_count=2&dataSource=automated-collection"
+    },
+    {
+      "id": "vsb-5277930925",
+      "brandId": "victorias-secret-beauty",
+      "section": "cosmetics",
+      "name": "Very Sexy Scarlet Fine Fragrance Lotion — 18 Scents",
+      "category": "Victoria's Secret Beauty",
+      "priceEur": 27.99,
+      "sizes": [
+        "One Size"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS BEAUTY",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/25/08/22/00/112604356854_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/beauty-catalog/5000006636?brand=vs&collectionId=a2568284-edf0-4c2d-ba3b-f1458416816b&limit=180&orderBy=REC&priceType=regular&productId=&stackId=cc972ed2-9a43-449e-8989-89d50e914101&genericId=11260435&choice=6854&product_position=173&stack_position=1&stack_count=2&dataSource=automated-collection"
+    },
+    {
+      "id": "vsb-2370311621",
+      "brandId": "victorias-secret-beauty",
+      "section": "cosmetics",
+      "name": "Very Sexy Scarlet Travel Fine Fragrance Lotion",
+      "category": "Victoria's Secret Beauty",
+      "priceEur": 16.99,
+      "sizes": [
+        "One Size"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS BEAUTY",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/25/09/16/01/112615166854_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/beauty-catalog/1126151600?brand=vs&collectionId=a2568284-edf0-4c2d-ba3b-f1458416816b&limit=180&orderBy=REC&priceType=regular&productId=&stackId=cc972ed2-9a43-449e-8989-89d50e914101&genericId=11261516&choice=6854&product_position=174&stack_position=1&stack_count=2&dataSource=automated-collection"
+    },
+    {
+      "id": "vsb-9260912345",
+      "brandId": "victorias-secret-beauty",
+      "section": "cosmetics",
+      "name": "Very Sexy Scarlet Mini Fine Fragrance Mist — or 3 for 2",
+      "category": "Victoria's Secret Beauty",
+      "priceEur": 16.99,
+      "sizes": [
+        "One Size"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS BEAUTY",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/25/06/20/01/112604366854_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/beauty-catalog/5000006635?brand=vs&collectionId=a2568284-edf0-4c2d-ba3b-f1458416816b&limit=180&orderBy=REC&priceType=regular&productId=&stackId=cc972ed2-9a43-449e-8989-89d50e914101&genericId=11260436&choice=6854&product_position=175&stack_position=1&stack_count=2&dataSource=automated-collection"
+    },
+    {
+      "id": "vsb-1542759438",
+      "brandId": "victorias-secret-beauty",
+      "section": "cosmetics",
+      "name": "Very Sexy Scarlet Fine Fragrance Mist",
+      "category": "Victoria's Secret Beauty",
+      "priceEur": 27.99,
+      "sizes": [
+        "One Size"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS BEAUTY",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/25/08/22/00/112604376854_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/beauty-catalog/5000006635?brand=vs&collectionId=a2568284-edf0-4c2d-ba3b-f1458416816b&limit=180&orderBy=REC&priceType=regular&productId=&stackId=cc972ed2-9a43-449e-8989-89d50e914101&genericId=11260437&choice=6854&product_position=176&stack_position=1&stack_count=2&dataSource=automated-collection"
+    },
+    {
+      "id": "vsb-5616272633",
+      "brandId": "victorias-secret-beauty",
+      "section": "cosmetics",
+      "name": "VS HIM Platinum Fragrance",
+      "category": "Victoria's Secret Beauty",
+      "priceEur": 67.99,
+      "sizes": [
+        "One Size"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS BEAUTY",
+      "image": "https://www.victoriassecret.com/p/380x507/tif/8a/a0/8aa015366c044d69b625aa2334f9cd4c/111687035195_OF_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/beauty-catalog/5000008977?brand=vs&collectionId=a2568284-edf0-4c2d-ba3b-f1458416816b&limit=180&orderBy=REC&priceType=regular&productId=&stackId=cc972ed2-9a43-449e-8989-89d50e914101&genericId=11168703&choice=5195&product_position=177&stack_position=1&stack_count=2&dataSource=automated-collection&categorySix=top-gift-vs"
+    },
+    {
+      "id": "vsb-724741653",
+      "brandId": "victorias-secret-beauty",
+      "section": "cosmetics",
+      "name": "VS HIM Deepwater Fragrance 3.4 oz",
+      "category": "Victoria's Secret Beauty",
+      "priceEur": 90.99,
+      "sizes": [
+        "One Size"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS BEAUTY",
+      "image": "https://www.victoriassecret.com/p/380x507/tif/f1/ae/f1ae14610ba742b7b6eac644eab521d4/111691040735_OF_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/beauty-catalog/5000008978?brand=vs&collectionId=a2568284-edf0-4c2d-ba3b-f1458416816b&limit=180&orderBy=REC&priceType=regular&productId=&stackId=cc972ed2-9a43-449e-8989-89d50e914101&genericId=11169104&choice=0735&product_position=178&stack_position=1&stack_count=2&dataSource=automated-collection"
+    },
+    {
+      "id": "vsb-9305479281",
+      "brandId": "victorias-secret-beauty",
+      "section": "cosmetics",
+      "name": "Just Dropped — Cherry Desire Fragrance Mist",
+      "category": "Victoria's Secret Beauty",
+      "priceEur": 22.99,
+      "sizes": [
+        "One Size"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS BEAUTY",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/26/05/08/02/112883017501_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/beauty-catalog/1128830100?brand=vs&collectionId=a2568284-edf0-4c2d-ba3b-f1458416816b&limit=180&orderBy=REC&priceType=regular&productId=&stackId=cc972ed2-9a43-449e-8989-89d50e914101&genericId=11288301&choice=7501&product_position=179&stack_position=1&stack_count=2&dataSource=automated-collection&categoryOne=Just+Dropped"
+    },
+    {
+      "id": "vsb-9651184169",
+      "brandId": "victorias-secret-beauty",
+      "section": "cosmetics",
+      "name": "Just Dropped — Cherry Desire Fragrance Lotion",
+      "category": "Victoria's Secret Beauty",
+      "priceEur": 22.99,
+      "sizes": [
+        "One Size"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS BEAUTY",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/26/05/08/02/112883037501_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/beauty-catalog/1128830300?brand=vs&collectionId=a2568284-edf0-4c2d-ba3b-f1458416816b&limit=180&orderBy=REC&priceType=regular&productId=&stackId=cc972ed2-9a43-449e-8989-89d50e914101&genericId=11288303&choice=7501&product_position=180&stack_position=1&stack_count=2&dataSource=automated-collection&categoryOne=Just+Dropped"
+    },
+    {
+      "id": "vsb-4864138219",
+      "brandId": "victorias-secret-beauty",
+      "section": "cosmetics",
+      "name": "Victoria's Secret — 4-Piece Nested Beauty Case Set",
+      "category": "Victoria's Secret Beauty",
+      "priceEur": 90.99,
+      "sizes": [
+        "One Size"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS BEAUTY",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/26/09/10/01/1129581171IB_OF_DET.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/accessories-catalog/5000011697?brand=vs&collectionId=a2568284-edf0-4c2d-ba3b-f1458416816b&limit=180&orderBy=REC&priceType=regular&productId=&stackId=54ed46e5-9ada-41dc-90af-6ef858b9eee6&genericId=11295811&choice=71IB&product_position=1&stack_position=2&stack_count=2&dataSource=automated-collection"
+    },
+    {
+      "id": "vsb-1459653316",
+      "brandId": "victorias-secret-beauty",
+      "section": "cosmetics",
+      "name": "Victoria's Secret — Diamanté Travel Makeup Bag",
+      "category": "Victoria's Secret Beauty",
+      "priceEur": 33.99,
+      "sizes": [
+        "One Size"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS BEAUTY",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/26/09/10/01/1129581586Q4_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/accessories-catalog/5000010037?brand=vs&collectionId=a2568284-edf0-4c2d-ba3b-f1458416816b&limit=180&orderBy=REC&priceType=regular&productId=&stackId=54ed46e5-9ada-41dc-90af-6ef858b9eee6&genericId=11295815&choice=86Q4&product_position=3&stack_position=2&stack_count=2&dataSource=automated-collection"
+    },
+    {
+      "id": "vsb-162843610",
+      "brandId": "victorias-secret-beauty",
+      "section": "cosmetics",
+      "name": "Victoria's Secret — Diamanté Travel Makeup Bag",
+      "category": "Victoria's Secret Beauty",
+      "priceEur": 33.99,
+      "sizes": [
+        "One Size"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS BEAUTY",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/26/08/26/01/1129581554A2_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/accessories-catalog/5000010037?brand=vs&collectionId=a2568284-edf0-4c2d-ba3b-f1458416816b&limit=180&orderBy=REC&priceType=regular&productId=&stackId=54ed46e5-9ada-41dc-90af-6ef858b9eee6&genericId=11295815&choice=54A2&product_position=4&stack_position=2&stack_count=2&dataSource=automated-collection"
+    },
+    {
+      "id": "vsb-2299868801",
+      "brandId": "victorias-secret-beauty",
+      "section": "cosmetics",
+      "name": "Victoria's Secret — Diamanté Travel Makeup Bag",
+      "category": "Victoria's Secret Beauty",
+      "priceEur": 33.99,
+      "sizes": [
+        "One Size"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS BEAUTY",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/26/08/26/01/1129581598S4_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/accessories-catalog/5000010037?brand=vs&collectionId=a2568284-edf0-4c2d-ba3b-f1458416816b&limit=180&orderBy=REC&priceType=regular&productId=&stackId=54ed46e5-9ada-41dc-90af-6ef858b9eee6&genericId=11295815&choice=98S4&product_position=5&stack_position=2&stack_count=2&dataSource=automated-collection"
+    },
+    {
+      "id": "vsb-3800925771",
+      "brandId": "victorias-secret-beauty",
+      "section": "cosmetics",
+      "name": "Victoria's Secret — Luxe Double-Zip Wristlet Pouch",
+      "category": "Victoria's Secret Beauty",
+      "priceEur": 44.99,
+      "sizes": [
+        "One Size"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS BEAUTY",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/26/10/21/01/112958143TDU_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/accessories-catalog/5000011620?brand=vs&collectionId=a2568284-edf0-4c2d-ba3b-f1458416816b&limit=180&orderBy=REC&priceType=regular&productId=&stackId=54ed46e5-9ada-41dc-90af-6ef858b9eee6&genericId=11295814&choice=3TDU&product_position=6&stack_position=2&stack_count=2&dataSource=automated-collection"
+    },
+    {
+      "id": "vsb-3122046673",
+      "brandId": "victorias-secret-beauty",
+      "section": "cosmetics",
+      "name": "Victoria's Secret — Luxe 2-Piece Clamshell Pouch Set",
+      "category": "Victoria's Secret Beauty",
+      "priceEur": 67.99,
+      "sizes": [
+        "One Size"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS BEAUTY",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/26/09/17/02/112958133TDU_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/accessories-catalog/5000011641?brand=vs&collectionId=a2568284-edf0-4c2d-ba3b-f1458416816b&limit=180&orderBy=REC&priceType=regular&productId=&stackId=54ed46e5-9ada-41dc-90af-6ef858b9eee6&genericId=11295813&choice=3TDU&product_position=7&stack_position=2&stack_count=2&dataSource=automated-collection"
+    },
+    {
+      "id": "vsb-8386770841",
+      "brandId": "victorias-secret-beauty",
+      "section": "cosmetics",
+      "name": "Victoria's Secret — Luxe Double-Zip Wristlet Pouch",
+      "category": "Victoria's Secret Beauty",
+      "priceEur": 44.99,
+      "sizes": [
+        "One Size"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS BEAUTY",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/26/10/20/01/1129581454A2_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/accessories-catalog/5000011620?brand=vs&collectionId=a2568284-edf0-4c2d-ba3b-f1458416816b&limit=180&orderBy=REC&priceType=regular&productId=&stackId=54ed46e5-9ada-41dc-90af-6ef858b9eee6&genericId=11295814&choice=54A2&product_position=8&stack_position=2&stack_count=2&dataSource=automated-collection"
+    },
+    {
+      "id": "vsb-3411135657",
+      "brandId": "victorias-secret-beauty",
+      "section": "cosmetics",
+      "name": "Victoria's Secret — Luxe 2-Piece Clamshell Pouch Set",
+      "category": "Victoria's Secret Beauty",
+      "priceEur": 67.99,
+      "sizes": [
+        "One Size"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS BEAUTY",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/26/09/17/02/112958134YY0_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/accessories-catalog/5000011641?brand=vs&collectionId=a2568284-edf0-4c2d-ba3b-f1458416816b&limit=180&orderBy=REC&priceType=regular&productId=&stackId=54ed46e5-9ada-41dc-90af-6ef858b9eee6&genericId=11295813&choice=4YY0&product_position=9&stack_position=2&stack_count=2&dataSource=automated-collection"
+    },
+    {
+      "id": "vsb-9708059345",
+      "brandId": "victorias-secret-beauty",
+      "section": "cosmetics",
+      "name": "Victoria's Secret — 3-Piece Expandable Bow-Handle Makeup Bag",
+      "category": "Victoria's Secret Beauty",
+      "priceEur": 56.99,
+      "sizes": [
+        "One Size"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS BEAUTY",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/26/10/20/01/112958174YXY_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/accessories-catalog/5000010182?brand=vs&collectionId=a2568284-edf0-4c2d-ba3b-f1458416816b&limit=180&orderBy=REC&priceType=regular&productId=&stackId=54ed46e5-9ada-41dc-90af-6ef858b9eee6&genericId=11295817&choice=4YXY&product_position=10&stack_position=2&stack_count=2&dataSource=automated-collection"
+    },
+    {
+      "id": "vsb-9823107981",
+      "brandId": "victorias-secret-beauty",
+      "section": "cosmetics",
+      "name": "Victoria's Secret — 4-Piece Makeup Bag",
+      "category": "Victoria's Secret Beauty",
+      "priceEur": 67.99,
+      "sizes": [
+        "One Size"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS BEAUTY",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/26/10/12/01/112958197T4M_OF_DET.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/accessories-catalog/5000007992?brand=vs&collectionId=a2568284-edf0-4c2d-ba3b-f1458416816b&limit=180&orderBy=REC&priceType=regular&productId=&stackId=54ed46e5-9ada-41dc-90af-6ef858b9eee6&genericId=11295819&choice=7T4M&product_position=11&stack_position=2&stack_count=2&dataSource=automated-collection"
+    },
+    {
+      "id": "vsb-8546231132",
+      "brandId": "victorias-secret-beauty",
+      "section": "cosmetics",
+      "name": "Victoria's Secret — Travel Hanging Toiletry Bag",
+      "category": "Victoria's Secret Beauty",
+      "priceEur": 50.99,
+      "sizes": [
+        "One Size"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS BEAUTY",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/26/10/13/01/112958187T4M_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/accessories-catalog/5000009495?brand=vs&collectionId=a2568284-edf0-4c2d-ba3b-f1458416816b&limit=180&orderBy=REC&priceType=regular&productId=&stackId=54ed46e5-9ada-41dc-90af-6ef858b9eee6&genericId=11295818&choice=7T4M&product_position=12&stack_position=2&stack_count=2&dataSource=automated-collection"
+    },
+    {
+      "id": "vsb-739971637",
+      "brandId": "victorias-secret-beauty",
+      "section": "cosmetics",
+      "name": "Victoria's Secret — 2-Piece Makeup Bag",
+      "category": "Victoria's Secret Beauty",
+      "priceEur": 39.99,
+      "sizes": [
+        "One Size"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS BEAUTY",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/26/10/21/01/112955317T4M_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/accessories-catalog/5000011118?brand=vs&collectionId=a2568284-edf0-4c2d-ba3b-f1458416816b&limit=180&orderBy=REC&priceType=regular&productId=&stackId=54ed46e5-9ada-41dc-90af-6ef858b9eee6&genericId=11295531&choice=7T4M&product_position=13&stack_position=2&stack_count=2&dataSource=automated-collection"
+    },
+    {
+      "id": "vsb-1202690759",
+      "brandId": "victorias-secret-beauty",
+      "section": "cosmetics",
+      "name": "Top Seller — Victoria's Secret",
+      "category": "Victoria's Secret Beauty",
+      "priceEur": 67.99,
+      "sizes": [
+        "One Size"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS BEAUTY",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/24/08/02/02/1125710471IB_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/accessories-catalog/5000007992?brand=vs&collectionId=a2568284-edf0-4c2d-ba3b-f1458416816b&limit=180&orderBy=REC&priceType=regular&productId=&stackId=54ed46e5-9ada-41dc-90af-6ef858b9eee6&genericId=11257104&choice=71IB&product_position=14&stack_position=2&stack_count=2&dataSource=automated-collection"
+    },
+    {
+      "id": "vsb-4502312777",
+      "brandId": "victorias-secret-beauty",
+      "section": "cosmetics",
+      "name": "Top Seller — Victoria's Secret",
+      "category": "Victoria's Secret Beauty",
+      "priceEur": 50.99,
+      "sizes": [
+        "One Size"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS BEAUTY",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/24/08/02/02/1125690671IB_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/accessories-catalog/5000009495?brand=vs&collectionId=a2568284-edf0-4c2d-ba3b-f1458416816b&limit=180&orderBy=REC&priceType=regular&productId=&stackId=54ed46e5-9ada-41dc-90af-6ef858b9eee6&genericId=11256906&choice=71IB&product_position=16&stack_position=2&stack_count=2&dataSource=automated-collection"
+    },
+    {
+      "id": "vsb-1944792525",
+      "brandId": "victorias-secret-beauty",
+      "section": "cosmetics",
+      "name": "Top Seller — Victoria's Secret",
+      "category": "Victoria's Secret Beauty",
+      "priceEur": 39.99,
+      "sizes": [
+        "One Size"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS BEAUTY",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/24/08/02/02/1125592971IB_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/accessories-catalog/5000008768?brand=vs&collectionId=a2568284-edf0-4c2d-ba3b-f1458416816b&limit=180&orderBy=REC&priceType=regular&productId=&stackId=54ed46e5-9ada-41dc-90af-6ef858b9eee6&genericId=11255929&choice=71IB&product_position=17&stack_position=2&stack_count=2&dataSource=automated-collection"
+    },
+    {
+      "id": "vsb-6058952412",
+      "brandId": "victorias-secret-beauty",
+      "section": "cosmetics",
+      "name": "Top Seller — Victoria's Secret",
+      "category": "Victoria's Secret Beauty",
+      "priceEur": 50.99,
+      "sizes": [
+        "One Size"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS BEAUTY",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/25/01/27/23/1126230271IB_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/accessories-catalog/5000010182?brand=vs&collectionId=a2568284-edf0-4c2d-ba3b-f1458416816b&limit=180&orderBy=REC&priceType=regular&productId=&stackId=54ed46e5-9ada-41dc-90af-6ef858b9eee6&genericId=11262302&choice=71IB&product_position=18&stack_position=2&stack_count=2&dataSource=automated-collection"
+    },
+    {
+      "id": "vsb-7217962235",
+      "brandId": "victorias-secret-beauty",
+      "section": "cosmetics",
+      "name": "Top Seller — Victoria's Secret",
+      "category": "Victoria's Secret Beauty",
+      "priceEur": 67.99,
+      "sizes": [
+        "One Size"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS BEAUTY",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/26/06/30/02/1129045954A2_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/accessories-catalog/5000007992?brand=vs&collectionId=a2568284-edf0-4c2d-ba3b-f1458416816b&limit=180&orderBy=REC&priceType=regular&productId=&stackId=54ed46e5-9ada-41dc-90af-6ef858b9eee6&genericId=11290459&choice=54A2&product_position=20&stack_position=2&stack_count=2&dataSource=automated-collection"
+    },
+    {
+      "id": "vsb-413501673",
+      "brandId": "victorias-secret-beauty",
+      "section": "cosmetics",
+      "name": "Victoria's Secret — 2-Piece Makeup Bag",
+      "category": "Victoria's Secret Beauty",
+      "priceEur": 39.99,
+      "sizes": [
+        "One Size"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS BEAUTY",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/26/07/07/22/1129045654A2_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/accessories-catalog/5000011118?brand=vs&collectionId=a2568284-edf0-4c2d-ba3b-f1458416816b&limit=180&orderBy=REC&priceType=regular&productId=&stackId=54ed46e5-9ada-41dc-90af-6ef858b9eee6&genericId=11290456&choice=54A2&product_position=21&stack_position=2&stack_count=2&dataSource=automated-collection"
+    },
+    {
+      "id": "vsb-7560326460",
+      "brandId": "victorias-secret-beauty",
+      "section": "cosmetics",
+      "name": "Victoria's Secret — 3-Piece Makeup Bag",
+      "category": "Victoria's Secret Beauty",
+      "priceEur": 50.99,
+      "sizes": [
+        "One Size"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS BEAUTY",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/26/07/07/22/1129045054A2_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/accessories-catalog/5000010182?brand=vs&collectionId=a2568284-edf0-4c2d-ba3b-f1458416816b&limit=180&orderBy=REC&priceType=regular&productId=&stackId=54ed46e5-9ada-41dc-90af-6ef858b9eee6&genericId=11290450&choice=54A2&product_position=23&stack_position=2&stack_count=2&dataSource=automated-collection"
+    },
+    {
+      "id": "vsb-1338512316",
+      "brandId": "victorias-secret-beauty",
+      "section": "cosmetics",
+      "name": "Victoria's Secret — Travel Hanging Toiletry Bag",
+      "category": "Victoria's Secret Beauty",
+      "priceEur": 50.99,
+      "sizes": [
+        "One Size"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS BEAUTY",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/26/07/07/22/1129091254A2_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/accessories-catalog/5000009495?brand=vs&collectionId=a2568284-edf0-4c2d-ba3b-f1458416816b&limit=180&orderBy=REC&priceType=regular&productId=&stackId=54ed46e5-9ada-41dc-90af-6ef858b9eee6&genericId=11290912&choice=54A2&product_position=24&stack_position=2&stack_count=2&dataSource=automated-collection"
+    },
+    {
+      "id": "vsb-7836537632",
+      "brandId": "victorias-secret-beauty",
+      "section": "cosmetics",
+      "name": "Intense Fragrance Mist",
+      "category": "Victoria's Secret Beauty",
+      "priceEur": 22.99,
+      "sizes": [
+        "One Size"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS BEAUTY",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/25/11/13/00/112718517543_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/beauty-catalog/1127185100?brand=vs&collectionId=a2568284-edf0-4c2d-ba3b-f1458416816b&filter=subclass%3ABody+Mists&limit=180&orderBy=BSL&priceType=regular&productId=&size1=One+Size&size2=&stackId=cc972ed2-9a43-449e-8989-89d50e914101&genericId=11271851&choice=7543&product_position=1&stack_position=1&stack_count=1&dataSource=automated-collection"
+    },
+    {
+      "id": "vsb-3252045701",
+      "brandId": "victorias-secret-beauty",
+      "section": "cosmetics",
+      "name": "Intense Fragrance Mist",
+      "category": "Victoria's Secret Beauty",
+      "priceEur": 22.99,
+      "sizes": [
+        "One Size"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS BEAUTY",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/25/11/13/00/112718517549_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/beauty-catalog/1127185100?brand=vs&collectionId=a2568284-edf0-4c2d-ba3b-f1458416816b&filter=subclass%3ABody+Mists&limit=180&orderBy=BSL&priceType=regular&productId=&size1=One+Size&size2=&stackId=cc972ed2-9a43-449e-8989-89d50e914101&genericId=11271851&choice=7549&product_position=2&stack_position=1&stack_count=1&dataSource=automated-collection"
+    },
+    {
+      "id": "vsb-7096280049",
+      "brandId": "victorias-secret-beauty",
+      "section": "cosmetics",
+      "name": "Intense Fragrance Mist",
+      "category": "Victoria's Secret Beauty",
+      "priceEur": 22.99,
+      "sizes": [
+        "One Size"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS BEAUTY",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/25/11/13/00/112718517551_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/beauty-catalog/1127185100?brand=vs&collectionId=a2568284-edf0-4c2d-ba3b-f1458416816b&filter=subclass%3ABody+Mists&limit=180&orderBy=BSL&priceType=regular&productId=&size1=One+Size&size2=&stackId=cc972ed2-9a43-449e-8989-89d50e914101&genericId=11271851&choice=7551&product_position=3&stack_position=1&stack_count=1&dataSource=automated-collection"
+    },
+    {
+      "id": "vsb-3287565347",
+      "brandId": "victorias-secret-beauty",
+      "section": "cosmetics",
+      "name": "Intense Fragrance Mist",
+      "category": "Victoria's Secret Beauty",
+      "priceEur": 22.99,
+      "sizes": [
+        "One Size"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS BEAUTY",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/25/11/13/00/112718517548_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/beauty-catalog/1127185100?brand=vs&collectionId=a2568284-edf0-4c2d-ba3b-f1458416816b&filter=subclass%3ABody+Mists&limit=180&orderBy=BSL&priceType=regular&productId=&size1=One+Size&size2=&stackId=cc972ed2-9a43-449e-8989-89d50e914101&genericId=11271851&choice=7548&product_position=4&stack_position=1&stack_count=1&dataSource=automated-collection"
+    },
+    {
+      "id": "vsb-9812081056",
+      "brandId": "victorias-secret-beauty",
+      "section": "cosmetics",
+      "name": "Shimmer Fragrance Mist",
+      "category": "Victoria's Secret Beauty",
+      "priceEur": 22.99,
+      "sizes": [
+        "One Size"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS BEAUTY",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/25/06/18/01/112670024285_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/beauty-catalog/5000011043?brand=vs&collectionId=a2568284-edf0-4c2d-ba3b-f1458416816b&filter=subclass%3ABody+Mists&limit=180&orderBy=BSL&priceType=regular&productId=&size1=One+Size&size2=&stackId=cc972ed2-9a43-449e-8989-89d50e914101&genericId=11267002&choice=4285&product_position=5&stack_position=1&stack_count=1&dataSource=automated-collection"
+    },
+    {
+      "id": "vsb-6685062184",
+      "brandId": "victorias-secret-beauty",
+      "section": "cosmetics",
+      "name": "Top Seller — Shimmer Fragrance Mist",
+      "category": "Victoria's Secret Beauty",
+      "priceEur": 22.99,
+      "sizes": [
+        "One Size"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS BEAUTY",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/25/01/09/01/112579098527_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/beauty-catalog/5000011043?brand=vs&collectionId=a2568284-edf0-4c2d-ba3b-f1458416816b&filter=subclass%3ABody+Mists&limit=180&orderBy=BSL&priceType=regular&productId=&size1=One+Size&size2=&stackId=cc972ed2-9a43-449e-8989-89d50e914101&genericId=11257909&choice=8527&product_position=6&stack_position=1&stack_count=1&dataSource=automated-collection"
+    },
+    {
+      "id": "vsb-5620727256",
+      "brandId": "victorias-secret-beauty",
+      "section": "cosmetics",
+      "name": "Shimmer Fragrance Mist",
+      "category": "Victoria's Secret Beauty",
+      "priceEur": 22.99,
+      "sizes": [
+        "One Size"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS BEAUTY",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/25/01/09/01/112579097928_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/beauty-catalog/5000011043?brand=vs&collectionId=a2568284-edf0-4c2d-ba3b-f1458416816b&filter=subclass%3ABody+Mists&limit=180&orderBy=BSL&priceType=regular&productId=&size1=One+Size&size2=&stackId=cc972ed2-9a43-449e-8989-89d50e914101&genericId=11257909&choice=7928&product_position=7&stack_position=1&stack_count=1&dataSource=automated-collection"
+    },
+    {
+      "id": "vsb-918716587",
+      "brandId": "victorias-secret-beauty",
+      "section": "cosmetics",
+      "name": "Classic Shimmer Fragrance Mist",
+      "category": "Victoria's Secret Beauty",
+      "priceEur": 22.99,
+      "sizes": [
+        "One Size"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS BEAUTY",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/25/04/05/01/112591086579_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/beauty-catalog/5000011043?brand=vs&collectionId=a2568284-edf0-4c2d-ba3b-f1458416816b&filter=subclass%3ABody+Mists&limit=180&orderBy=BSL&priceType=regular&productId=&size1=One+Size&size2=&stackId=cc972ed2-9a43-449e-8989-89d50e914101&genericId=11259108&choice=6579&product_position=8&stack_position=1&stack_count=1&dataSource=automated-collection"
+    },
+    {
+      "id": "vsb-6627358948",
+      "brandId": "victorias-secret-beauty",
+      "section": "cosmetics",
+      "name": "Shimmer Fragrance Mist",
+      "category": "Victoria's Secret Beauty",
+      "priceEur": 22.99,
+      "sizes": [
+        "One Size"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS BEAUTY",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/25/01/09/01/112579092017_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/beauty-catalog/5000011043?brand=vs&collectionId=a2568284-edf0-4c2d-ba3b-f1458416816b&filter=subclass%3ABody+Mists&limit=180&orderBy=BSL&priceType=regular&productId=&size1=One+Size&size2=&stackId=cc972ed2-9a43-449e-8989-89d50e914101&genericId=11257909&choice=2017&product_position=9&stack_position=1&stack_count=1&dataSource=automated-collection"
+    },
+    {
+      "id": "vsb-108678219",
+      "brandId": "victorias-secret-beauty",
+      "section": "cosmetics",
+      "name": "Classic Shimmer Fragrance Mist",
+      "category": "Victoria's Secret Beauty",
+      "priceEur": 22.99,
+      "sizes": [
+        "One Size"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS BEAUTY",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/25/04/05/01/112591084760_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/beauty-catalog/5000011043?brand=vs&collectionId=a2568284-edf0-4c2d-ba3b-f1458416816b&filter=subclass%3ABody+Mists&limit=180&orderBy=BSL&priceType=regular&productId=&size1=One+Size&size2=&stackId=cc972ed2-9a43-449e-8989-89d50e914101&genericId=11259108&choice=4760&product_position=10&stack_position=1&stack_count=1&dataSource=automated-collection"
+    },
+    {
+      "id": "vsb-5352228326",
+      "brandId": "victorias-secret-beauty",
+      "section": "cosmetics",
+      "name": "Classic Shimmer Fragrance Mist",
+      "category": "Victoria's Secret Beauty",
+      "priceEur": 22.99,
+      "sizes": [
+        "One Size"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS BEAUTY",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/25/04/17/07/112591083336_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/beauty-catalog/5000011043?brand=vs&collectionId=a2568284-edf0-4c2d-ba3b-f1458416816b&filter=subclass%3ABody+Mists&limit=180&orderBy=BSL&priceType=regular&productId=&size1=One+Size&size2=&stackId=cc972ed2-9a43-449e-8989-89d50e914101&genericId=11259108&choice=3336&product_position=11&stack_position=1&stack_count=1&dataSource=automated-collection"
+    },
+    {
+      "id": "vsb-6389914973",
+      "brandId": "victorias-secret-beauty",
+      "section": "cosmetics",
+      "name": "Top Seller — Shimmer Fragrance Mist",
+      "category": "Victoria's Secret Beauty",
+      "priceEur": 22.99,
+      "sizes": [
+        "One Size"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS BEAUTY",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/25/01/09/01/112579091340_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/beauty-catalog/5000011043?brand=vs&collectionId=a2568284-edf0-4c2d-ba3b-f1458416816b&filter=subclass%3ABody+Mists&limit=180&orderBy=BSL&priceType=regular&productId=&size1=One+Size&size2=&stackId=cc972ed2-9a43-449e-8989-89d50e914101&genericId=11257909&choice=1340&product_position=12&stack_position=1&stack_count=1&dataSource=automated-collection"
+    },
+    {
+      "id": "vsb-8945937273",
+      "brandId": "victorias-secret-beauty",
+      "section": "cosmetics",
+      "name": "Shimmer Fragrance Mist",
+      "category": "Victoria's Secret Beauty",
+      "priceEur": 22.99,
+      "sizes": [
+        "One Size"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS BEAUTY",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/25/06/25/23/112670020037_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/beauty-catalog/5000011043?brand=vs&collectionId=a2568284-edf0-4c2d-ba3b-f1458416816b&filter=subclass%3ABody+Mists&limit=180&orderBy=BSL&priceType=regular&productId=&size1=One+Size&size2=&stackId=cc972ed2-9a43-449e-8989-89d50e914101&genericId=11267002&choice=0037&product_position=13&stack_position=1&stack_count=1&dataSource=automated-collection"
+    },
+    {
+      "id": "vsb-1841664415",
+      "brandId": "victorias-secret-beauty",
+      "section": "cosmetics",
+      "name": "Hair & Body Mist",
+      "category": "Victoria's Secret Beauty",
+      "priceEur": 25.99,
+      "sizes": [
+        "One Size"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS BEAUTY",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/25/12/18/23/112583286841_OF_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/beauty-catalog/1128230500?brand=vs&collectionId=a2568284-edf0-4c2d-ba3b-f1458416816b&filter=subclass%3ABody+Mists&limit=180&orderBy=BSL&priceType=regular&productId=&size1=One+Size&size2=&stackId=cc972ed2-9a43-449e-8989-89d50e914101&genericId=11282305&choice=6841&product_position=14&stack_position=1&stack_count=1&dataSource=automated-collection"
+    },
+    {
+      "id": "vsb-4792055624",
+      "brandId": "victorias-secret-beauty",
+      "section": "cosmetics",
+      "name": "Brulee Fragrance Mist",
+      "category": "Victoria's Secret Beauty",
+      "priceEur": 22.99,
+      "sizes": [
+        "One Size"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS BEAUTY",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/25/07/03/01/112650019817_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/beauty-catalog/1126500100?brand=vs&collectionId=a2568284-edf0-4c2d-ba3b-f1458416816b&filter=subclass%3ABody+Mists&limit=180&orderBy=BSL&priceType=regular&productId=&size1=One+Size&size2=&stackId=cc972ed2-9a43-449e-8989-89d50e914101&genericId=11265001&choice=9817&product_position=15&stack_position=1&stack_count=1&dataSource=automated-collection"
+    },
+    {
+      "id": "vsb-178367181",
+      "brandId": "victorias-secret-beauty",
+      "section": "cosmetics",
+      "name": "Brulee Fragrance Mist",
+      "category": "Victoria's Secret Beauty",
+      "priceEur": 22.99,
+      "sizes": [
+        "One Size"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS BEAUTY",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/25/06/25/23/112650019820_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/beauty-catalog/1126500100?brand=vs&collectionId=a2568284-edf0-4c2d-ba3b-f1458416816b&filter=subclass%3ABody+Mists&limit=180&orderBy=BSL&priceType=regular&productId=&size1=One+Size&size2=&stackId=cc972ed2-9a43-449e-8989-89d50e914101&genericId=11265001&choice=9820&product_position=16&stack_position=1&stack_count=1&dataSource=automated-collection"
+    },
+    {
+      "id": "vsb-3917349342",
+      "brandId": "victorias-secret-beauty",
+      "section": "cosmetics",
+      "name": "Brulee Fragrance Mist",
+      "category": "Victoria's Secret Beauty",
+      "priceEur": 22.99,
+      "sizes": [
+        "One Size"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS BEAUTY",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/25/06/25/23/112650017012_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/beauty-catalog/1126500100?brand=vs&collectionId=a2568284-edf0-4c2d-ba3b-f1458416816b&filter=subclass%3ABody+Mists&limit=180&orderBy=BSL&priceType=regular&productId=&size1=One+Size&size2=&stackId=cc972ed2-9a43-449e-8989-89d50e914101&genericId=11265001&choice=7012&product_position=17&stack_position=1&stack_count=1&dataSource=automated-collection"
+    },
+    {
+      "id": "vsb-188193459",
+      "brandId": "victorias-secret-beauty",
+      "section": "cosmetics",
+      "name": "Brulee Fragrance Mist",
+      "category": "Victoria's Secret Beauty",
+      "priceEur": 22.99,
+      "sizes": [
+        "One Size"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS BEAUTY",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/25/07/03/01/112650019819_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/beauty-catalog/1126500100?brand=vs&collectionId=a2568284-edf0-4c2d-ba3b-f1458416816b&filter=subclass%3ABody+Mists&limit=180&orderBy=BSL&priceType=regular&productId=&size1=One+Size&size2=&stackId=cc972ed2-9a43-449e-8989-89d50e914101&genericId=11265001&choice=9819&product_position=18&stack_position=1&stack_count=1&dataSource=automated-collection"
+    },
+    {
+      "id": "vsb-2955693581",
+      "brandId": "victorias-secret-beauty",
+      "section": "cosmetics",
+      "name": "Brulee Fragrance Mist",
+      "category": "Victoria's Secret Beauty",
+      "priceEur": 22.99,
+      "sizes": [
+        "One Size"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS BEAUTY",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/25/06/25/23/112650019818_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/beauty-catalog/1126500100?brand=vs&collectionId=a2568284-edf0-4c2d-ba3b-f1458416816b&filter=subclass%3ABody+Mists&limit=180&orderBy=BSL&priceType=regular&productId=&size1=One+Size&size2=&stackId=cc972ed2-9a43-449e-8989-89d50e914101&genericId=11265001&choice=9818&product_position=19&stack_position=1&stack_count=1&dataSource=automated-collection"
+    },
+    {
+      "id": "vsb-7507991866",
+      "brandId": "victorias-secret-beauty",
+      "section": "cosmetics",
+      "name": "Lavender Cashmere Woods Hair & Body Mist",
+      "category": "Victoria's Secret Beauty",
+      "priceEur": 25.99,
+      "sizes": [
+        "One Size"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS BEAUTY",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/26/07/07/22/112868017934_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/beauty-catalog/1128680100?brand=vs&collectionId=a2568284-edf0-4c2d-ba3b-f1458416816b&filter=subclass%3ABody+Mists&limit=180&orderBy=BSL&priceType=regular&productId=&size1=One+Size&size2=&stackId=cc972ed2-9a43-449e-8989-89d50e914101&genericId=11286801&choice=7934&product_position=20&stack_position=1&stack_count=1&dataSource=automated-collection"
     }
   ]
 }
