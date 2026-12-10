@@ -314155,6 +314155,766 @@
       "badge": "VS IT",
       "image": "https://www.victoriassecret.com/p/380x507/png/zz/26/05/06/02/112813867OBP_OM_F.jpg",
       "sourceUrl": "https://www.victoriassecret.com/it/vs/sleepwear-and-lingerie-catalog/1128138600?brand=&collectionId=c44b0d66-78d1-416a-9ca2-617f702455c8&limit=180&offset=180&orderBy=REC&priceType=regular&productId=&stackId=791886c9-80f5-4b2e-85f8-c0269999262c&genericId=11281386&choice=7OBP&product_position=252&stack_position=1&stack_count=1&dataSource=automated-collection"
+    },
+    {
+      "id": "md-9690452177",
+      "brandId": "massimo-dutti",
+      "section": "clothing",
+      "name": "Set di maglione cammello con collo ampio e zip, maniche lunghe e jeans ampi azzurri.",
+      "category": "Massimo Dutti",
+      "priceEur": 100.0,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "MASSIMO DUTTI",
+      "image": "https://static.massimodutti.net/assets/public/8d87/5628/856641ec98d1/5f31698e30f2/05711596742-o7/05711596742-o7.jpg?ts=1787754434665&w=600&f=auto",
+      "sourceUrl": "https://www.massimodutti.com/it/pullover-in-maglia-con-collo-ampio-e-cerniera-l05711596?pelement=70845568"
+    },
+    {
+      "id": "md-8914091398",
+      "brandId": "massimo-dutti",
+      "section": "clothing",
+      "name": "Completo di cardigan verde in maglia con scollo rotondo, manica lunga e chiusura frontale con bottoni, abbinato a pantaloni scuri e cintura sottile.",
+      "category": "Massimo Dutti",
+      "priceEur": 90.0,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "MASSIMO DUTTI",
+      "image": "https://static.massimodutti.net/assets/public/e0e9/8987/6a6749af88c1/a8d1591ed0ec/05982551500-o7/05982551500-o7.jpg?ts=1796831270068&w=600&f=auto",
+      "sourceUrl": "https://www.massimodutti.com/it/cardigan-in-maglia-collo-rotondo-con-alpaca-l05982551?pelement=70845519"
+    },
+    {
+      "id": "md-5759103693",
+      "brandId": "massimo-dutti",
+      "section": "clothing",
+      "name": "Maglia a jersey in piano con tonalità beige, con stampa jacquard su corpetto e polsini. Collo rotondo e rifiniture in costina.",
+      "category": "Massimo Dutti",
+      "priceEur": 100.0,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "MASSIMO DUTTI",
+      "image": "https://static.massimodutti.net/assets/public/0617/b440/05f2403796be/9f9f591cb767/05631505730-o7/05631505730-o7.jpg?ts=1795785894864&w=600&f=auto",
+      "sourceUrl": "https://www.massimodutti.com/it/maglia-jacquard-100-lana-l05631505?pelement=70845605"
+    },
+    {
+      "id": "md-72733293",
+      "brandId": "massimo-dutti",
+      "section": "clothing",
+      "name": "Completo in maglia verdognola con collo alto, maniche lunghe, cinturini con bottoni sulle spalle, pannelli sul petto e inserti sulle maniche.",
+      "category": "Massimo Dutti",
+      "priceEur": 100.0,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "MASSIMO DUTTI",
+      "image": "https://static.massimodutti.net/assets/public/75cb/be00/4f594f0996ed/4a75f0dacb11/05807512514-o7/05807512514-o7.jpg?ts=1794912949398&w=600&f=auto",
+      "sourceUrl": "https://www.massimodutti.com/it/maglia-lavorata-con-dettaglio-toppe-l05807512?pelement=70846238"
+    },
+    {
+      "id": "md-9882008196",
+      "brandId": "massimo-dutti",
+      "section": "clothing",
+      "name": "Completo in maglia a tinta limone con collo a lupetto e maniche corte con bordi arrotolati, abbinato a jeans blu.",
+      "category": "Massimo Dutti",
+      "priceEur": 60.0,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "MASSIMO DUTTI",
+      "image": "https://static.massimodutti.net/assets/public/280c/8599/f851463fa4ad/40f7c2c805f3/05625505520-o7/05625505520-o7.jpg?ts=1795785893062&w=600&f=auto",
+      "sourceUrl": "https://www.massimodutti.com/it/maglia-in-misto-lana-a-maniche-corte-l05625505?pelement=70845733"
+    },
+    {
+      "id": "md-8442463210",
+      "brandId": "massimo-dutti",
+      "section": "clothing",
+      "name": "Set di cardigan in maglia color cammello con collo alto, maniche lunghe e chiusura frontale con zip metallica.",
+      "category": "Massimo Dutti",
+      "priceEur": 130.0,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "MASSIMO DUTTI",
+      "image": "https://static.massimodutti.net/assets/public/c0f3/efba/746840fd8226/c6cbca3f954d/05805512742-o7/05805512742-o7.jpg?ts=1796116033279&w=600&f=auto",
+      "sourceUrl": "https://www.massimodutti.com/it/cardigan-in-maglia-perlato-con-cerniera-in-misto-lana-l05805512?pelement=70846074"
+    },
+    {
+      "id": "md-6830324706",
+      "brandId": "massimo-dutti",
+      "section": "clothing",
+      "name": "Completo in maglia con motivo a righe orizzontali marroni e bianche, collo polo con patta abbottonata e manica lunga con spalla scesa.",
+      "category": "Massimo Dutti",
+      "priceEur": 100.0,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "MASSIMO DUTTI",
+      "image": "https://static.massimodutti.net/assets/public/833b/7594/7a51421e98c3/3aca9a68aa03/05628512403-o7/05628512403-o7.jpg?ts=1795779953825&w=600&f=auto",
+      "sourceUrl": "https://www.massimodutti.com/it/maglia-in-maglia-a-righe-100-lana-l05628512?pelement=70846167"
+    },
+    {
+      "id": "md-6288815138",
+      "brandId": "massimo-dutti",
+      "section": "clothing",
+      "name": "Completo in maglia con scollo a polo e bottoni, motivo a righe in beige e marrone, manica lunga e spalle scese, con jeans e cintura.",
+      "category": "Massimo Dutti",
+      "priceEur": 100.0,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "MASSIMO DUTTI",
+      "image": "https://static.massimodutti.net/assets/public/69c5/945a/ca144919899f/e759010d45b5/05628512710-o7/05628512710-o7.jpg?ts=1795779953734&w=600&f=auto",
+      "sourceUrl": "https://www.massimodutti.com/it/maglia-in-maglia-a-righe-100-lana-l05628512?pelement=70846166"
+    },
+    {
+      "id": "md-4713520013",
+      "brandId": "massimo-dutti",
+      "section": "clothing",
+      "name": "Completo in cardigan beige in maglia con scollo rotondo e chiusura frontale con piccoli bottoni, abbinato a pantaloni scuri.",
+      "category": "Massimo Dutti",
+      "priceEur": 80.0,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "MASSIMO DUTTI",
+      "image": "https://static.massimodutti.net/assets/public/761d/e117/c46444d4b014/bb50a77b1863/05864576710-o7/05864576710-o7.jpg?ts=1795173214424&w=600&f=auto",
+      "sourceUrl": "https://www.massimodutti.com/it/cardigan-in-maglia-con-dettagli-bottoni-l05864576?pelement=70845915"
+    },
+    {
+      "id": "md-6604830584",
+      "brandId": "massimo-dutti",
+      "section": "clothing",
+      "name": "Completo in maglia polo color kaki scuro a maniche corte con colletto polo, chiusura con bottoni e tasca sul petto, gonna marrone e borsa.",
+      "category": "Massimo Dutti",
+      "priceEur": 70.0,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "MASSIMO DUTTI",
+      "image": "https://static.massimodutti.net/assets/public/da95/3a44/d4fe408a8bd4/4ba457bfc925/05813546507-o7/05813546507-o7.jpg?ts=1795596283805&w=600&f=auto",
+      "sourceUrl": "https://www.massimodutti.com/it/maglia-a-polo-a-maniche-corte-in-alpaca-l05813546?pelement=70845962"
+    },
+    {
+      "id": "md-6690449119",
+      "brandId": "massimo-dutti",
+      "section": "clothing",
+      "name": "Set di maglione in maglia color crema con collo alto, manica lunga con spalla scesa con toppe sui gomiti e bordi a costine, e pantalone grigio.",
+      "category": "Massimo Dutti",
+      "priceEur": 100.0,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "MASSIMO DUTTI",
+      "image": "https://static.massimodutti.net/assets/public/eec0/e14d/4f9a407c9454/c135af6e663b/05629515726-o7/05629515726-o7.jpg?ts=1795785894917&w=600&f=auto",
+      "sourceUrl": "https://www.massimodutti.com/it/maglia-lavorata-con-collo-dolcevita-in-misto-lana-l05629515?pelement=70846040"
+    },
+    {
+      "id": "md-9015966074",
+      "brandId": "massimo-dutti",
+      "section": "clothing",
+      "name": "Completo cardigan verde in maglia con chiusura a bottoni, camicia dal colletto chiaro sotto e jeans blu.",
+      "category": "Massimo Dutti",
+      "priceEur": 70.0,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "MASSIMO DUTTI",
+      "image": "https://static.massimodutti.net/assets/public/bca4/fab6/cd06468faa22/65699cae0229/05923595500-o7/05923595500-o7.jpg?ts=1795105572758&w=600&f=auto",
+      "sourceUrl": "https://www.massimodutti.com/it/cardigan-in-maglia-con-collo-a-camino-100-lana-l05923595?pelement=70846054"
+    },
+    {
+      "id": "md-2998472213",
+      "brandId": "massimo-dutti",
+      "section": "clothing",
+      "name": "Completo in maglia lavorata a maglia color terracotta con collo alto drappeggiato, maniche lunghe con spalla scesa e taglio ampio, abbinato a pantaloni scuri.",
+      "category": "Massimo Dutti",
+      "priceEur": 90.0,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "MASSIMO DUTTI",
+      "image": "https://static.massimodutti.net/assets/public/f774/b985/c16b4a509be6/ad9fc29250d2/05627513614-o7/05627513614-o7.jpg?ts=1796211897732&w=600&f=auto",
+      "sourceUrl": "https://www.massimodutti.com/it/maglia-oversize-in-misto-lana-l05627513?pelement=70845728"
+    },
+    {
+      "id": "md-39848476",
+      "brandId": "massimo-dutti",
+      "section": "clothing",
+      "name": "Completo di cardigan in maglia color panna con colletto a imbuto, maniche lunghe, chiusura frontale a bottoni e due tasche applicate.",
+      "category": "Massimo Dutti",
+      "priceEur": 60.0,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "MASSIMO DUTTI",
+      "image": "https://static.massimodutti.net/assets/public/c0db/3915/d404446c8835/e6d0d178cbc3/05810515323-o7/05810515323-o7.jpg?ts=1796220645699&w=600&f=auto",
+      "sourceUrl": "https://www.massimodutti.com/it/cardigan-in-maglia-con-tasche-in-misto-lana-l05810515?pelement=70845863"
+    },
+    {
+      "id": "md-5934925150",
+      "brandId": "massimo-dutti",
+      "section": "clothing",
+      "name": "Completo in maglia color cammello con collo a dolcevita, maniche lunghe e spalla cadente, finiture in costina su polsini e fondo, pantaloni e borsa neri.",
+      "category": "Massimo Dutti",
+      "priceEur": 90.0,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "MASSIMO DUTTI",
+      "image": "https://static.massimodutti.net/assets/public/6ffb/9e96/3af5493abaff/e9af14966642/05602506742-o7/05602506742-o7.jpg?ts=1796826527535&w=600&f=auto",
+      "sourceUrl": "https://www.massimodutti.com/it/maglia-in-maglia-con-collo-dolcevita-e-lana-l05602506?pelement=70854358"
+    },
+    {
+      "id": "md-8879976089",
+      "brandId": "massimo-dutti",
+      "section": "clothing",
+      "name": "Completo in jersey a maglia grigio a maniche lunghe con scollo rotondo e patta frontale con bottoni, finitura in costina su polsini e fondo.",
+      "category": "Massimo Dutti",
+      "priceEur": 80.0,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "MASSIMO DUTTI",
+      "image": "https://static.massimodutti.net/assets/public/5252/55a0/c5ab4705b949/97052cbb0723/05657546210-o7/05657546210-o7.jpg?ts=1796826801266&w=600&f=auto",
+      "sourceUrl": "https://www.massimodutti.com/it/maglia-in-maglia-con-collo-a-serafino-e-alpaca-l05657546?pelement=70854169"
+    },
+    {
+      "id": "md-4268246360",
+      "brandId": "massimo-dutti",
+      "section": "clothing",
+      "name": "Completo in cardigan di lana grezza lavorata a treccia con collo rotondo, manica lunga e chiusura con bottoni, abbinato a pantaloni scuri con tasche.",
+      "category": "Massimo Dutti",
+      "priceEur": 90.0,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "MASSIMO DUTTI",
+      "image": "https://static.massimodutti.net/assets/public/6e56/18af/89044f048e08/636299d9e273/05802509712-o7/05802509712-o7.jpg?ts=1795779946634&w=600&f=auto",
+      "sourceUrl": "https://www.massimodutti.com/it/cardigan-in-maglia-a-trecce-misto-lana-l05802509?pelement=70850688"
+    },
+    {
+      "id": "md-7595913440",
+      "brandId": "massimo-dutti",
+      "section": "clothing",
+      "name": "Completo in maglia arancione a manica corta con collo alto e bordi arrotolati, abbinato a pantaloni marroni con cintura.",
+      "category": "Massimo Dutti",
+      "priceEur": 60.0,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "MASSIMO DUTTI",
+      "image": "https://static.massimodutti.net/assets/public/d13d/04f1/c3404841a0b8/5732ffa36da1/05625505615-o7/05625505615-o7.jpg?ts=1796216592164&w=600&f=auto",
+      "sourceUrl": "https://www.massimodutti.com/it/maglia-in-misto-lana-a-maniche-corte-l05625505?pelement=70845734"
+    },
+    {
+      "id": "md-1969419687",
+      "brandId": "massimo-dutti",
+      "section": "clothing",
+      "name": "Completo in maglia a righe blu e verdi, collo polo con bottone, maniche lunghe e polsini a coste, e pantaloni cargo marroni con tasche.",
+      "category": "Massimo Dutti",
+      "priceEur": 80.0,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "MASSIMO DUTTI",
+      "image": "https://static.massimodutti.net/assets/public/1cf3/bde5/4eb146a797e0/5050689b488d/05603507452-o7/05603507452-o7.jpg?ts=1796632031742&w=600&f=auto",
+      "sourceUrl": "https://www.massimodutti.com/it/maglia-in-misto-lana-a-righe-con-collo-a-polo-l05603507?pelement=70850774"
+    },
+    {
+      "id": "md-6634681225",
+      "brandId": "massimo-dutti",
+      "section": "clothing",
+      "name": "Vista frontale di maglione in maglia color visone con colletto polo, manica corta, chiusura frontale con bottoni dorati e due tasche a toppa sul petto.",
+      "category": "Massimo Dutti",
+      "priceEur": 70.0,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "MASSIMO DUTTI",
+      "image": "https://static.massimodutti.net/assets/public/f8c4/8fe6/02bd4d5ba747/d46a09256266/05650504706-o1/05650504706-o1.jpg?ts=1796657465499&w=600&f=auto",
+      "sourceUrl": "https://www.massimodutti.com/it/maglia-in-maglia-con-dettaglio-bottoni-e-lana-l05650504?pelement=70850626"
+    },
+    {
+      "id": "md-2632066431",
+      "brandId": "massimo-dutti",
+      "section": "clothing",
+      "name": "Set di cardigan in maglia fine azzurro chiaro con scollo a punta, maniche lunghe e chiusura frontale con bottoni, abbinato a pantaloni scuri.",
+      "category": "Massimo Dutti",
+      "priceEur": 70.0,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "MASSIMO DUTTI",
+      "image": "https://static.massimodutti.net/assets/public/e743/a3bc/085e42b1bf0a/443e60e31ef0/05693577106-o7/05693577106-o7.jpg?ts=1796826524507&w=600&f=auto",
+      "sourceUrl": "https://www.massimodutti.com/it/cardigan-in-maglia-misto-lana-con-scollo-a-v-l05693577?pelement=70845708"
+    },
+    {
+      "id": "md-4093795072",
+      "brandId": "massimo-dutti",
+      "section": "clothing",
+      "name": "Completo in maglia con cardigan giallo senape lavorato a maglia con collo a camino, manica lunga e chiusura con bottoni, abbinato a pantaloni cargo scuri.",
+      "category": "Massimo Dutti",
+      "priceEur": 70.0,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "MASSIMO DUTTI",
+      "image": "https://static.massimodutti.net/assets/public/7c98/be09/115649d6be00/0aaf4baf88a4/05923595305-o7/05923595305-o7.jpg?ts=1795177084521&w=600&f=auto",
+      "sourceUrl": "https://www.massimodutti.com/it/cardigan-in-maglia-con-collo-a-camino-100-lana-l05923595?pelement=70846055"
+    },
+    {
+      "id": "md-6306632181",
+      "brandId": "massimo-dutti",
+      "section": "clothing",
+      "name": "Completo in maglia beige con scollo rotondo e maniche lunghe con rifiniture a coste, e pantaloni jeans scuri. Si vede un capo rosso sotto.",
+      "category": "Massimo Dutti",
+      "priceEur": 350.0,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "MASSIMO DUTTI",
+      "image": "https://static.massimodutti.net/assets/public/faa4/402f/89d944b18e54/d56278b858bb/05688565720-o7/05688565720-o7.jpg?ts=1796387321066&w=600&f=auto",
+      "sourceUrl": "https://www.massimodutti.com/it/maglia-in-maglia-con-collo-rotondo-100-cashmere--filato-italiano-l05688565?pelement=70964792"
+    },
+    {
+      "id": "md-2596632132",
+      "brandId": "massimo-dutti",
+      "section": "clothing",
+      "name": "Completo di maglia marrone a girocollo e maniche lunghe con bordi a coste, abbinato a pantaloni bianchi a gamba dritta.",
+      "category": "Massimo Dutti",
+      "priceEur": 350.0,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "MASSIMO DUTTI",
+      "image": "https://static.massimodutti.net/assets/public/8162/cb01/7ff848c5812f/2be402d1ed90/05687565724-o7/05687565724-o7.jpg?ts=1796387321582&w=600&f=auto",
+      "sourceUrl": "https://www.massimodutti.com/it/maglia-collo-rotondo-100-cashmere--filato-italiano-l05687565?pelement=70960941"
+    },
+    {
+      "id": "md-9150252733",
+      "brandId": "massimo-dutti",
+      "section": "clothing",
+      "name": "Completo in maglia a punto color marrone topo con scollo a punta e manica lunga, abbinato a una gonna midi effetto pelle color marrone scuro.",
+      "category": "Massimo Dutti",
+      "priceEur": 350.0,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "MASSIMO DUTTI",
+      "image": "https://static.massimodutti.net/assets/public/9347/9fca/ae77457ba796/31146cd82de8/05689565830-o7/05689565830-o7.jpg?ts=1796387323273&w=600&f=auto",
+      "sourceUrl": "https://www.massimodutti.com/it/maglia-con-scollo-a-v-100-cashmere--filato-italiano-l05689565?pelement=70850581"
+    },
+    {
+      "id": "md-3499169207",
+      "brandId": "massimo-dutti",
+      "section": "clothing",
+      "name": "Set di cardigan nero in maglia con colletto alla polo, maniche lunghe e chiusura frontale con bottoni, abbinato a jeans.",
+      "category": "Massimo Dutti",
+      "priceEur": 60.0,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "MASSIMO DUTTI",
+      "image": "https://static.massimodutti.net/assets/public/2e72/ff38/ee2542a298c8/acd7f3e2e21e/05822577800-o7/05822577800-o7.jpg?ts=1796826526561&w=600&f=auto",
+      "sourceUrl": "https://www.massimodutti.com/it/cardigan-in-maglia-con-collo-a-polo-e-misto-lana-l05822577?pelement=70968402"
+    },
+    {
+      "id": "md-5790007032",
+      "brandId": "massimo-dutti",
+      "section": "clothing",
+      "name": "Combinazione di cardigan in maglia color avorio con colletto polo, manica lunga e chiusura frontale con bottoni, abbinata a pantaloni scuri.",
+      "category": "Massimo Dutti",
+      "priceEur": 60.0,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "MASSIMO DUTTI",
+      "image": "https://static.massimodutti.net/assets/public/3d99/e757/b572488fb287/e1ba0358d5a7/05822577712-o7/05822577712-o7.jpg?ts=1796826527226&w=600&f=auto",
+      "sourceUrl": "https://www.massimodutti.com/it/cardigan-in-maglia-con-collo-a-polo-e-misto-lana-l05822577?pelement=70968401"
+    },
+    {
+      "id": "md-5536410933",
+      "brandId": "massimo-dutti",
+      "section": "clothing",
+      "name": "Maglione a cardigan grigio in maglia con collo polo, manica lunga e chiusura frontale con bottoni.",
+      "category": "Massimo Dutti",
+      "priceEur": 60.0,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "MASSIMO DUTTI",
+      "image": "https://static.massimodutti.net/assets/public/beab/2b8d/03984fe99b52/dfb48e66ce36/05822577809-o7/05822577809-o7.jpg?ts=1796826525314&w=600&f=auto",
+      "sourceUrl": "https://www.massimodutti.com/it/cardigan-in-maglia-con-collo-a-polo-e-misto-lana-l05822577?pelement=70968400"
+    },
+    {
+      "id": "md-1525998993",
+      "brandId": "massimo-dutti",
+      "section": "clothing",
+      "name": "Completo di maglione in maglia color verde oliva con collo a dolcevita, manica lunga e silhouette ampia con finiture a costine, abbinato a pantaloni scuri.",
+      "category": "Massimo Dutti",
+      "priceEur": 80.0,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "MASSIMO DUTTI",
+      "image": "https://static.massimodutti.net/assets/public/b181/6156/f848407988cf/03493b97921c/05600551510-o7/05600551510-o7.jpg?ts=1795424163562&w=600&f=auto",
+      "sourceUrl": "https://www.massimodutti.com/it/maglia-con-collo-dolcevita-e-alpaca-l05600551?pelement=70850582"
+    },
+    {
+      "id": "md-6469284828",
+      "brandId": "massimo-dutti",
+      "section": "clothing",
+      "name": "Completo di maglia blu navy a scollo a punta e maniche lunghe, t-shirt bianca interna e pantaloni di velluto a coste beige con cintura marrone.",
+      "category": "Massimo Dutti",
+      "priceEur": 350.0,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "MASSIMO DUTTI",
+      "image": "https://static.massimodutti.net/assets/public/0d79/c756/dc7341e49e9d/47bfe31a3823/05689565401-o7/05689565401-o7.jpg?ts=1796387321853&w=600&f=auto",
+      "sourceUrl": "https://www.massimodutti.com/it/maglia-con-scollo-a-v-100-cashmere--filato-italiano-l05689565?pelement=70850580"
+    },
+    {
+      "id": "md-2990586546",
+      "brandId": "massimo-dutti",
+      "section": "clothing",
+      "name": "Completo in maglia di colore color cammello con collo alto e maniche lunghe a spalla scesa, abbinato a pantaloni marroni con pinces e borsa scura.",
+      "category": "Massimo Dutti",
+      "priceEur": 100.0,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "MASSIMO DUTTI",
+      "image": "https://static.massimodutti.net/assets/public/9731/365d/2f334cde96e6/c3343f2224bd/05624512742-o7/05624512742-o7.jpg?ts=1796825719461&w=600&f=auto",
+      "sourceUrl": "https://www.massimodutti.com/it/maglia-in-maglia-con-collo-perkins-misto-lana-l05624512?pelement=70846217"
+    },
+    {
+      "id": "md-2414118292",
+      "brandId": "massimo-dutti",
+      "section": "clothing",
+      "name": "Completo in maglia verde-oliva a girocollo e maniche lunghe con bordi a coste, abbinato a pantaloni scuri.",
+      "category": "Massimo Dutti",
+      "priceEur": 60.0,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "MASSIMO DUTTI",
+      "image": "https://static.massimodutti.net/assets/public/405b/271a/2d19402692e5/9d4f612a4921/05620516514-o7/05620516514-o7.jpg?ts=1795018124700&w=600&f=auto",
+      "sourceUrl": "https://www.massimodutti.com/it/pullover-in-maglia-a-collo-rotondo-l05620516?pelement=70846224"
+    },
+    {
+      "id": "md-8372656932",
+      "brandId": "massimo-dutti",
+      "section": "clothing",
+      "name": "Maglia grigia in punto medio con scollo a lancia, chiusura con bottoni tipo panettiere e dettaglio a treccia verticale sul tessuto.",
+      "category": "Massimo Dutti",
+      "priceEur": 80.0,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "MASSIMO DUTTI",
+      "image": "https://static.massimodutti.net/assets/public/b28b/5a7e/da984457805c/d39dc023d199/05812546210-o7/05812546210-o7.jpg?ts=1795008605684&w=600&f=auto",
+      "sourceUrl": "https://www.massimodutti.com/it/maglia-in-maglia-con-scollo-a-v-e-collo-a-serafino-l05812546?pelement=70846080"
+    },
+    {
+      "id": "md-2135643710",
+      "brandId": "massimo-dutti",
+      "section": "clothing",
+      "name": "Completo cardigan in maglia viola a collo rotondo, manica lunga e chiusura frontale con bottoni, con finiture a costine, abbinato a pantaloni scuri.",
+      "category": "Massimo Dutti",
+      "priceEur": 70.0,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "MASSIMO DUTTI",
+      "image": "https://static.massimodutti.net/assets/public/d100/dd3a/08da41488f91/e46525a3445c/05914593603-o7/05914593603-o7.jpg?ts=1795594850798&w=600&f=auto",
+      "sourceUrl": "https://www.massimodutti.com/it/cardigan-in-maglia-con-dettaglio-bottoni-l05914593?pelement=70854245"
+    },
+    {
+      "id": "md-3663299671",
+      "brandId": "massimo-dutti",
+      "section": "clothing",
+      "name": "Completo di cardigan color camel in maglia con scollo rotondo, manica lunga e chiusura con bottoni scuri, sopra una t-shirt grigia.",
+      "category": "Massimo Dutti",
+      "priceEur": 90.0,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "MASSIMO DUTTI",
+      "image": "https://static.massimodutti.net/assets/public/9dd4/3520/3c0546fca374/8b2f6bbc821a/05982574742-o7/05982574742-o7.jpg?ts=1795162079444&w=600&f=auto",
+      "sourceUrl": "https://www.massimodutti.com/it/cardigan-in-maglia-a-maniche-lunghe-con-lana-l05982574?pelement=70850447"
+    },
+    {
+      "id": "md-5731782325",
+      "brandId": "massimo-dutti",
+      "section": "clothing",
+      "name": "Completo in jersey lavorato a maglia color avorio con scollo rotondo e maniche lunghe, con bordi in costina, abbinato a pantaloni chiari.",
+      "category": "Massimo Dutti",
+      "priceEur": 60.0,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "MASSIMO DUTTI",
+      "image": "https://static.massimodutti.net/assets/public/7205/9c13/43f44c8c9d87/e7e89c5594e8/05620516712-o9/05620516712-o9.jpg?ts=1795018124896&w=600&f=auto",
+      "sourceUrl": "https://www.massimodutti.com/it/pullover-in-maglia-a-collo-rotondo-l05620516?pelement=70846223"
+    },
+    {
+      "id": "md-4950312947",
+      "brandId": "massimo-dutti",
+      "section": "clothing",
+      "name": "Piano medio di maglione nero a collo alto e maniche lunghe.",
+      "category": "Massimo Dutti",
+      "priceEur": 50.0,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "MASSIMO DUTTI",
+      "image": "https://static.massimodutti.net/assets/public/9038/b06a/79c34baebce8/f60e78eff53f/05697579800-o7/05697579800-o7.jpg?ts=1786020898231&w=600&f=auto",
+      "sourceUrl": "https://www.massimodutti.com/it/maglia-a-collo-dolcevita-in-misto-lana-l05697579?pelement=71535206"
+    },
+    {
+      "id": "md-2142955366",
+      "brandId": "massimo-dutti",
+      "section": "clothing",
+      "name": "Set di cardigan in maglia marrone con scollo a punta, manica lunga, chiusura frontale con bottoni e polsini aderenti, abbinato a pantaloni.",
+      "category": "Massimo Dutti",
+      "priceEur": 60.0,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "MASSIMO DUTTI",
+      "image": "https://static.massimodutti.net/assets/public/97f7/9618/ecce4199aecd/dfa810a44874/06861556724-o7/06861556724-o7.jpg?ts=1794912944819&w=600&f=auto",
+      "sourceUrl": "https://www.massimodutti.com/it/cardigan-in-maglia-con-scollo-a-v-l06861556?pelement=70850540"
+    },
+    {
+      "id": "md-1062165810",
+      "brandId": "massimo-dutti",
+      "section": "clothing",
+      "name": "Completo in cardigan grigio in maglia con collo stile camicia, manica lunga, due tasche sul petto e chiusura frontale con bottoni metallici dorati.",
+      "category": "Massimo Dutti",
+      "priceEur": 80.0,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "MASSIMO DUTTI",
+      "image": "https://static.massimodutti.net/assets/public/04ca/14ce/0b4f45e5a8b5/c1651ddbf22a/05870504807-o7/05870504807-o7.jpg?ts=1794838526392&w=600&f=auto",
+      "sourceUrl": "https://www.massimodutti.com/it/cardigan-in-maglia-con-dettagli-a-bottoni-in-misto-lana-l05870504?pelement=70850625"
+    },
+    {
+      "id": "md-517774287",
+      "brandId": "massimo-dutti",
+      "section": "clothing",
+      "name": "Completo in maglia nera semi-trasparente a collo rotondo, pantaloni scuri a pinces, cintura con fibbia color argento e borsa.",
+      "category": "Massimo Dutti",
+      "priceEur": 60.0,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "MASSIMO DUTTI",
+      "image": "https://static.massimodutti.net/assets/public/5d19/e6b7/eb92495fae43/6de73f2c2c60/05620516800-o7/05620516800-o7.jpg?ts=1795018124672&w=600&f=auto",
+      "sourceUrl": "https://www.massimodutti.com/it/pullover-in-maglia-a-collo-rotondo-l05620516?pelement=70846222"
     }
   ]
 }
