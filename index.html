@@ -34,9 +34,9 @@
     </div>
 
     <div class="container zine-substrip">
-      <span id="site-tagline">PARIS · MILAN · STOCKHOLM</span>
-      <span id="announcement-text">ДОСТАВКА 7–14 ДНЕЙ</span>
-      <span id="eur-rate-pill">1 € = 103.5 ₽</span>
+      <span id="site-tagline">ROME · PARIS · MILAN</span>
+      <span id="announcement-text">ЗАКАЗ ОТ 50 € · 1 € = 110 ₽ · ДОСТАВКА 560 ₽/КГ</span>
+      <span id="eur-rate-pill">1 € = 110 ₽</span>
     </div>
   </header>
 
@@ -230,9 +230,9 @@
     <div class="container footer-grid">
       <div class="footer-brand" id="footer-brand">BUY CULTURE</div>
       <div class="footer-col">
-        <span>CONCIERGE</span>
-        <span>PARIS · MILAN · STOCKHOLM</span>
-        <span>DELIVERY 7–14 DAYS</span>
+        <span>ЗАКАЗ ОТ 50 €</span>
+        <span>КУРС: 1 € = 110 ₽</span>
+        <span>ДОСТАВКА: 560 ₽ / КГ</span>
       </div>
       <div class="footer-col footer-links">
         <button class="footer-link" data-nav="home">ГЛАВНАЯ</button>
@@ -267,25 +267,69 @@
       <div class="drawer-footer">
         <div class="cart-totals">
           <div class="total-row">
-            <span>В БУТИКАХ (EUR):</span>
+            <span>СУММА (EUR):</span>
             <strong id="cart-total-eur">€ 0</strong>
           </div>
           <div class="total-row">
-            <span id="cart-fee-label">С КОМИССИЕЙ (RUB):</span>
+            <span id="cart-fee-label">СТОИМОСТЬ (1 € = 110 ₽):</span>
             <strong id="cart-total-rub">0 ₽</strong>
           </div>
+          <div class="total-row total-row--muted">
+            <span>ДОСТАВКА (ОПЛАТА ПО ВЕСУ):</span>
+            <span id="cart-shipping-note">560 ₽ / кг</span>
+          </div>
         </div>
-        <textarea
-          id="cart-note"
-          class="zine-input"
-          rows="2"
-          placeholder="Город доставки или комментарий..."
-        ></textarea>
-        <div class="drawer-cta-row">
-          <button class="btn-outline" id="copy-order-btn">СКОПИРОВАТЬ</button>
-          <a class="btn-primary" id="send-telegram-btn" href="#" target="_blank" rel="noopener">
-            TELEGRAM →
-          </a>
+
+        <div class="min-order-alert hidden" id="min-order-warning"></div>
+
+        <form id="checkout-form" class="checkout-form">
+          <input
+            id="customer-name"
+            class="zine-input"
+            type="text"
+            required
+            placeholder="Ваше имя *"
+          />
+          <input
+            id="customer-contact"
+            class="zine-input"
+            type="text"
+            required
+            placeholder="Telegram (@username) или телефон *"
+          />
+          <input
+            id="customer-address"
+            class="zine-input"
+            type="text"
+            required
+            placeholder="Город и адрес доставки *"
+          />
+          <textarea
+            id="cart-note"
+            class="zine-input"
+            rows="2"
+            placeholder="Комментарий к заказу (по желанию)..."
+          ></textarea>
+          <div class="drawer-cta-row">
+            <button type="button" class="btn-outline" id="copy-order-btn">СКОПИРОВАТЬ</button>
+            <button type="submit" class="btn-primary" id="submit-order-btn">
+              ОФОРМИТЬ ЗАКАЗ
+            </button>
+          </div>
+        </form>
+
+        <div id="order-success-box" class="order-success-box hidden">
+          <div class="order-success-label">ЗАКАЗ ОФОРМЛЕН</div>
+          <div class="order-success-num" id="issued-order-number">BC-0000</div>
+          <p class="order-success-desc" id="order-success-desc">
+            Сохраните номер заказа. Заявка со всеми ссылками отправлена.
+          </p>
+          <div class="drawer-cta-row">
+            <a class="btn-outline" id="send-telegram-btn" href="#" target="_blank" rel="noopener">
+              ОТКРЫТЬ TELEGRAM
+            </a>
+            <button type="button" class="btn-primary" id="new-order-btn">ГОТОВО</button>
+          </div>
         </div>
       </div>
     </div>

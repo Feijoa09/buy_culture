@@ -518,15 +518,31 @@
           </div>
           <div class="form-field">
             <label>Курс EUR → RUB (₽)</label>
-            <input name="eurToRub" type="number" step="0.1" class="blush-input" value="${escapeHtml(s.eurToRub ?? 103.5)}" />
+            <input name="eurToRub" type="number" step="0.1" class="blush-input" value="${escapeHtml(s.eurToRub ?? 110)}" />
           </div>
           <div class="form-field">
             <label>Комиссия байера (%)</label>
-            <input name="buyerFeePercent" type="number" step="0.5" class="blush-input" value="${escapeHtml(s.buyerFeePercent ?? 10)}" />
+            <input name="buyerFeePercent" type="number" step="0.5" class="blush-input" value="${escapeHtml(s.buyerFeePercent ?? 0)}" />
+          </div>
+          <div class="form-field">
+            <label>Минимальный заказ (€)</label>
+            <input name="minOrderEur" type="number" step="1" class="blush-input" value="${escapeHtml(s.minOrderEur ?? 50)}" />
+          </div>
+          <div class="form-field">
+            <label>Доставка (₽ / кг)</label>
+            <input name="shippingPerKgRub" type="number" step="10" class="blush-input" value="${escapeHtml(s.shippingPerKgRub ?? 560)}" />
           </div>
           <div class="form-field">
             <label>Telegram байера (без @)</label>
             <input name="telegramHandle" class="blush-input" value="${escapeHtml(s.telegramHandle || "")}" />
+          </div>
+          <div class="form-field">
+            <label>Telegram Bot Token (для авто-отправки)</label>
+            <input name="telegramBotToken" class="blush-input" value="${escapeHtml(s.telegramBotToken || "")}" placeholder="123456:ABC-DEF..." />
+          </div>
+          <div class="form-field">
+            <label>Telegram Chat ID (кому приходят заказы)</label>
+            <input name="telegramChatId" class="blush-input" value="${escapeHtml(s.telegramChatId || "")}" placeholder="123456789" />
           </div>
           <div class="form-field">
             <label>Верхняя строка доставки</label>
@@ -591,9 +607,13 @@
         tagline: String(fd.get("tagline") || "").trim(),
         heroTitle: String(fd.get("heroTitle") || "").trim(),
         heroSubtitle: String(fd.get("heroSubtitle") || "").trim(),
-        eurToRub: Number(fd.get("eurToRub")) || 100,
+        eurToRub: Number(fd.get("eurToRub")) || 110,
         buyerFeePercent: Number(fd.get("buyerFeePercent")) || 0,
+        minOrderEur: Number(fd.get("minOrderEur")) || 50,
+        shippingPerKgRub: Number(fd.get("shippingPerKgRub")) || 560,
         telegramHandle: String(fd.get("telegramHandle") || "").replace(/^@/, "").trim(),
+        telegramBotToken: String(fd.get("telegramBotToken") || "").trim(),
+        telegramChatId: String(fd.get("telegramChatId") || "").trim(),
         deliveryNote: String(fd.get("deliveryNote") || "").trim(),
         clothingButtonTitle: String(fd.get("clothingButtonTitle") || "Одежда").trim(),
         clothingButtonImage: String(fd.get("clothingButtonImage") || "").trim(),

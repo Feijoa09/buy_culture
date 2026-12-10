@@ -11,10 +11,14 @@
     "cosmeticsButtonTitle": "КОСМЕТИКА И ПАРФЮМЕРИЯ:",
     "cosmeticsButtonSubtitle": "Sephora, Zara Beauty — бестселлеры косметики и парфюмерии из Рима.",
     "cosmeticsButtonImage": "assets/images/editorial-cosmetics.jpg",
-    "eurToRub": 103.5,
-    "buyerFeePercent": 10,
+    "eurToRub": 110,
+    "buyerFeePercent": 0,
+    "minOrderEur": 50,
+    "shippingPerKgRub": 560,
     "telegramHandle": "buyculture_buyer",
-    "deliveryNote": "Доставка из Европы 7–14 дней"
+    "telegramBotToken": "",
+    "telegramChatId": "",
+    "deliveryNote": "ЗАКАЗ ОТ 50 € · 1 € = 110 ₽ · ДОСТАВКА 560 ₽/КГ"
   },
   "brands": [
     {

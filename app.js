@@ -1,6 +1,6 @@
 (() => {
-  const LOCAL_STORAGE_CATALOG_KEY = "bc_zine_v5";
-  const LOCAL_STORAGE_CART_KEY = "bc_zine_cart_v5";
+  const LOCAL_STORAGE_CATALOG_KEY = "bc_zine_v6";
+  const LOCAL_STORAGE_CART_KEY = "bc_zine_cart_v6";
 
   const state = {
     catalog: null,
@@ -46,10 +46,9 @@
 
   function computeRubPrice(eur) {
     const s = state.catalog?.settings || {};
-    const rate = Number(s.eurToRub) || 100;
+    const rate = Number(s.eurToRub) || 110;
     const fee = Number(s.buyerFeePercent) || 0;
-    const total = (Number(eur) || 0) * rate * (1 + fee / 100);
-    return Math.round(total / 10) * 10;
+    return Math.round((Number(eur) || 0) * rate * (1 + fee / 100));
   }
 
   function formatRub(val) {
@@ -407,7 +406,7 @@
         </h2>
         <div style="display: flex; align-items: baseline; gap: 14px; padding: 10px 0; border-top: 1px solid var(--hairline); border-bottom: 1px solid var(--hairline);">
           <span style="font-size: 24px; font-weight: 600;">${formatEur(prod.priceEur)}</span>
-          <span style="font-size: 14px; color: var(--black-soft);">≈ ${formatRub(rub)} (курс ${s.eurToRub || 100} ₽ + ${s.buyerFeePercent ?? 10}% байер)</span>
+          <span style="font-size: 13px; color: var(--black-soft);">= ${formatRub(rub)} (курс ${s.eurToRub || 110} ₽ · доставка ${s.shippingPerKgRub ?? 560} ₽/кг · от ${s.minOrderEur ?? 50} €)</span>
         </div>
         <p style="margin: 0; font-size: 14px; color: var(--black-soft); line-height: 1.6;">
           ${escapeHtml(prod.description || "Оригинальный товар из официального европейского бутика.")}
@@ -532,10 +531,32 @@
       });
     });
 
+    const s = state.catalog?.settings || {};
+    const minOrderEur = Number(s.minOrderEur) || 50;
+    const rate = Number(s.eurToRub) || 110;
+    const shippingRub = Number(s.shippingPerKgRub) || 560;
+
     document.getElementById("cart-total-eur").textContent = formatEur(totalEur);
-    document.getElementById("cart-fee-label").textContent =
-      `Итого с комиссией ${s.buyerFeePercent ?? 10}% (RUB):`;
+    document.getElementById("cart-fee-label").textContent = `СТОИМОСТЬ (1 € = ${rate} ₽):`;
     document.getElementById("cart-total-rub").textContent = formatRub(totalRub);
+    const shipEl = document.getElementById("cart-shipping-note");
+    if (shipEl) shipEl.textContent = `${shippingRub} ₽ / кг`;
+
+    const warnEl = document.getElementById("min-order-warning");
+    const submitBtn = document.getElementById("submit-order-btn");
+    const belowMin = totalEur > 0 && totalEur < minOrderEur;
+    if (warnEl) {
+      if (belowMin) {
+        const diff = Math.max(0, minOrderEur - totalEur).toFixed(2).replace(/\.00$/, "");
+        warnEl.textContent = `Минимальный заказ от ${minOrderEur} € — добавьте ещё на € ${diff}`;
+        warnEl.classList.remove("hidden");
+      } else {
+        warnEl.classList.add("hidden");
+      }
+    }
+    if (submitBtn) {
+      submitBtn.disabled = !state.cart.length || totalEur < minOrderEur;
+    }
 
     const tgHandle = (s.telegramHandle || "buyculture_buyer").replace(/^@/, "");
     const text = buildOrderSummaryText(totalEur, totalRub);
@@ -543,20 +564,43 @@
       `https://t.me/${encodeURIComponent(tgHandle)}?text=${encodeURIComponent(text)}`;
   }
 
-  function buildOrderSummaryText(totalEur, totalRub) {
+  function generateOrderNumber() {
+    const num = Math.floor(10000 + Math.random() * 90000);
+    return `BC-${num}`;
+  }
+
+  function buildOrderSummaryText(totalEur, totalRub, orderNumber = "") {
+    const s = state.catalog?.settings || {};
     const productsById = Object.fromEntries((state.catalog?.products || []).map((p) => [p.id, p]));
     const brandsById = Object.fromEntries((state.catalog?.brands || []).map((b) => [b.id, b]));
+    const name = (document.getElementById("customer-name")?.value || "").trim();
+    const contact = (document.getElementById("customer-contact")?.value || "").trim();
+    const address = (document.getElementById("customer-address")?.value || "").trim();
     const note = (document.getElementById("cart-note")?.value || "").trim();
-    const lines = [`Здравствуйте! Заявка на выкуп из Европы (${state.catalog?.settings?.siteName || "BUY CULTURE"}):`, ""];
+
+    const lines = [];
+    if (orderNumber) lines.push(`НОВЫЙ ЗАКАЗ № ${orderNumber}`);
+    else lines.push(`ЗАЯВКА (${s.siteName || "BUY CULTURE"})`);
+    if (name) lines.push(`Имя: ${name}`);
+    if (contact) lines.push(`Контакт: ${contact}`);
+    if (address) lines.push(`Адрес доставки: ${address}`);
+    lines.push("");
+
     state.cart.forEach((item, idx) => {
       const prod = productsById[item.productId];
       if (!prod) return;
       const brandName = brandsById[prod.brandId]?.name || "";
+      const itemRub = computeRubPrice(prod.priceEur) * item.qty;
       lines.push(
-        `${idx + 1}. ${brandName} — ${prod.name} (${item.size}) × ${item.qty} = ${formatEur(prod.priceEur * item.qty)}`
+        `${idx + 1}. ${brandName} — ${prod.name} (${item.size}) × ${item.qty} = ${formatEur(prod.priceEur * item.qty)} (${formatRub(itemRub)})`
       );
+      if (prod.sourceUrl) lines.push(`   Ссылка: ${prod.sourceUrl}`);
     });
-    lines.push("", `Итого в бутиках: ${formatEur(totalEur)}`, `Ориентировочно в рублях: ${formatRub(totalRub)}`);
+    lines.push(
+      "",
+      `Итого товары: ${formatEur(totalEur)} / ${formatRub(totalRub)} (курс ${s.eurToRub || 110} ₽)`,
+      `Доставка: ${s.shippingPerKgRub ?? 560} ₽ / кг`
+    );
     if (note) lines.push(`Комментарий: ${note}`);
     return lines.join("\n");
   }
@@ -666,10 +710,6 @@
       }
     });
 
-    document.getElementById("open-cart-btn")?.addEventListener("click", () => {
-      document.getElementById("cart-drawer").classList.remove("hidden");
-    });
-
     document.getElementById("close-cart-btn")?.addEventListener("click", () => {
       document.getElementById("cart-drawer").classList.add("hidden");
     });
@@ -680,7 +720,83 @@
       }
     });
 
-    document.getElementById("cart-note")?.addEventListener("input", () => renderCart());
+    ["customer-name", "customer-contact", "customer-address", "cart-note"].forEach((id) => {
+      document.getElementById(id)?.addEventListener("input", () => renderCart());
+    });
+
+    document.getElementById("checkout-form")?.addEventListener("submit", async (e) => {
+      e.preventDefault();
+      const s = state.catalog?.settings || {};
+      const minOrderEur = Number(s.minOrderEur) || 50;
+      const productsById = Object.fromEntries((state.catalog?.products || []).map((p) => [p.id, p]));
+      let totalEur = 0;
+      let totalRub = 0;
+      state.cart.forEach((item) => {
+        const p = productsById[item.productId];
+        if (!p) return;
+        totalEur += (Number(p.priceEur) || 0) * item.qty;
+        totalRub += computeRubPrice(p.priceEur) * item.qty;
+      });
+      if (!state.cart.length || totalEur < minOrderEur) {
+        showToast(`Минимальный заказ от ${minOrderEur} €`);
+        return;
+      }
+
+      const orderNumber = generateOrderNumber();
+      const orderText = buildOrderSummaryText(totalEur, totalRub, orderNumber);
+      const submitBtn = document.getElementById("submit-order-btn");
+      submitBtn.disabled = true;
+      submitBtn.textContent = "ОТПРАВКА...";
+
+      let sentToBot = false;
+      const botToken = (s.telegramBotToken || "").trim();
+      const chatId = (s.telegramChatId || "").trim();
+      if (botToken && chatId) {
+        try {
+          const tgRes = await fetch(`https://api.telegram.org/bot${botToken}/sendMessage`, {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({
+              chat_id: chatId,
+              text: orderText,
+              disable_web_page_preview: true,
+            }),
+          });
+          sentToBot = tgRes.ok;
+        } catch {
+          sentToBot = false;
+        }
+      }
+
+      const tgHandle = (s.telegramHandle || "buyculture_buyer").replace(/^@/, "");
+      document.getElementById("send-telegram-btn").href =
+        `https://t.me/${encodeURIComponent(tgHandle)}?text=${encodeURIComponent(orderText)}`;
+      document.getElementById("issued-order-number").textContent = orderNumber;
+      document.getElementById("order-success-desc").textContent = sentToBot
+        ? "Заказ со всеми ссылками отправлен в Telegram-бот. Сохраните номер заказа."
+        : "Номер заказа выдан. Нажмите «Открыть Telegram», чтобы отправить заявку, или укажите Bot Token и Chat ID в Редакторе.";
+
+      document.getElementById("checkout-form").classList.add("hidden");
+      document.getElementById("order-success-box").classList.remove("hidden");
+
+      state.cart = [];
+      saveCart();
+      renderCart();
+      submitBtn.disabled = false;
+      submitBtn.textContent = "ОФОРМИТЬ ЗАКАЗ";
+    });
+
+    document.getElementById("new-order-btn")?.addEventListener("click", () => {
+      document.getElementById("order-success-box").classList.add("hidden");
+      document.getElementById("checkout-form").classList.remove("hidden");
+      document.getElementById("cart-drawer").classList.add("hidden");
+    });
+
+    document.getElementById("open-cart-btn")?.addEventListener("click", () => {
+      document.getElementById("order-success-box")?.classList.add("hidden");
+      document.getElementById("checkout-form")?.classList.remove("hidden");
+      document.getElementById("cart-drawer").classList.remove("hidden");
+    });
 
     document.getElementById("copy-order-btn")?.addEventListener("click", async () => {
       const productsById = Object.fromEntries((state.catalog?.products || []).map((p) => [p.id, p]));
