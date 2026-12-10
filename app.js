@@ -1,15 +1,17 @@
 (() => {
-  const LOCAL_STORAGE_CATALOG_KEY = "bc_zine_v18";
-  const LOCAL_STORAGE_CART_KEY = "bc_zine_cart_v18";
+  const LOCAL_STORAGE_CATALOG_KEY = "bc_zine_v19";
+  const LOCAL_STORAGE_CART_KEY = "bc_zine_cart_v19";
+  const PAGE_SIZE = 60;
 
   const state = {
     catalog: null,
     serverOnline: false,
-    activeSection: "home", // 'home' | 'clothing' | 'cosmetics'
+    activeSection: "home", // 'home' | 'clothing' | 'cosmetics' | 'all'
     activeBrandId: "all",
     search: "",
     availability: "all",
     sort: "default",
+    visibleCount: PAGE_SIZE,
     cart: loadCart(),
   };
 
@@ -340,12 +342,55 @@
     return list;
   }
 
-  function renderProducts() {
+  function renderProductCard(p, brandsById) {
+    const brandName = brandsById[p.brandId]?.name || "Европа";
+    const isPreorder = p.availability === "preorder";
+    const statusText = isPreorder ? "Под заказ" : "В наличии";
+    const sectionLabel = p.section === "clothing" ? "Одежда" : "Косметика";
+    const rubPrice = computeRubPrice(p.priceEur);
+    return `
+      <article class="product-card">
+        <div class="product-media" data-open-product="${escapeHtml(p.id)}">
+          <img src="${escapeHtml(p.image || "assets/images/prod-coat.jpg")}" alt="${escapeHtml(p.name)}" loading="lazy" />
+          <div class="product-badges">
+            <span class="badge-origin">${escapeHtml(p.origin || "Европа")}</span>
+            <span class="badge-status ${isPreorder ? "preorder" : ""}">${statusText}</span>
+          </div>
+        </div>
+        <div class="product-body">
+          <div class="product-brand-row">
+            <span class="product-brand">${escapeHtml(brandName)}</span>
+            <span class="product-section-chip">${sectionLabel}</span>
+          </div>
+          <h4 class="product-title" data-open-product="${escapeHtml(p.id)}">${escapeHtml(p.name)}</h4>
+          <div class="product-price-block">
+            <div>
+              <div class="price-eur">${formatEur(p.priceEur)}</div>
+              <div class="price-rub">~ ${formatRub(rubPrice)}</div>
+            </div>
+            <button type="button" class="btn-add-mini" data-quick-add="${escapeHtml(p.id)}" aria-label="Добавить в заявку" title="Добавить в заявку">
+              +
+            </button>
+          </div>
+        </div>
+      </article>
+    `;
+  }
+
+  let gridDelegatedBound = false;
+
+  function renderProducts(resetLimit = true) {
     const grid = document.getElementById("products-grid");
     const empty = document.getElementById("empty-state");
     const countEl = document.getElementById("catalog-results-count");
+    const loadMoreWrap = document.getElementById("load-more-wrap");
+    const loadMoreBtn = document.getElementById("load-more-btn");
     const brandsById = Object.fromEntries((state.catalog.brands || []).map((b) => [b.id, b]));
     const items = getFilteredProducts();
+
+    if (resetLimit) {
+      state.visibleCount = PAGE_SIZE;
+    }
 
     if (countEl) {
       countEl.textContent = `${items.length} ПОЗИЦИЙ`;
@@ -354,58 +399,39 @@
     if (!items.length) {
       grid.innerHTML = "";
       empty.classList.remove("hidden");
+      loadMoreWrap?.classList.add("hidden");
       return;
     }
 
     empty.classList.add("hidden");
-    grid.innerHTML = items
-      .map((p) => {
-        const brandName = brandsById[p.brandId]?.name || "Европа";
-        const isPreorder = p.availability === "preorder";
-        const statusText = isPreorder ? "Под заказ" : "В наличии";
-        const sectionLabel = p.section === "clothing" ? "Одежда" : "Косметика";
-        const rubPrice = computeRubPrice(p.priceEur);
-        return `
-          <article class="product-card">
-            <div class="product-media" data-open-product="${escapeHtml(p.id)}">
-              <img src="${escapeHtml(p.image || "assets/images/prod-coat.jpg")}" alt="${escapeHtml(p.name)}" loading="lazy" />
-              <div class="product-badges">
-                <span class="badge-origin">${escapeHtml(p.origin || "Европа")}</span>
-                <span class="badge-status ${isPreorder ? "preorder" : ""}">${statusText}</span>
-              </div>
-            </div>
-            <div class="product-body">
-              <div class="product-brand-row">
-                <span class="product-brand">${escapeHtml(brandName)}</span>
-                <span class="product-section-chip">${sectionLabel}</span>
-              </div>
-              <h4 class="product-title" data-open-product="${escapeHtml(p.id)}">${escapeHtml(p.name)}</h4>
-              <div class="product-price-block">
-                <div>
-                  <div class="price-eur">${formatEur(p.priceEur)}</div>
-                  <div class="price-rub">~ ${formatRub(rubPrice)}</div>
-                </div>
-                <button type="button" class="btn-add-mini" data-quick-add="${escapeHtml(p.id)}" aria-label="Добавить в заявку" title="Добавить в заявку">
-                  +
-                </button>
-              </div>
-            </div>
-          </article>
-        `;
-      })
-      .join("");
+    const slice = items.slice(0, state.visibleCount);
+    grid.innerHTML = slice.map((p) => renderProductCard(p, brandsById)).join("");
 
-    grid.querySelectorAll("[data-open-product]").forEach((el) => {
-      el.addEventListener("click", () => openProductModal(el.dataset.openProduct));
-    });
-    grid.querySelectorAll("[data-quick-add]").forEach((btn) => {
-      btn.addEventListener("click", () => {
-        const prod = (state.catalog.products || []).find((p) => p.id === btn.dataset.quickAdd);
-        if (!prod) return;
-        const defaultSize = Array.isArray(prod.sizes) && prod.sizes.length ? prod.sizes[0] : "Стандарт";
-        addToCart(prod.id, defaultSize);
+    if (loadMoreWrap && loadMoreBtn) {
+      const remaining = items.length - slice.length;
+      loadMoreWrap.classList.toggle("hidden", remaining <= 0);
+      if (remaining > 0) {
+        loadMoreBtn.textContent = `ПОКАЗАТЬ ЕЩЁ (ЕЩЁ ${remaining})`;
+      }
+    }
+
+    if (!gridDelegatedBound) {
+      gridDelegatedBound = true;
+      grid.addEventListener("click", (e) => {
+        const addBtn = e.target.closest("[data-quick-add]");
+        if (addBtn) {
+          const prod = (state.catalog.products || []).find((p) => p.id === addBtn.dataset.quickAdd);
+          if (!prod) return;
+          const defaultSize = Array.isArray(prod.sizes) && prod.sizes.length ? prod.sizes[0] : "Стандарт";
+          addToCart(prod.id, defaultSize);
+          return;
+        }
+        const openEl = e.target.closest("[data-open-product]");
+        if (openEl) {
+          openProductModal(openEl.dataset.openProduct);
+        }
       });
-    });
+    }
   }
 
   function openProductModal(productId) {
@@ -740,6 +766,11 @@
       document.getElementById("catalog-search-clear")?.classList.add("hidden");
       renderBrands();
       renderProducts();
+    });
+
+    document.getElementById("load-more-btn")?.addEventListener("click", () => {
+      state.visibleCount += PAGE_SIZE;
+      renderProducts(false);
     });
 
     document.getElementById("clear-filters-btn")?.addEventListener("click", () => {

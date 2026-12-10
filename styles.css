@@ -1647,3 +1647,9 @@ button {
     flex-direction: column;
   }
 }
+
+.load-more-wrap {
+  display: flex;
+  justify-content: center;
+  padding: 28px 0 8px;
+}
