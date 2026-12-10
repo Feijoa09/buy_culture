@@ -110,6 +110,12 @@
       "name": "COS",
       "section": "clothing",
       "description": "Минимализм и архитектура силуэта (cos.com/it-it)"
+    },
+    {
+      "id": "victoria-secret",
+      "name": "Victoria's Secret",
+      "section": "clothing",
+      "description": "Бельё, пижамы и аксессуары (victoriassecret.com/it)"
     }
   ],
   "products": [
@@ -308655,6 +308661,1545 @@
       "badge": "COS IT",
       "image": "https://media.cos.com/assets/001/2d/79/2d791c9726495d18d1c1690d1b52ea0e27d66498_xxl-1.jpg?imwidth=1260",
       "sourceUrl": "https://www.cos.com/it-it/women/womenswear/coatsjackets/jackets/product/scarf-detail-shearling-jacket-auburn-1368662001"
+    },
+    {
+      "id": "vs-8355558543",
+      "brandId": "victoria-secret",
+      "section": "clothing",
+      "name": "Top Seller — Very Sexy",
+      "category": "Victoria's Secret",
+      "priceEur": 62.99,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS IT",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/26/09/10/01/112627977XH2_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/bras-catalog/5000000022?brand=vs&collectionId=93086774-07e5-45cf-95ed-d079e7ae9745&limit=180&orderBy=REC&priceType=regular&productId=&stackId=e37a1455-9215-43e7-bb67-9c39301938f3&genericId=11262797&choice=7XH2&product_position=21&stack_position=1&stack_count=2&dataSource=automated-collection"
+    },
+    {
+      "id": "vs-4964992384",
+      "brandId": "victoria-secret",
+      "section": "clothing",
+      "name": "Top Seller — Very Sexy",
+      "category": "Victoria's Secret",
+      "priceEur": 79.99,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS IT",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/26/09/16/00/112593874KOF_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/bras-catalog/5000000070?brand=vs&collectionId=93086774-07e5-45cf-95ed-d079e7ae9745&limit=180&orderBy=REC&priceType=regular&productId=&stackId=e37a1455-9215-43e7-bb67-9c39301938f3&genericId=11259387&choice=4KOF&product_position=22&stack_position=1&stack_count=2&dataSource=automated-collection"
+    },
+    {
+      "id": "vs-4728072013",
+      "brandId": "victoria-secret",
+      "section": "clothing",
+      "name": "Very Sexy — Bombshell Add-2-Cups Rose Lace Shine Push-Up Bra",
+      "category": "Victoria's Secret",
+      "priceEur": 79.99,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS IT",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/26/09/16/00/1129374074Q6_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/bras-catalog/5000000070?brand=vs&collectionId=93086774-07e5-45cf-95ed-d079e7ae9745&limit=180&orderBy=REC&priceType=regular&productId=&stackId=e37a1455-9215-43e7-bb67-9c39301938f3&genericId=11293740&choice=74Q6&product_position=23&stack_position=1&stack_count=2&dataSource=automated-collection"
+    },
+    {
+      "id": "vs-4086402198",
+      "brandId": "victoria-secret",
+      "section": "clothing",
+      "name": "The Lacie — Lacie Shimmer Unlined Balconette Bra",
+      "category": "Victoria's Secret",
+      "priceEur": 50.99,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS IT",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/26/09/24/01/1129372480BF_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/bras-catalog/5000011352?brand=vs&collectionId=93086774-07e5-45cf-95ed-d079e7ae9745&limit=180&orderBy=REC&priceType=regular&productId=&stackId=e37a1455-9215-43e7-bb67-9c39301938f3&genericId=11293724&choice=80BF&product_position=24&stack_position=1&stack_count=2&dataSource=automated-collection"
+    },
+    {
+      "id": "vs-2822724360",
+      "brandId": "victoria-secret",
+      "section": "clothing",
+      "name": "Body by Victoria — Perfect Shape Lace-Trim Push-Up Bra",
+      "category": "Victoria's Secret",
+      "priceEur": 62.99,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS IT",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/26/09/28/02/1128135786Q4_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/bras-catalog/5000000446?brand=vs&collectionId=93086774-07e5-45cf-95ed-d079e7ae9745&limit=180&orderBy=REC&priceType=regular&productId=&stackId=e37a1455-9215-43e7-bb67-9c39301938f3&genericId=11281357&choice=86Q4&product_position=25&stack_position=1&stack_count=2&dataSource=automated-collection"
+    },
+    {
+      "id": "vs-1072284142",
+      "brandId": "victoria-secret",
+      "section": "clothing",
+      "name": "The Lacie — Lacie Unlined Balconette Bra",
+      "category": "Victoria's Secret",
+      "priceEur": 50.99,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS IT",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/26/10/12/01/1128143586Q4_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/bras-catalog/5000011352?brand=vs&collectionId=93086774-07e5-45cf-95ed-d079e7ae9745&limit=180&orderBy=REC&priceType=regular&productId=&stackId=e37a1455-9215-43e7-bb67-9c39301938f3&genericId=11281435&choice=86Q4&product_position=26&stack_position=1&stack_count=2&dataSource=automated-collection"
+    },
+    {
+      "id": "vs-5840437658",
+      "brandId": "victoria-secret",
+      "section": "clothing",
+      "name": "Very Sexy — Lace Hardware Balconette Bra Top",
+      "category": "Victoria's Secret",
+      "priceEur": 79.99,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS IT",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/26/10/26/01/1129591888NC_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/bras-catalog/1129591800?brand=vs&collectionId=93086774-07e5-45cf-95ed-d079e7ae9745&limit=180&orderBy=REC&priceType=regular&productId=&stackId=e37a1455-9215-43e7-bb67-9c39301938f3&genericId=11295918&choice=88NC&product_position=27&stack_position=1&stack_count=2&dataSource=automated-collection"
+    },
+    {
+      "id": "vs-5993179429",
+      "brandId": "victoria-secret",
+      "section": "clothing",
+      "name": "Very Sexy — Envy Low-Cut Push-Up Bra",
+      "category": "Victoria's Secret",
+      "priceEur": 62.99,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS IT",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/26/10/23/00/112902247ZHF_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/bras-catalog/5000011512?brand=vs&collectionId=93086774-07e5-45cf-95ed-d079e7ae9745&limit=180&orderBy=REC&priceType=regular&productId=&stackId=e37a1455-9215-43e7-bb67-9c39301938f3&genericId=11290224&choice=7ZHF&product_position=28&stack_position=1&stack_count=2&dataSource=automated-collection"
+    },
+    {
+      "id": "vs-5853826450",
+      "brandId": "victoria-secret",
+      "section": "clothing",
+      "name": "Top Rated — Dream Angels",
+      "category": "Victoria's Secret",
+      "priceEur": 73.99,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS IT",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/26/10/15/01/1129379274Q6_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/bras-catalog/5000005210?brand=vs&collectionId=93086774-07e5-45cf-95ed-d079e7ae9745&limit=180&orderBy=REC&priceType=regular&productId=&stackId=e37a1455-9215-43e7-bb67-9c39301938f3&genericId=11293792&choice=74Q6&product_position=29&stack_position=1&stack_count=2&dataSource=automated-collection"
+    },
+    {
+      "id": "vs-2755135338",
+      "brandId": "victoria-secret",
+      "section": "clothing",
+      "name": "Top Rated — Dream Angels",
+      "category": "Victoria's Secret",
+      "priceEur": 50.99,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS IT",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/26/09/18/00/112453484X0K_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/bras-catalog/5000005210?brand=vs&collectionId=93086774-07e5-45cf-95ed-d079e7ae9745&limit=180&orderBy=REC&priceType=regular&productId=&stackId=e37a1455-9215-43e7-bb67-9c39301938f3&genericId=11245348&choice=4X0K&product_position=30&stack_position=1&stack_count=2&dataSource=automated-collection"
+    },
+    {
+      "id": "vs-3271731144",
+      "brandId": "victoria-secret",
+      "section": "clothing",
+      "name": "Top Rated — Dream Angels",
+      "category": "Victoria's Secret",
+      "priceEur": 50.99,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS IT",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/26/10/13/22/112902832HL2_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/bras-catalog/5000005210?brand=vs&collectionId=93086774-07e5-45cf-95ed-d079e7ae9745&limit=180&orderBy=REC&priceType=regular&productId=&stackId=e37a1455-9215-43e7-bb67-9c39301938f3&genericId=11290283&choice=2HL2&product_position=31&stack_position=1&stack_count=2&dataSource=automated-collection"
+    },
+    {
+      "id": "vs-4359969564",
+      "brandId": "victoria-secret",
+      "section": "clothing",
+      "name": "Low Stock — The T-shirt",
+      "category": "Victoria's Secret",
+      "priceEur": 39.99,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS IT",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/26/10/23/00/112955617ZQ6_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/bras-catalog/5000006691?brand=vs&collectionId=93086774-07e5-45cf-95ed-d079e7ae9745&limit=180&orderBy=REC&priceType=regular&productId=&stackId=e37a1455-9215-43e7-bb67-9c39301938f3&genericId=11295561&choice=7ZQ6&product_position=32&stack_position=1&stack_count=2&dataSource=automated-collection"
+    },
+    {
+      "id": "vs-3495553975",
+      "brandId": "victoria-secret",
+      "section": "clothing",
+      "name": "Very Sexy — Logo Shine Strap Lightly Lined Low-Cut Demi Bra",
+      "category": "Victoria's Secret",
+      "priceEur": 79.99,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS IT",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/26/09/18/00/112624424X0K_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/bras-catalog/5000009803?brand=vs&collectionId=93086774-07e5-45cf-95ed-d079e7ae9745&limit=180&orderBy=REC&priceType=regular&productId=&stackId=e37a1455-9215-43e7-bb67-9c39301938f3&genericId=11262442&choice=4X0K&product_position=33&stack_position=1&stack_count=2&dataSource=automated-collection"
+    },
+    {
+      "id": "vs-7718221590",
+      "brandId": "victoria-secret",
+      "section": "clothing",
+      "name": "Very Sexy — Logo Shine Strap Push-Up Bra",
+      "category": "Victoria's Secret",
+      "priceEur": 79.99,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS IT",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/26/10/12/01/112601153MQ4_OM_S_ALT.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/bras-catalog/5000000022?brand=vs&collectionId=93086774-07e5-45cf-95ed-d079e7ae9745&limit=180&orderBy=REC&priceType=regular&productId=&stackId=e37a1455-9215-43e7-bb67-9c39301938f3&genericId=11260115&choice=3MQ4&product_position=34&stack_position=1&stack_count=2&dataSource=automated-collection"
+    },
+    {
+      "id": "vs-6611519548",
+      "brandId": "victoria-secret",
+      "section": "clothing",
+      "name": "The T-shirt — Cotton Shine Patch Short-Sleeve Bralette Crop Top",
+      "category": "Victoria's Secret",
+      "priceEur": 39.99,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS IT",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/26/10/12/01/1129555595D1_OM_S_ALT.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/bras-catalog/5000010984?brand=vs&collectionId=93086774-07e5-45cf-95ed-d079e7ae9745&limit=180&orderBy=REC&priceType=regular&productId=&stackId=e37a1455-9215-43e7-bb67-9c39301938f3&genericId=11295555&choice=95D1&product_position=35&stack_position=1&stack_count=2&dataSource=automated-collection"
+    },
+    {
+      "id": "vs-1657299087",
+      "brandId": "victoria-secret",
+      "section": "clothing",
+      "name": "Dream Angels — Vintage Victoria Unlined Balconette Bra",
+      "category": "Victoria's Secret",
+      "priceEur": 113.99,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS IT",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/26/10/15/01/113002314UW4_OM_S_ALT.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/bras-catalog/1130023100?brand=vs&collectionId=93086774-07e5-45cf-95ed-d079e7ae9745&limit=180&orderBy=REC&priceType=regular&productId=&stackId=e37a1455-9215-43e7-bb67-9c39301938f3&genericId=11300231&choice=4UW4&product_position=36&stack_position=1&stack_count=2&dataSource=automated-collection"
+    },
+    {
+      "id": "vs-6332621230",
+      "brandId": "victoria-secret",
+      "section": "clothing",
+      "name": "The T-shirt — Lace Shine Logo Cap-Sleeve Bralette",
+      "category": "Victoria's Secret",
+      "priceEur": 101.99,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS IT",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/26/10/12/01/112955546AZK_OM_S.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/bras-catalog/5000011925?brand=vs&collectionId=93086774-07e5-45cf-95ed-d079e7ae9745&limit=180&orderBy=REC&priceType=regular&productId=&stackId=e37a1455-9215-43e7-bb67-9c39301938f3&genericId=11295554&choice=6AZK&product_position=37&stack_position=1&stack_count=2&dataSource=automated-collection"
+    },
+    {
+      "id": "vs-3734168424",
+      "brandId": "victoria-secret",
+      "section": "clothing",
+      "name": "Dream Angels — Wicked Unlined Lace Balconette Bra",
+      "category": "Victoria's Secret",
+      "priceEur": 50.99,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS IT",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/26/10/12/01/1124534804M8_OM_S.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/bras-catalog/5000005210?brand=vs&collectionId=93086774-07e5-45cf-95ed-d079e7ae9745&limit=180&orderBy=REC&priceType=regular&productId=&stackId=e37a1455-9215-43e7-bb67-9c39301938f3&genericId=11245348&choice=04M8&product_position=38&stack_position=1&stack_count=2&dataSource=automated-collection"
+    },
+    {
+      "id": "vs-3031776240",
+      "brandId": "victoria-secret",
+      "section": "clothing",
+      "name": "The T-shirt — Cotton Shine Patch Unlined High-Neck Bralette",
+      "category": "Victoria's Secret",
+      "priceEur": 39.99,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS IT",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/26/10/12/01/1129555695D1_OM_S.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/bras-catalog/5000010983?brand=vs&collectionId=93086774-07e5-45cf-95ed-d079e7ae9745&limit=180&orderBy=REC&priceType=regular&productId=&stackId=e37a1455-9215-43e7-bb67-9c39301938f3&genericId=11295556&choice=95D1&product_position=39&stack_position=1&stack_count=2&dataSource=automated-collection"
+    },
+    {
+      "id": "vs-8235196209",
+      "brandId": "victoria-secret",
+      "section": "clothing",
+      "name": "Very Sexy — So Obsessed Shine Strap Wireless Push-Up Bra",
+      "category": "Victoria's Secret",
+      "priceEur": 79.99,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS IT",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/26/10/12/01/1129022554A2_OM_S_ALT.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/bras-catalog/5000008470?brand=vs&collectionId=93086774-07e5-45cf-95ed-d079e7ae9745&limit=180&orderBy=REC&priceType=regular&productId=&stackId=e37a1455-9215-43e7-bb67-9c39301938f3&genericId=11290225&choice=54A2&product_position=40&stack_position=1&stack_count=2&dataSource=automated-collection"
+    },
+    {
+      "id": "vs-4227938376",
+      "brandId": "victoria-secret",
+      "section": "clothing",
+      "name": "Dream Angels — Wicked Unlined Lace Balconette Bra",
+      "category": "Victoria's Secret",
+      "priceEur": 50.99,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS IT",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/26/08/31/01/112453482HL2_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/bras-catalog/5000005210?brand=vs&collectionId=93086774-07e5-45cf-95ed-d079e7ae9745&limit=180&orderBy=REC&priceType=regular&productId=&stackId=e37a1455-9215-43e7-bb67-9c39301938f3&genericId=11245348&choice=2HL2&product_position=41&stack_position=1&stack_count=2&dataSource=automated-collection"
+    },
+    {
+      "id": "vs-885341236",
+      "brandId": "victoria-secret",
+      "section": "clothing",
+      "name": "Very Sexy — Velvet Angel Embroidery Peekaboo Balconette Bra",
+      "category": "Victoria's Secret",
+      "priceEur": 67.99,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS IT",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/26/10/12/01/112937357VRQ_OM_S.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/bras-catalog/1129373500?brand=vs&collectionId=93086774-07e5-45cf-95ed-d079e7ae9745&limit=180&orderBy=REC&priceType=regular&productId=&stackId=e37a1455-9215-43e7-bb67-9c39301938f3&genericId=11293735&choice=7VRQ&product_position=42&stack_position=1&stack_count=2&dataSource=automated-collection&categorySix=vsfashionshow"
+    },
+    {
+      "id": "vs-6091806583",
+      "brandId": "victoria-secret",
+      "section": "clothing",
+      "name": "Dream Angels — Vintage Victoria Unlined Balconette Bra",
+      "category": "Victoria's Secret",
+      "priceEur": 113.99,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS IT",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/26/10/15/01/1130023127K4_OM_S_ALT.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/bras-catalog/1130023100?brand=vs&collectionId=93086774-07e5-45cf-95ed-d079e7ae9745&limit=180&orderBy=REC&priceType=regular&productId=&stackId=e37a1455-9215-43e7-bb67-9c39301938f3&genericId=11300231&choice=27K4&product_position=43&stack_position=1&stack_count=2&dataSource=automated-collection"
+    },
+    {
+      "id": "vs-2766547295",
+      "brandId": "victoria-secret",
+      "section": "clothing",
+      "name": "The T-shirt — Cotton Shine Patch Unlined High-Neck Bralette",
+      "category": "Victoria's Secret",
+      "priceEur": 39.99,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS IT",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/26/10/12/01/1129555654A2_OM_S.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/bras-catalog/5000010983?brand=vs&collectionId=93086774-07e5-45cf-95ed-d079e7ae9745&limit=180&orderBy=REC&priceType=regular&productId=&stackId=e37a1455-9215-43e7-bb67-9c39301938f3&genericId=11295556&choice=54A2&product_position=44&stack_position=1&stack_count=2&dataSource=automated-collection"
+    },
+    {
+      "id": "vs-1325388840",
+      "brandId": "victoria-secret",
+      "section": "clothing",
+      "name": "The Lacie — Lacie Unlined Balconette Bra",
+      "category": "Victoria's Secret",
+      "priceEur": 50.99,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS IT",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/26/10/01/00/112814357ZTF_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/bras-catalog/5000011352?brand=vs&collectionId=93086774-07e5-45cf-95ed-d079e7ae9745&limit=180&orderBy=REC&priceType=regular&productId=&stackId=e37a1455-9215-43e7-bb67-9c39301938f3&genericId=11281435&choice=7ZTF&product_position=45&stack_position=1&stack_count=2&dataSource=automated-collection"
+    },
+    {
+      "id": "vs-651989422",
+      "brandId": "victoria-secret",
+      "section": "clothing",
+      "name": "Very Sexy — So Obsessed Shine Strap Wireless Push-Up Bra",
+      "category": "Victoria's Secret",
+      "priceEur": 79.99,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS IT",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/26/10/12/01/1129022586Q4_OM_S.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/bras-catalog/5000008470?brand=vs&collectionId=93086774-07e5-45cf-95ed-d079e7ae9745&limit=180&orderBy=REC&priceType=regular&productId=&stackId=e37a1455-9215-43e7-bb67-9c39301938f3&genericId=11290225&choice=86Q4&product_position=46&stack_position=1&stack_count=2&dataSource=automated-collection"
+    },
+    {
+      "id": "vs-1352345788",
+      "brandId": "victoria-secret",
+      "section": "clothing",
+      "name": "Body by Victoria — FlexFactor Lightly Lined Balconette Bra",
+      "category": "Victoria's Secret",
+      "priceEur": 56.99,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS IT",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/26/10/12/01/1128848395D1_OM_S.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/bras-catalog/5000011428?brand=vs&collectionId=93086774-07e5-45cf-95ed-d079e7ae9745&limit=180&orderBy=REC&priceType=regular&productId=&stackId=e37a1455-9215-43e7-bb67-9c39301938f3&genericId=11288483&choice=95D1&product_position=47&stack_position=1&stack_count=2&dataSource=automated-collection"
+    },
+    {
+      "id": "vs-3190436337",
+      "brandId": "victoria-secret",
+      "section": "clothing",
+      "name": "Body by Victoria — Lightly Lined High-Shine Demi Bra",
+      "category": "Victoria's Secret",
+      "priceEur": 56.99,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS IT",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/26/09/06/16/112955534KOF_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/bras-catalog/5000000005?brand=vs&collectionId=93086774-07e5-45cf-95ed-d079e7ae9745&limit=180&orderBy=REC&priceType=regular&productId=&stackId=e37a1455-9215-43e7-bb67-9c39301938f3&genericId=11295553&choice=4KOF&product_position=48&stack_position=1&stack_count=2&dataSource=automated-collection"
+    },
+    {
+      "id": "vs-8645444829",
+      "brandId": "victoria-secret",
+      "section": "clothing",
+      "name": "Body by Victoria — High-Shine Lightly Lined Full-Coverage Bra",
+      "category": "Victoria's Secret",
+      "priceEur": 56.99,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS IT",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/26/08/31/01/1129555294O0_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/bras-catalog/5000000002?brand=vs&collectionId=93086774-07e5-45cf-95ed-d079e7ae9745&limit=180&orderBy=REC&priceType=regular&productId=&stackId=e37a1455-9215-43e7-bb67-9c39301938f3&genericId=11295552&choice=94O0&product_position=49&stack_position=1&stack_count=2&dataSource=automated-collection"
+    },
+    {
+      "id": "vs-801868302",
+      "brandId": "victoria-secret",
+      "section": "clothing",
+      "name": "The T-shirt — Signature Shine Cotton Lightly Lined Wireless Bra",
+      "category": "Victoria's Secret",
+      "priceEur": 39.99,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS IT",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/26/10/12/01/1129556973NV_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/bras-catalog/5000005702?brand=vs&collectionId=93086774-07e5-45cf-95ed-d079e7ae9745&limit=180&orderBy=REC&priceType=regular&productId=&stackId=e37a1455-9215-43e7-bb67-9c39301938f3&genericId=11295569&choice=73NV&product_position=50&stack_position=1&stack_count=2&dataSource=automated-collection"
+    },
+    {
+      "id": "vs-4771032745",
+      "brandId": "victoria-secret",
+      "section": "clothing",
+      "name": "Top Rated — Dream Angels",
+      "category": "Victoria's Secret",
+      "priceEur": 56.99,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS IT",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/26/08/31/01/1129533474Q6_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/bras-catalog/5000000053?brand=vs&collectionId=93086774-07e5-45cf-95ed-d079e7ae9745&limit=180&orderBy=REC&priceType=regular&productId=&stackId=e37a1455-9215-43e7-bb67-9c39301938f3&genericId=11295334&choice=74Q6&product_position=51&stack_position=1&stack_count=2&dataSource=automated-collection"
+    },
+    {
+      "id": "vs-7666909899",
+      "brandId": "victoria-secret",
+      "section": "clothing",
+      "name": "Dream Angels — Lace Twinkle Push-Up Bra",
+      "category": "Victoria's Secret",
+      "priceEur": 67.99,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS IT",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/26/10/12/01/112937972HL2_OM_S.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/bras-catalog/5000000030?brand=vs&collectionId=93086774-07e5-45cf-95ed-d079e7ae9745&limit=180&orderBy=REC&priceType=regular&productId=&stackId=e37a1455-9215-43e7-bb67-9c39301938f3&genericId=11293797&choice=2HL2&product_position=52&stack_position=1&stack_count=2&dataSource=automated-collection"
+    },
+    {
+      "id": "vs-7729865250",
+      "brandId": "victoria-secret",
+      "section": "clothing",
+      "name": "The T-shirt — Lace Shine Logo Lightly Lined Balconette Bra",
+      "category": "Victoria's Secret",
+      "priceEur": 107.99,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS IT",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/26/09/28/02/112955586H0A_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/bras-catalog/5000010932?brand=vs&collectionId=93086774-07e5-45cf-95ed-d079e7ae9745&limit=180&orderBy=REC&priceType=regular&productId=&stackId=e37a1455-9215-43e7-bb67-9c39301938f3&genericId=11295558&choice=6H0A&product_position=53&stack_position=1&stack_count=2&dataSource=automated-collection"
+    },
+    {
+      "id": "vs-2590295230",
+      "brandId": "victoria-secret",
+      "section": "clothing",
+      "name": "Body by Victoria — Lightly Lined Full-Coverage Bra",
+      "category": "Victoria's Secret",
+      "priceEur": 56.99,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS IT",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/26/08/31/01/112374432HLD_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/bras-catalog/5000000002?brand=vs&collectionId=93086774-07e5-45cf-95ed-d079e7ae9745&limit=180&orderBy=REC&priceType=regular&productId=&stackId=e37a1455-9215-43e7-bb67-9c39301938f3&genericId=11237443&choice=2HLD&product_position=54&stack_position=1&stack_count=2&dataSource=automated-collection"
+    },
+    {
+      "id": "vs-6472165977",
+      "brandId": "victoria-secret",
+      "section": "clothing",
+      "name": "Body by Victoria — Lightly Lined Smooth Demi Bra",
+      "category": "Victoria's Secret",
+      "priceEur": 56.99,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS IT",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/26/10/13/22/112374462HLD_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/bras-catalog/5000000005?brand=vs&collectionId=93086774-07e5-45cf-95ed-d079e7ae9745&limit=180&orderBy=REC&priceType=regular&productId=&stackId=e37a1455-9215-43e7-bb67-9c39301938f3&genericId=11237446&choice=2HLD&product_position=55&stack_position=1&stack_count=2&dataSource=automated-collection"
+    },
+    {
+      "id": "vs-359994056",
+      "brandId": "victoria-secret",
+      "section": "clothing",
+      "name": "Body by Victoria — Perfect Shape Smooth Push-Up Bra",
+      "category": "Victoria's Secret",
+      "priceEur": 56.99,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS IT",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/26/08/21/01/112374492HLD_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/bras-catalog/5000000446?brand=vs&collectionId=93086774-07e5-45cf-95ed-d079e7ae9745&limit=180&orderBy=REC&priceType=regular&productId=&stackId=e37a1455-9215-43e7-bb67-9c39301938f3&genericId=11237449&choice=2HLD&product_position=56&stack_position=1&stack_count=2&dataSource=automated-collection"
+    },
+    {
+      "id": "vs-2617028661",
+      "brandId": "victoria-secret",
+      "section": "clothing",
+      "name": "Dream Angels — Wicked Unlined Lace Balconette Bra",
+      "category": "Victoria's Secret",
+      "priceEur": 50.99,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS IT",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/26/10/12/01/112453482HMN_OM_S.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/bras-catalog/5000005210?brand=vs&collectionId=93086774-07e5-45cf-95ed-d079e7ae9745&limit=180&orderBy=REC&priceType=regular&productId=&stackId=e37a1455-9215-43e7-bb67-9c39301938f3&genericId=11245348&choice=2HMN&product_position=57&stack_position=1&stack_count=2&dataSource=automated-collection"
+    },
+    {
+      "id": "vs-8475986538",
+      "brandId": "victoria-secret",
+      "section": "clothing",
+      "name": "Top Seller — Dream Angels",
+      "category": "Victoria's Secret",
+      "priceEur": 50.99,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS IT",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/26/08/31/01/1124534874Q6_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/bras-catalog/5000005210?brand=vs&collectionId=93086774-07e5-45cf-95ed-d079e7ae9745&limit=180&orderBy=REC&priceType=regular&productId=&stackId=e37a1455-9215-43e7-bb67-9c39301938f3&genericId=11245348&choice=74Q6&product_position=58&stack_position=1&stack_count=2&dataSource=automated-collection"
+    },
+    {
+      "id": "vs-5157464770",
+      "brandId": "victoria-secret",
+      "section": "clothing",
+      "name": "Top Rated — Dream Angels",
+      "category": "Victoria's Secret",
+      "priceEur": 50.99,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS IT",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/26/09/18/00/112453487D80_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/bras-catalog/5000005210?brand=vs&collectionId=93086774-07e5-45cf-95ed-d079e7ae9745&limit=180&orderBy=REC&priceType=regular&productId=&stackId=e37a1455-9215-43e7-bb67-9c39301938f3&genericId=11245348&choice=7D80&product_position=59&stack_position=1&stack_count=2&dataSource=automated-collection"
+    },
+    {
+      "id": "vs-7215161810",
+      "brandId": "victoria-secret",
+      "section": "clothing",
+      "name": "Love Cloud — Smooth Push-Up Bra",
+      "category": "Victoria's Secret",
+      "priceEur": 56.99,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS IT",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/26/09/11/01/1124535074Q6_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/bras-catalog/5000008466?brand=vs&collectionId=93086774-07e5-45cf-95ed-d079e7ae9745&limit=180&orderBy=REC&priceType=regular&productId=&stackId=e37a1455-9215-43e7-bb67-9c39301938f3&genericId=11245350&choice=74Q6&product_position=60&stack_position=1&stack_count=2&dataSource=automated-collection"
+    },
+    {
+      "id": "vs-7817590087",
+      "brandId": "victoria-secret",
+      "section": "clothing",
+      "name": "Love Cloud — Smooth Lightly Lined Plunge Demi Bra",
+      "category": "Victoria's Secret",
+      "priceEur": 56.99,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS IT",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/26/09/01/17/1124573105P0_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/bras-catalog/5000008468?brand=vs&collectionId=93086774-07e5-45cf-95ed-d079e7ae9745&limit=180&orderBy=REC&priceType=regular&productId=&stackId=e37a1455-9215-43e7-bb67-9c39301938f3&genericId=11245731&choice=05P0&product_position=61&stack_position=1&stack_count=2&dataSource=automated-collection"
+    },
+    {
+      "id": "vs-2252280967",
+      "brandId": "victoria-secret",
+      "section": "clothing",
+      "name": "Love Cloud — Smooth Lightly Lined Plunge Demi Bra",
+      "category": "Victoria's Secret",
+      "priceEur": 56.99,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS IT",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/26/09/08/23/1124573174Q6_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/bras-catalog/5000008468?brand=vs&collectionId=93086774-07e5-45cf-95ed-d079e7ae9745&limit=180&orderBy=REC&priceType=regular&productId=&stackId=e37a1455-9215-43e7-bb67-9c39301938f3&genericId=11245731&choice=74Q6&product_position=62&stack_position=1&stack_count=2&dataSource=automated-collection"
+    },
+    {
+      "id": "vs-1029780892",
+      "brandId": "victoria-secret",
+      "section": "clothing",
+      "name": "Low Stock — Dream Angels",
+      "category": "Victoria's Secret",
+      "priceEur": 56.99,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS IT",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/26/09/16/00/112509422HMN_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/bras-catalog/5000000030?brand=vs&collectionId=93086774-07e5-45cf-95ed-d079e7ae9745&limit=180&orderBy=REC&priceType=regular&productId=&stackId=e37a1455-9215-43e7-bb67-9c39301938f3&genericId=11250942&choice=2HMN&product_position=63&stack_position=1&stack_count=2&dataSource=automated-collection"
+    },
+    {
+      "id": "vs-4058675709",
+      "brandId": "victoria-secret",
+      "section": "clothing",
+      "name": "Love Cloud — Wireless Push-Up Bra",
+      "category": "Victoria's Secret",
+      "priceEur": 56.99,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS IT",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/26/09/17/02/1125122305P0_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/bras-catalog/5000011185?brand=vs&collectionId=93086774-07e5-45cf-95ed-d079e7ae9745&limit=180&orderBy=REC&priceType=regular&productId=&stackId=e37a1455-9215-43e7-bb67-9c39301938f3&genericId=11251223&choice=05P0&product_position=64&stack_position=1&stack_count=2&dataSource=automated-collection"
+    },
+    {
+      "id": "vs-4093763434",
+      "brandId": "victoria-secret",
+      "section": "clothing",
+      "name": "Love Cloud — Wireless Push-Up Bra",
+      "category": "Victoria's Secret",
+      "priceEur": 56.99,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS IT",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/26/09/10/01/1125122374Q6_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/bras-catalog/5000011185?brand=vs&collectionId=93086774-07e5-45cf-95ed-d079e7ae9745&limit=180&orderBy=REC&priceType=regular&productId=&stackId=e37a1455-9215-43e7-bb67-9c39301938f3&genericId=11251223&choice=74Q6&product_position=65&stack_position=1&stack_count=2&dataSource=automated-collection"
+    },
+    {
+      "id": "vs-4006627604",
+      "brandId": "victoria-secret",
+      "section": "clothing",
+      "name": "Top Rated — Dream Angels",
+      "category": "Victoria's Secret",
+      "priceEur": 56.99,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS IT",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/26/09/17/02/112549042HMN_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/bras-catalog/5000000053?brand=vs&collectionId=93086774-07e5-45cf-95ed-d079e7ae9745&limit=180&orderBy=REC&priceType=regular&productId=&stackId=e37a1455-9215-43e7-bb67-9c39301938f3&genericId=11254904&choice=2HMN&product_position=66&stack_position=1&stack_count=2&dataSource=automated-collection"
+    },
+    {
+      "id": "vs-459925522",
+      "brandId": "victoria-secret",
+      "section": "clothing",
+      "name": "Very Sexy — Shine Strap Lace Push-Up Bra",
+      "category": "Victoria's Secret",
+      "priceEur": 79.99,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS IT",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/26/09/08/23/112593862Y5L_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/bras-catalog/5000000022?brand=vs&collectionId=93086774-07e5-45cf-95ed-d079e7ae9745&limit=180&orderBy=REC&priceType=regular&productId=&stackId=e37a1455-9215-43e7-bb67-9c39301938f3&genericId=11259386&choice=2Y5L&product_position=67&stack_position=1&stack_count=2&dataSource=automated-collection"
+    },
+    {
+      "id": "vs-5227677881",
+      "brandId": "victoria-secret",
+      "section": "clothing",
+      "name": "Top Seller — Very Sexy",
+      "category": "Victoria's Secret",
+      "priceEur": 79.99,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS IT",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/26/09/06/16/112593874X0K_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/bras-catalog/5000000070?brand=vs&collectionId=93086774-07e5-45cf-95ed-d079e7ae9745&limit=180&orderBy=REC&priceType=regular&productId=&stackId=e37a1455-9215-43e7-bb67-9c39301938f3&genericId=11259387&choice=4X0K&product_position=68&stack_position=1&stack_count=2&dataSource=automated-collection"
+    },
+    {
+      "id": "vs-1881911262",
+      "brandId": "victoria-secret",
+      "section": "clothing",
+      "name": "Top Seller — Very Sexy",
+      "category": "Victoria's Secret",
+      "priceEur": 79.99,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS IT",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/26/09/01/17/112593877W7K_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/bras-catalog/5000000070?brand=vs&collectionId=93086774-07e5-45cf-95ed-d079e7ae9745&limit=180&orderBy=REC&priceType=regular&productId=&stackId=e37a1455-9215-43e7-bb67-9c39301938f3&genericId=11259387&choice=7W7K&product_position=69&stack_position=1&stack_count=2&dataSource=automated-collection"
+    },
+    {
+      "id": "vs-7940230798",
+      "brandId": "victoria-secret",
+      "section": "clothing",
+      "name": "Very Sexy — Logo Shine Strap Push-Up Bra",
+      "category": "Victoria's Secret",
+      "priceEur": 79.99,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS IT",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/26/09/11/01/112601154KOF_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/bras-catalog/5000000022?brand=vs&collectionId=93086774-07e5-45cf-95ed-d079e7ae9745&limit=180&orderBy=REC&priceType=regular&productId=&stackId=e37a1455-9215-43e7-bb67-9c39301938f3&genericId=11260115&choice=4KOF&product_position=70&stack_position=1&stack_count=2&dataSource=automated-collection"
+    },
+    {
+      "id": "vs-3451316617",
+      "brandId": "victoria-secret",
+      "section": "clothing",
+      "name": "Top Seller — Very Sexy",
+      "category": "Victoria's Secret",
+      "priceEur": 79.99,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS IT",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/26/09/17/02/112601154X0K_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/bras-catalog/5000000022?brand=vs&collectionId=93086774-07e5-45cf-95ed-d079e7ae9745&limit=180&orderBy=REC&priceType=regular&productId=&stackId=e37a1455-9215-43e7-bb67-9c39301938f3&genericId=11260115&choice=4X0K&product_position=71&stack_position=1&stack_count=2&dataSource=automated-collection"
+    },
+    {
+      "id": "vs-8545256580",
+      "brandId": "victoria-secret",
+      "section": "clothing",
+      "name": "Very Sexy — Shine Strap Rose Lace Lightly Lined Low-Cut Demi Bra",
+      "category": "Victoria's Secret",
+      "priceEur": 79.99,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS IT",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/26/08/21/01/112624412Y5L_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/bras-catalog/5000009803?brand=vs&collectionId=93086774-07e5-45cf-95ed-d079e7ae9745&limit=180&orderBy=REC&priceType=regular&productId=&stackId=e37a1455-9215-43e7-bb67-9c39301938f3&genericId=11262441&choice=2Y5L&product_position=72&stack_position=1&stack_count=2&dataSource=automated-collection"
+    },
+    {
+      "id": "vs-8136030630",
+      "brandId": "victoria-secret",
+      "section": "clothing",
+      "name": "Top Seller — Very Sexy",
+      "category": "Victoria's Secret",
+      "priceEur": 79.99,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS IT",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/26/09/17/02/112624432Y5L_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/bras-catalog/5000000070?brand=vs&collectionId=93086774-07e5-45cf-95ed-d079e7ae9745&limit=180&orderBy=REC&priceType=regular&productId=&stackId=e37a1455-9215-43e7-bb67-9c39301938f3&genericId=11262443&choice=2Y5L&product_position=73&stack_position=1&stack_count=2&dataSource=automated-collection"
+    },
+    {
+      "id": "vs-3346143492",
+      "brandId": "victoria-secret",
+      "section": "clothing",
+      "name": "Very Sexy — Bombshell Add-2-Cups Lace-Trim Push-Up Bra",
+      "category": "Victoria's Secret",
+      "priceEur": 62.99,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS IT",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/26/09/17/02/112626492Y5L_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/bras-catalog/5000000070?brand=vs&collectionId=93086774-07e5-45cf-95ed-d079e7ae9745&limit=180&orderBy=REC&priceType=regular&productId=&stackId=e37a1455-9215-43e7-bb67-9c39301938f3&genericId=11262649&choice=2Y5L&product_position=74&stack_position=1&stack_count=2&dataSource=automated-collection"
+    },
+    {
+      "id": "vs-8742161743",
+      "brandId": "victoria-secret",
+      "section": "clothing",
+      "name": "Top Seller — Very Sexy",
+      "category": "Victoria's Secret",
+      "priceEur": 62.99,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS IT",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/26/09/06/16/1126264974Q6_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/bras-catalog/5000000070?brand=vs&collectionId=93086774-07e5-45cf-95ed-d079e7ae9745&limit=180&orderBy=REC&priceType=regular&productId=&stackId=e37a1455-9215-43e7-bb67-9c39301938f3&genericId=11262649&choice=74Q6&product_position=75&stack_position=1&stack_count=2&dataSource=automated-collection"
+    },
+    {
+      "id": "vs-8808064239",
+      "brandId": "victoria-secret",
+      "section": "clothing",
+      "name": "Very Sexy — Smooth Lace-Trim Push-Up Bra",
+      "category": "Victoria's Secret",
+      "priceEur": 62.99,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS IT",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/26/09/08/23/1126279774Q6_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/bras-catalog/5000000022?brand=vs&collectionId=93086774-07e5-45cf-95ed-d079e7ae9745&limit=180&orderBy=REC&priceType=regular&productId=&stackId=e37a1455-9215-43e7-bb67-9c39301938f3&genericId=11262797&choice=74Q6&product_position=76&stack_position=1&stack_count=2&dataSource=automated-collection"
+    },
+    {
+      "id": "vs-8864075927",
+      "brandId": "victoria-secret",
+      "section": "clothing",
+      "name": "Very Sexy — So Obsessed Smooth Wireless Push-Up Bra",
+      "category": "Victoria's Secret",
+      "priceEur": 56.99,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS IT",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/26/09/10/01/112715752Y5L_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/bras-catalog/5000008470?brand=vs&collectionId=93086774-07e5-45cf-95ed-d079e7ae9745&limit=180&orderBy=REC&priceType=regular&productId=&stackId=e37a1455-9215-43e7-bb67-9c39301938f3&genericId=11271575&choice=2Y5L&product_position=77&stack_position=1&stack_count=2&dataSource=automated-collection"
+    },
+    {
+      "id": "vs-3757260961",
+      "brandId": "victoria-secret",
+      "section": "clothing",
+      "name": "The T-shirt — SlumberBra™",
+      "category": "Victoria's Secret",
+      "priceEur": 39.99,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS IT",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/26/09/16/00/112770804KOF_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/bras-catalog/5000010985?brand=vs&collectionId=93086774-07e5-45cf-95ed-d079e7ae9745&limit=180&orderBy=REC&priceType=regular&productId=&stackId=e37a1455-9215-43e7-bb67-9c39301938f3&genericId=11277080&choice=4KOF&product_position=78&stack_position=1&stack_count=2&dataSource=automated-collection"
+    },
+    {
+      "id": "vs-2379278855",
+      "brandId": "victoria-secret",
+      "section": "clothing",
+      "name": "The T-shirt — SlumberBra™",
+      "category": "Victoria's Secret",
+      "priceEur": 39.99,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS IT",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/26/09/10/01/112770807UE3_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/bras-catalog/5000010985?brand=vs&collectionId=93086774-07e5-45cf-95ed-d079e7ae9745&limit=180&orderBy=REC&priceType=regular&productId=&stackId=e37a1455-9215-43e7-bb67-9c39301938f3&genericId=11277080&choice=7UE3&product_position=79&stack_position=1&stack_count=2&dataSource=automated-collection"
+    },
+    {
+      "id": "vs-790112245",
+      "brandId": "victoria-secret",
+      "section": "clothing",
+      "name": "Body by Victoria — FlexFactor High-Shine Lightly Lined Balconette Bra",
+      "category": "Victoria's Secret",
+      "priceEur": 56.99,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS IT",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/26/09/08/23/112884814KOF_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/bras-catalog/5000011428?brand=vs&collectionId=93086774-07e5-45cf-95ed-d079e7ae9745&limit=180&orderBy=REC&priceType=regular&productId=&stackId=e37a1455-9215-43e7-bb67-9c39301938f3&genericId=11288481&choice=4KOF&product_position=80&stack_position=1&stack_count=2&dataSource=automated-collection"
+    },
+    {
+      "id": "vs-2768722517",
+      "brandId": "victoria-secret",
+      "section": "clothing",
+      "name": "Body by Victoria — FlexFactor High-Shine Lightly Lined Balconette Bra",
+      "category": "Victoria's Secret",
+      "priceEur": 56.99,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS IT",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/26/09/01/17/1128848174Q6_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/bras-catalog/5000011428?brand=vs&collectionId=93086774-07e5-45cf-95ed-d079e7ae9745&limit=180&orderBy=REC&priceType=regular&productId=&stackId=e37a1455-9215-43e7-bb67-9c39301938f3&genericId=11288481&choice=74Q6&product_position=81&stack_position=1&stack_count=2&dataSource=automated-collection"
+    },
+    {
+      "id": "vs-8908712246",
+      "brandId": "victoria-secret",
+      "section": "clothing",
+      "name": "Body by Victoria — FlexFactor High-Shine Lightly Lined Plunge Demi Bra",
+      "category": "Victoria's Secret",
+      "priceEur": 56.99,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS IT",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/26/10/12/01/112884844KOF_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/bras-catalog/5000010541?brand=vs&collectionId=93086774-07e5-45cf-95ed-d079e7ae9745&limit=180&orderBy=REC&priceType=regular&productId=&stackId=e37a1455-9215-43e7-bb67-9c39301938f3&genericId=11288484&choice=4KOF&product_position=82&stack_position=1&stack_count=2&dataSource=automated-collection"
+    },
+    {
+      "id": "vs-2631043476",
+      "brandId": "victoria-secret",
+      "section": "clothing",
+      "name": "Very Sexy — Envy Low-Cut Push-Up Bra",
+      "category": "Victoria's Secret",
+      "priceEur": 62.99,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS IT",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/26/10/13/22/112902242Y5L_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/bras-catalog/5000011512?brand=vs&collectionId=93086774-07e5-45cf-95ed-d079e7ae9745&limit=180&orderBy=REC&priceType=regular&productId=&stackId=e37a1455-9215-43e7-bb67-9c39301938f3&genericId=11290224&choice=2Y5L&product_position=83&stack_position=1&stack_count=2&dataSource=automated-collection"
+    },
+    {
+      "id": "vs-5614947842",
+      "brandId": "victoria-secret",
+      "section": "clothing",
+      "name": "Top Seller — Very Sexy",
+      "category": "Victoria's Secret",
+      "priceEur": 62.99,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS IT",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/26/09/11/01/1129022474Q6_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/bras-catalog/5000011512?brand=vs&collectionId=93086774-07e5-45cf-95ed-d079e7ae9745&limit=180&orderBy=REC&priceType=regular&productId=&stackId=e37a1455-9215-43e7-bb67-9c39301938f3&genericId=11290224&choice=74Q6&product_position=84&stack_position=1&stack_count=2&dataSource=automated-collection"
+    },
+    {
+      "id": "vs-7819411582",
+      "brandId": "victoria-secret",
+      "section": "clothing",
+      "name": "Very Sexy — Envy Low-Cut Push-Up Bra",
+      "category": "Victoria's Secret",
+      "priceEur": 62.99,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS IT",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/26/09/24/01/112902247XH2_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/bras-catalog/5000011512?brand=vs&collectionId=93086774-07e5-45cf-95ed-d079e7ae9745&limit=180&orderBy=REC&priceType=regular&productId=&stackId=e37a1455-9215-43e7-bb67-9c39301938f3&genericId=11290224&choice=7XH2&product_position=85&stack_position=1&stack_count=2&dataSource=automated-collection"
+    },
+    {
+      "id": "vs-944316721",
+      "brandId": "victoria-secret",
+      "section": "clothing",
+      "name": "Very Sexy — So Obsessed Shine Strap Wireless Push-Up Bra",
+      "category": "Victoria's Secret",
+      "priceEur": 79.99,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS IT",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/26/08/28/01/112902254KOF_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/bras-catalog/5000008470?brand=vs&collectionId=93086774-07e5-45cf-95ed-d079e7ae9745&limit=180&orderBy=REC&priceType=regular&productId=&stackId=e37a1455-9215-43e7-bb67-9c39301938f3&genericId=11290225&choice=4KOF&product_position=86&stack_position=1&stack_count=2&dataSource=automated-collection"
+    },
+    {
+      "id": "vs-3930195719",
+      "brandId": "victoria-secret",
+      "section": "clothing",
+      "name": "Very Sexy — So Obsessed Shine Strap Wireless Push-Up Bra",
+      "category": "Victoria's Secret",
+      "priceEur": 79.99,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS IT",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/26/09/29/02/112902254X0K_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/bras-catalog/5000008470?brand=vs&collectionId=93086774-07e5-45cf-95ed-d079e7ae9745&limit=180&orderBy=REC&priceType=regular&productId=&stackId=e37a1455-9215-43e7-bb67-9c39301938f3&genericId=11290225&choice=4X0K&product_position=87&stack_position=1&stack_count=2&dataSource=automated-collection"
+    },
+    {
+      "id": "vs-6090308269",
+      "brandId": "victoria-secret",
+      "section": "clothing",
+      "name": "Very Sexy — Bombshell Add-2-Cups Shine Script Push-Up Bra",
+      "category": "Victoria's Secret",
+      "priceEur": 79.99,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS IT",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/26/09/18/00/1129022750BG_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/bras-catalog/5000000070?brand=vs&collectionId=93086774-07e5-45cf-95ed-d079e7ae9745&limit=180&orderBy=REC&priceType=regular&productId=&stackId=e37a1455-9215-43e7-bb67-9c39301938f3&genericId=11290227&choice=50BG&product_position=88&stack_position=1&stack_count=2&dataSource=automated-collection"
+    },
+    {
+      "id": "vs-8088714029",
+      "brandId": "victoria-secret",
+      "section": "clothing",
+      "name": "Very Sexy — Shine Script Push-Up Bra",
+      "category": "Victoria's Secret",
+      "priceEur": 79.99,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS IT",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/26/10/12/01/1129023350BG_OM_S_ALT.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/bras-catalog/5000000022?brand=vs&collectionId=93086774-07e5-45cf-95ed-d079e7ae9745&limit=180&orderBy=REC&priceType=regular&productId=&stackId=e37a1455-9215-43e7-bb67-9c39301938f3&genericId=11290233&choice=50BG&product_position=89&stack_position=1&stack_count=2&dataSource=automated-collection"
+    },
+    {
+      "id": "vs-5160968586",
+      "brandId": "victoria-secret",
+      "section": "clothing",
+      "name": "The Lacie — Lacie Shimmer Unlined Balconette Bra",
+      "category": "Victoria's Secret",
+      "priceEur": 50.99,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS IT",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/26/10/12/01/1129372480KC_OM_S.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/bras-catalog/5000011352?brand=vs&collectionId=93086774-07e5-45cf-95ed-d079e7ae9745&limit=180&orderBy=REC&priceType=regular&productId=&stackId=e37a1455-9215-43e7-bb67-9c39301938f3&genericId=11293724&choice=80KC&product_position=90&stack_position=1&stack_count=2&dataSource=automated-collection"
+    },
+    {
+      "id": "vs-4280227833",
+      "brandId": "victoria-secret",
+      "section": "clothing",
+      "name": "Very Sexy — Shine Open Plunge Bra",
+      "category": "Victoria's Secret",
+      "priceEur": 197.99,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS IT",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/26/10/12/01/112937282HLD_OM_S_ALT.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/bras-catalog/5000011513?brand=vs&collectionId=93086774-07e5-45cf-95ed-d079e7ae9745&limit=180&orderBy=REC&priceType=regular&productId=&stackId=e37a1455-9215-43e7-bb67-9c39301938f3&genericId=11293728&choice=2HLD&product_position=91&stack_position=1&stack_count=2&dataSource=automated-collection"
+    },
+    {
+      "id": "vs-6234320468",
+      "brandId": "victoria-secret",
+      "section": "clothing",
+      "name": "Low Stock — Very Sexy",
+      "category": "Victoria's Secret",
+      "priceEur": 90.99,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS IT",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/26/10/27/01/112937312Y5L_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/bras-catalog/1129373100?brand=vs&collectionId=93086774-07e5-45cf-95ed-d079e7ae9745&limit=180&orderBy=REC&priceType=regular&productId=&stackId=e37a1455-9215-43e7-bb67-9c39301938f3&genericId=11293731&choice=2Y5L&product_position=92&stack_position=1&stack_count=2&dataSource=automated-collection"
+    },
+    {
+      "id": "vs-3307132184",
+      "brandId": "victoria-secret",
+      "section": "clothing",
+      "name": "Top Seller — Very Sexy",
+      "category": "Victoria's Secret",
+      "priceEur": 90.99,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS IT",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/26/09/18/00/1129373154A2_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/bras-catalog/1129373100?brand=vs&collectionId=93086774-07e5-45cf-95ed-d079e7ae9745&limit=180&orderBy=REC&priceType=regular&productId=&stackId=e37a1455-9215-43e7-bb67-9c39301938f3&genericId=11293731&choice=54A2&product_position=93&stack_position=1&stack_count=2&dataSource=automated-collection"
+    },
+    {
+      "id": "vs-4101250652",
+      "brandId": "victoria-secret",
+      "section": "clothing",
+      "name": "Very Sexy — Velvet Angel Embroidery Unlined Demi Bra",
+      "category": "Victoria's Secret",
+      "priceEur": 79.99,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS IT",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/26/09/24/01/112937387VRT_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/bras-catalog/5000009181?brand=vs&collectionId=93086774-07e5-45cf-95ed-d079e7ae9745&limit=180&orderBy=REC&priceType=regular&productId=&stackId=e37a1455-9215-43e7-bb67-9c39301938f3&genericId=11293738&choice=7VRT&product_position=94&stack_position=1&stack_count=2&dataSource=automated-collection"
+    },
+    {
+      "id": "vs-1381970687",
+      "brandId": "victoria-secret",
+      "section": "clothing",
+      "name": "Top Seller — Very Sexy",
+      "category": "Victoria's Secret",
+      "priceEur": 79.99,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS IT",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/26/09/11/01/1129373954A2_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/bras-catalog/5000009181?brand=vs&collectionId=93086774-07e5-45cf-95ed-d079e7ae9745&limit=180&orderBy=REC&priceType=regular&productId=&stackId=e37a1455-9215-43e7-bb67-9c39301938f3&genericId=11293739&choice=54A2&product_position=95&stack_position=1&stack_count=2&dataSource=automated-collection"
+    },
+    {
+      "id": "vs-2145378842",
+      "brandId": "victoria-secret",
+      "section": "clothing",
+      "name": "Very Sexy — Bombshell Add-2-Cups Rose Lace Shine Push-Up Bra",
+      "category": "Victoria's Secret",
+      "priceEur": 79.99,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS IT",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/26/09/17/02/1129374054A2_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/bras-catalog/5000000070?brand=vs&collectionId=93086774-07e5-45cf-95ed-d079e7ae9745&limit=180&orderBy=REC&priceType=regular&productId=&stackId=e37a1455-9215-43e7-bb67-9c39301938f3&genericId=11293740&choice=54A2&product_position=96&stack_position=1&stack_count=2&dataSource=automated-collection"
+    },
+    {
+      "id": "vs-8932723285",
+      "brandId": "victoria-secret",
+      "section": "clothing",
+      "name": "Top Seller — Very Sexy",
+      "category": "Victoria's Secret",
+      "priceEur": 79.99,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS IT",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/26/09/16/00/1129374274Q6_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/bras-catalog/5000000022?brand=vs&collectionId=93086774-07e5-45cf-95ed-d079e7ae9745&limit=180&orderBy=REC&priceType=regular&productId=&stackId=e37a1455-9215-43e7-bb67-9c39301938f3&genericId=11293742&choice=74Q6&product_position=97&stack_position=1&stack_count=2&dataSource=automated-collection"
+    },
+    {
+      "id": "vs-6179477135",
+      "brandId": "victoria-secret",
+      "section": "clothing",
+      "name": "Dream Angels — Smooth & Lace Twinkle Push-Up Bra",
+      "category": "Victoria's Secret",
+      "priceEur": 56.99,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS IT",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/26/08/28/01/1129379874Q6_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/bras-catalog/5000000030?brand=vs&collectionId=93086774-07e5-45cf-95ed-d079e7ae9745&limit=180&orderBy=REC&priceType=regular&productId=&stackId=e37a1455-9215-43e7-bb67-9c39301938f3&genericId=11293798&choice=74Q6&product_position=98&stack_position=1&stack_count=2&dataSource=automated-collection"
+    },
+    {
+      "id": "vs-6323240464",
+      "brandId": "victoria-secret",
+      "section": "clothing",
+      "name": "Body by Victoria — Perfect Shape High-Shine Push-Up Bra",
+      "category": "Victoria's Secret",
+      "priceEur": 56.99,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS IT",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/26/09/16/00/112955514KOF_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/bras-catalog/5000000446?brand=vs&collectionId=93086774-07e5-45cf-95ed-d079e7ae9745&limit=180&orderBy=REC&priceType=regular&productId=&stackId=e37a1455-9215-43e7-bb67-9c39301938f3&genericId=11295551&choice=4KOF&product_position=99&stack_position=1&stack_count=2&dataSource=automated-collection"
+    },
+    {
+      "id": "vs-5152667909",
+      "brandId": "victoria-secret",
+      "section": "clothing",
+      "name": "Body by Victoria — Perfect Shape High-Shine Push-Up Bra",
+      "category": "Victoria's Secret",
+      "priceEur": 56.99,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS IT",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/26/09/06/16/1129555174Q6_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/bras-catalog/5000000446?brand=vs&collectionId=93086774-07e5-45cf-95ed-d079e7ae9745&limit=180&orderBy=REC&priceType=regular&productId=&stackId=e37a1455-9215-43e7-bb67-9c39301938f3&genericId=11295551&choice=74Q6&product_position=100&stack_position=1&stack_count=2&dataSource=automated-collection"
+    },
+    {
+      "id": "vs-4505407722",
+      "brandId": "victoria-secret",
+      "section": "clothing",
+      "name": "The T-shirt — The CoolBra™ Lightly Lined Balconette Strapless Bra",
+      "category": "Victoria's Secret",
+      "priceEur": 39.99,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS IT",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/26/03/31/02/112862432HMN_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/bras-catalog/5000011350?brand=vs&collectionId=93086774-07e5-45cf-95ed-d079e7ae9745&limit=180&orderBy=REC&priceType=sale&productId=&stackId=7c7f0859-0bc0-4ed8-bdc8-f5616835a5f1&genericId=11286243&choice=2HMN&product_position=111&stack_position=2&stack_count=2&dataSource=automated-collection"
     }
   ]
 }
