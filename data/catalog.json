@@ -1,15 +1,15 @@
 {
   "settings": {
     "siteName": "BUY CULTURE",
-    "tagline": "Paris · Milan · Stockholm",
+    "tagline": "ROME · PARIS · MILAN",
     "heroEyebrow": "ЕВРОПА · СЕЛЕКТ ДЛЯ БАЙЕРОВ",
     "heroTitle": "Одежда и косметика",
     "heroSubtitle": "Прямой выкуп из европейских бутиков",
     "clothingButtonTitle": "ОДЕЖДА ИЗ ЕВРОПЕЙСКИХ БУТИКОВ",
-    "clothingButtonSubtitle": "Totême, Jacquemus, Max Mara, Acne Studios — прямой выкуп с чеками из флагманов Парижа, Милана и Стокгольма.",
+    "clothingButtonSubtitle": "Zara, Bershka, Massimo Dutti, Stradivarius — прямой выкуп из бутиков Рима.",
     "clothingButtonImage": "assets/images/editorial-clothing.jpg",
     "cosmeticsButtonTitle": "КОСМЕТИКА И ПАРФЮМЕРИЯ:",
-    "cosmeticsButtonSubtitle": "BYREDO · AUGUSTINUS BADER · SISLEY · DIPTYQUE — НИШЕВЫЙ УХОД И АРОМАТЫ ИЗ БУТИКОВ ЕВРОПЫ.",
+    "cosmeticsButtonSubtitle": "Sephora, Zara Beauty — бестселлеры косметики и парфюмерии из Рима.",
     "cosmeticsButtonImage": "assets/images/editorial-cosmetics.jpg",
     "eurToRub": 103.5,
     "buyerFeePercent": 10,
@@ -18,70 +18,56 @@
   },
   "brands": [
     {
-      "id": "toteme",
-      "name": "Totême",
+      "id": "zara",
+      "name": "Zara",
       "section": "clothing",
-      "country": "Швеция · Стокгольм",
-      "tagline": "Архитектурный минимализм, шерсть и безупречный крой"
+      "country": "Италия · Рим",
+      "tagline": "Бестселлеры римской Zara"
     },
     {
-      "id": "jacquemus",
-      "name": "Jacquemus",
+      "id": "bershka",
+      "name": "Bershka",
       "section": "clothing",
-      "country": "Франция · Париж",
-      "tagline": "Культовые сумки и солнечная парижская женственность"
+      "country": "Италия · Рим",
+      "tagline": "Актуальные тренды из Рима"
     },
     {
-      "id": "max-mara",
-      "name": "Max Mara",
+      "id": "massimo-dutti",
+      "name": "Massimo Dutti",
       "section": "clothing",
-      "country": "Италия · Милан",
-      "tagline": "Легендарные кашемировые пальто и чистые силуэты"
+      "country": "Италия · Рим",
+      "tagline": "Классика и премиальные ткани"
     },
     {
-      "id": "acne-studios",
-      "name": "Acne Studios",
+      "id": "stradivarius",
+      "name": "Stradivarius",
       "section": "clothing",
-      "country": "Швеция · Стокгольм",
-      "tagline": "Скандинавский шик, мягкий трикотаж и аксессуары"
+      "country": "Италия · Рим",
+      "tagline": "Повседневный стиль из Европы"
     },
     {
-      "id": "byredo",
-      "name": "Byredo",
+      "id": "sephora",
+      "name": "Sephora",
       "section": "cosmetics",
-      "country": "Швеция / Франция",
-      "tagline": "Нишевые ароматы и минималистичная бьюти-эстетика"
+      "country": "Италия · Рим",
+      "tagline": "Бестселлеры макияжа и ухода"
     },
     {
-      "id": "augustinus-bader",
-      "name": "Augustinus Bader",
+      "id": "zara-beauty",
+      "name": "Zara Beauty",
       "section": "cosmetics",
-      "country": "Германия · Мюнхен",
-      "tagline": "Высокотехнологичный уход с комплексом TFC8®"
-    },
-    {
-      "id": "sisley",
-      "name": "Sisley Paris",
-      "section": "cosmetics",
-      "country": "Франция · Париж",
-      "tagline": "Фитокосметология и сатиновая декоративная косметика"
-    },
-    {
-      "id": "diptyque",
-      "name": "Diptyque",
-      "section": "cosmetics",
-      "country": "Франция · Париж",
-      "tagline": "Парфюмерные шедевры и свечи с бульвара Сен-Жермен"
+      "country": "Италия · Рим",
+      "tagline": "Косметика и ароматы Zara"
     }
   ],
   "products": [
     {
-      "id": "prod-toteme-coat",
+      "id": "zara-621369268",
       "section": "clothing",
-      "brandId": "toteme",
-      "name": "Двубортное пальто из шерсти и кашемира",
-      "priceEur": 890,
-      "origin": "Стокгольм",
+      "brandId": "zara",
+      "name": "Wool Blend Coat With Detachable Faux Fur Regular Collar",
+      "priceEur": 119.0,
+      "origin": "Рим",
       "availability": "in_stock",
       "sizes": [
         "XS",
@@ -89,123 +75,312 @@
         "M",
         "L"
       ],
-      "image": "assets/images/prod-coat.jpg",
-      "sourceUrl": "https://toteme.com",
-      "description": "Фирменный расслабленный силуэт из мягкой смесовой шерсти двойного переплетения с добавлением кашемира. Идеальная посадка по плечам, ручная обработка швов."
+      "image": "assets/uploads/zara-621369268.jpg",
+      "sourceUrl": "https://www.zara.com/it/en/wool-blend-coat-with-detachable-faux-fur-regular-collar-p02971319.html",
+      "description": "Бестселлер из римского бутика Zara (оригинал с чеком)."
     },
     {
-      "id": "prod-jacquemus-bag",
+      "id": "zara-621369273",
       "section": "clothing",
-      "brandId": "jacquemus",
-      "name": "Сумка Le Bambino Long Dusty Rose",
-      "priceEur": 720,
-      "origin": "Париж",
+      "brandId": "zara",
+      "name": "Satin Lapel Blazer",
+      "priceEur": 59.95,
+      "origin": "Рим",
       "availability": "in_stock",
       "sizes": [
-        "One Size"
+        "XS",
+        "S",
+        "M",
+        "L"
       ],
-      "image": "assets/images/prod-bag.jpg",
-      "sourceUrl": "https://www.jacquemus.com",
-      "description": "Культовая удлинённая модель из гладкой итальянской телячьей кожи нежного пудрово-розового оттенка с магнитным клапаном и золотистой фурнитурой."
+      "image": "assets/uploads/zara-621369273.jpg",
+      "sourceUrl": "https://www.zara.com/it/en/satin-lapel-blazer-p08004593.html",
+      "description": "Бестселлер из римского бутика Zara (оригинал с чеком)."
     },
     {
-      "id": "prod-maxmara-dress",
+      "id": "zara-620977795",
       "section": "clothing",
-      "brandId": "max-mara",
-      "name": "Шёлковое платье миди Champagne Silk",
-      "priceEur": 640,
-      "origin": "Милан",
-      "availability": "preorder",
+      "brandId": "zara",
+      "name": "Rib Knit Balaclava",
+      "priceEur": 19.95,
+      "origin": "Рим",
+      "availability": "in_stock",
       "sizes": [
-        "IT 38",
-        "IT 40",
-        "IT 42",
-        "IT 44"
+        "XS",
+        "S",
+        "M",
+        "L"
       ],
-      "image": "assets/images/prod-dress.jpg",
-      "sourceUrl": "https://www.maxmara.com",
-      "description": "Струящееся платье миди из 100% натурального шёлка атласного переплетения в оттенке розового шампанского. Мягкая драпировка подчёркивает силуэт."
+      "image": "assets/uploads/zara-620977795.jpg",
+      "sourceUrl": "https://www.zara.com/it/en/ribbed-knit-balaclava-p03921212.html",
+      "description": "Бестселлер из римского бутика Zara (оригинал с чеком)."
     },
     {
-      "id": "prod-acne-knit",
+      "id": "zara-621489205",
       "section": "clothing",
-      "brandId": "acne-studios",
-      "name": "Кашемировый свитер Oversize Blush",
-      "priceEur": 430,
-      "origin": "Стокгольм",
+      "brandId": "zara",
+      "name": "Long Wool Blend Coat With Belt",
+      "priceEur": 119.0,
+      "origin": "Рим",
       "availability": "in_stock",
       "sizes": [
-        "XXS/XS",
-        "S/M",
-        "M/L"
+        "XS",
+        "S",
+        "M",
+        "L"
       ],
-      "image": "assets/images/editorial-clothing.jpg",
-      "sourceUrl": "https://www.acnestudios.com",
-      "description": "Невесомый объёмный джемпер из вычесанного мохера и кашемира. Выкупается напрямую во флагманском бутике в Стокгольме с полным комплектом упаковки."
+      "image": "assets/uploads/zara-621489205.jpg",
+      "sourceUrl": "https://www.zara.com/it/en/long-wool-blend-coat-with-belt-p02745319.html",
+      "description": "Бестселлер из римского бутика Zara (оригинал с чеком)."
     },
     {
-      "id": "prod-byredo-parfum",
-      "section": "cosmetics",
-      "brandId": "byredo",
-      "name": "Парфюмерная вода Rose of No Man's Land",
-      "priceEur": 240,
-      "origin": "Париж",
+      "id": "zara-621489183",
+      "section": "clothing",
+      "brandId": "zara",
+      "name": "Reversible Double-Faced Jacket",
+      "priceEur": 79.95,
+      "origin": "Рим",
       "availability": "in_stock",
       "sizes": [
-        "50 ml",
-        "100 ml"
+        "XS",
+        "S",
+        "M",
+        "L"
       ],
-      "image": "assets/images/prod-perfume.jpg",
-      "sourceUrl": "https://www.byredo.com",
-      "description": "Утончённая композиция с нотами турецкой розы, розового перца, малинового цвета и белого янтаря. Оригинальный флакон из парижского бутика."
+      "image": "assets/uploads/zara-621489183.jpg",
+      "sourceUrl": "https://www.zara.com/it/en/reversible-double-faced-jacket-p08073251.html",
+      "description": "Бестселлер из римского бутика Zara (оригинал с чеком)."
     },
     {
-      "id": "prod-bader-cream",
-      "section": "cosmetics",
-      "brandId": "augustinus-bader",
-      "name": "Крем The Rich Cream TFC8®",
-      "priceEur": 265,
-      "origin": "Мюнхен",
+      "id": "zara-621369262",
+      "section": "clothing",
+      "brandId": "zara",
+      "name": "Sequin And Feather Shirt",
+      "priceEur": 55.95,
+      "origin": "Рим",
       "availability": "in_stock",
       "sizes": [
-        "30 ml",
-        "50 ml"
+        "XS",
+        "S",
+        "M",
+        "L"
       ],
-      "image": "assets/images/prod-cream.jpg",
-      "sourceUrl": "https://augustinusbader.com",
-      "description": "Легендарный интенсивный восстанавливающий крем с запатентованным комплексом TFC8®. Глубоко питает, выравнивает тон и возвращает коже сияние."
+      "image": "assets/uploads/zara-621369262.jpg",
+      "sourceUrl": "https://www.zara.com/it/en/sequin-and-feather-shirt-p02896995.html",
+      "description": "Бестселлер из римского бутика Zara (оригинал с чеком)."
     },
     {
-      "id": "prod-sisley-lipstick",
-      "section": "cosmetics",
-      "brandId": "sisley",
-      "name": "Увлажняющая помада Le Phyto Rouge",
-      "priceEur": 52,
-      "origin": "Париж",
+      "id": "zara-621589223",
+      "section": "clothing",
+      "brandId": "zara",
+      "name": "Wool Blend Belted Coat Zw Collection",
+      "priceEur": 159.0,
+      "origin": "Рим",
       "availability": "in_stock",
       "sizes": [
-        "12 Rose Bali",
-        "20 Rose Portofino",
-        "15 Beige"
+        "XS",
+        "S",
+        "M",
+        "L"
       ],
-      "image": "assets/images/prod-lipstick.jpg",
-      "sourceUrl": "https://www.sisley-paris.com",
-      "description": "Сатиновая помада с гиалуроновыми микросферами и растительными маслами. Дарит губам бархатный цвет и комфорт ухода в течение всего дня."
+      "image": "assets/uploads/zara-621589223.jpg",
+      "sourceUrl": "https://www.zara.com/it/en/zw-collection-wool-blend-belted-coat-p07201754.html",
+      "description": "Бестселлер из римского бутика Zara (оригинал с чеком)."
     },
     {
-      "id": "prod-diptyque-set",
-      "section": "cosmetics",
-      "brandId": "diptyque",
-      "name": "Ароматический дуэт Eau Rose & Свеча Roses",
-      "priceEur": 195,
-      "origin": "Париж",
-      "availability": "preorder",
+      "id": "zara-621369276",
+      "section": "clothing",
+      "brandId": "zara",
+      "name": "Satin Side Stripe Trousers",
+      "priceEur": 35.95,
+      "origin": "Рим",
+      "availability": "in_stock",
       "sizes": [
-        "Set 75 ml + 190 g"
+        "XS",
+        "S",
+        "M",
+        "L"
       ],
-      "image": "assets/images/editorial-cosmetics.jpg",
-      "sourceUrl": "https://www.diptyqueparis.com",
-      "description": "Подарочный сет из бутика на бульваре Сен-Жермен: свежая цветочная композиция дамасской розы и личи в сочетании с культовой парфюмированной свечой."
+      "image": "assets/uploads/zara-621369276.jpg",
+      "sourceUrl": "https://www.zara.com/it/en/trousers-with-satin-side-stripe-p08006593.html",
+      "description": "Бестселлер из римского бутика Zara (оригинал с чеком)."
+    },
+    {
+      "id": "zara-621369264",
+      "section": "clothing",
+      "brandId": "zara",
+      "name": "Jacquard Trousers With Fringed Belt",
+      "priceEur": 45.95,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/zara-621369264.jpg",
+      "sourceUrl": "https://www.zara.com/it/en/jacquard-trousers-with-fringed-belt-p01165231.html",
+      "description": "Бестселлер из римского бутика Zara (оригинал с чеком)."
+    },
+    {
+      "id": "zara-605269981",
+      "section": "clothing",
+      "brandId": "zara",
+      "name": "Brushed Effect Argyle Jumper",
+      "priceEur": 35.95,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/zara-605269981.jpg",
+      "sourceUrl": "https://www.zara.com/it/en/brushed-argyle-jumper-p05755111.html",
+      "description": "Бестселлер из римского бутика Zara (оригинал с чеком)."
+    },
+    {
+      "id": "zara-605294318",
+      "section": "clothing",
+      "brandId": "zara",
+      "name": "Knit Zip-Up Jumper",
+      "priceEur": 35.95,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/zara-605294318.jpg",
+      "sourceUrl": "https://www.zara.com/it/en/knit-zip-up-jumper-p09598009.html",
+      "description": "Бестселлер из римского бутика Zara (оригинал с чеком)."
+    },
+    {
+      "id": "zara-605300776",
+      "section": "clothing",
+      "brandId": "zara",
+      "name": "Knit Jumper With Belt",
+      "priceEur": 35.95,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/zara-605300776.jpg",
+      "sourceUrl": "https://www.zara.com/it/en/knit-jumper-with-belt-p05536010.html",
+      "description": "Бестселлер из римского бутика Zara (оригинал с чеком)."
+    },
+    {
+      "id": "zara-609450264",
+      "section": "cosmetics",
+      "brandId": "zara-beauty",
+      "name": "Freckle Pen And Eyeliner Duo",
+      "priceEur": 15.95,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/zara-609450264.jpg",
+      "sourceUrl": "https://www.zara.com/it/en/freckle-pen-and-eyeliner-duo-p24290105.html",
+      "description": "Бестселлер из римского бутика Zara (оригинал с чеком)."
+    },
+    {
+      "id": "zara-618929965",
+      "section": "cosmetics",
+      "brandId": "zara-beauty",
+      "name": "2-In-1 Face Brush & Make-Up Sponge",
+      "priceEur": 12.95,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/zara-618929965.jpg",
+      "sourceUrl": "https://www.zara.com/it/en/2-in-1-face-brush-makeup-sponge-p24250100.html",
+      "description": "Бестселлер из римского бутика Zara (оригинал с чеком)."
+    },
+    {
+      "id": "zara-618925286",
+      "section": "cosmetics",
+      "brandId": "zara-beauty",
+      "name": "Zara Skin Veil Face Mist",
+      "priceEur": 17.95,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/zara-618925286.jpg",
+      "sourceUrl": "https://www.zara.com/it/en/zara-skin-veil-face-mist-p24230107.html",
+      "description": "Бестселлер из римского бутика Zara (оригинал с чеком)."
+    },
+    {
+      "id": "zara-618929985",
+      "section": "cosmetics",
+      "brandId": "zara-beauty",
+      "name": "Juicy Light Liquid Highlighter Peachy Copper",
+      "priceEur": 12.95,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/zara-618929985.jpg",
+      "sourceUrl": "https://www.zara.com/it/en/juicy-light-liquid-highlighter-peachy-copper-p24890102.html",
+      "description": "Бестселлер из римского бутика Zara (оригинал с чеком)."
+    },
+    {
+      "id": "zara-557361007",
+      "section": "cosmetics",
+      "brandId": "zara-beauty",
+      "name": "Sparkling Eve Souffle Primer",
+      "priceEur": 17.95,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/zara-557361007.jpg",
+      "sourceUrl": "https://www.zara.com/it/en/sparkling-eve-souffle-primer-p24210101.html",
+      "description": "Бестселлер из римского бутика Zara (оригинал с чеком)."
+    },
+    {
+      "id": "zara-618925292",
+      "section": "cosmetics",
+      "brandId": "zara-beauty",
+      "name": "Sunset Hour Self-Tanning Drops",
+      "priceEur": 15.95,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/zara-618925292.jpg",
+      "sourceUrl": "https://www.zara.com/it/en/self-tanning-drops---sunset-hour-p24880113.html",
+      "description": "Бестселлер из римского бутика Zara (оригинал с чеком)."
+    },
+    {
+      "id": "zara-618929980",
+      "section": "cosmetics",
+      "brandId": "zara-beauty",
+      "name": "Nail Varnish",
+      "priceEur": 7.95,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/zara-618929980.jpg",
+      "sourceUrl": "https://www.zara.com/it/en/nail-varnish-p24100419.html",
+      "description": "Бестселлер из римского бутика Zara (оригинал с чеком)."
     }
   ]
 }
