@@ -531,7 +531,6 @@
       });
     });
 
-    const s = state.catalog?.settings || {};
     const minOrderEur = Number(s.minOrderEur) || 50;
     const rate = Number(s.eurToRub) || 110;
     const shippingRub = Number(s.shippingPerKgRub) || 560;
