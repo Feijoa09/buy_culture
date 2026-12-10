@@ -1,6 +1,6 @@
 (() => {
-  const LOCAL_STORAGE_CATALOG_KEY = "bc_zine_v30";
-  const LOCAL_STORAGE_CART_KEY = "bc_zine_cart_v30";
+  const LOCAL_STORAGE_CATALOG_KEY = "bc_zine_v31";
+  const LOCAL_STORAGE_CART_KEY = "bc_zine_cart_v31";
   const PAGE_SIZE = 60;
 
   const state = {
@@ -165,9 +165,8 @@
     }
     document.getElementById("footer-brand").textContent = s.siteName || "BUY CULTURE";
     document.getElementById("site-tagline").textContent = s.tagline || "";
-    document.getElementById("announcement-text").textContent = s.deliveryNote || "";
-    document.getElementById("eur-rate-pill").textContent =
-      `1 € = ${s.eurToRub || 100} ₽`;
+    document.getElementById("announcement-text").textContent = "ЗАКАЗ ОТ 50 € · ПРЯМОЙ ВЫКУП ИЗ ЕВРОПЫ";
+    document.getElementById("eur-rate-pill").textContent = "ЕВРОПА → РФ";
 
     const setIf = (id, val) => {
       const el = document.getElementById(id);
@@ -585,10 +584,10 @@
     const shippingRub = Number(s.shippingPerKgRub) || 560;
 
     document.getElementById("cart-total-eur").textContent = formatEur(totalEur);
-    document.getElementById("cart-fee-label").textContent = `СТОИМОСТЬ (1 € = ${rate} ₽):`;
+    document.getElementById("cart-fee-label").textContent = "ИТОГО В РУБЛЯХ:";
     document.getElementById("cart-total-rub").textContent = formatRub(totalRub);
     const shipEl = document.getElementById("cart-shipping-note");
-    if (shipEl) shipEl.textContent = `${shippingRub} ₽ / кг`;
+    if (shipEl) shipEl.textContent = "По весу при получении";
 
     const warnEl = document.getElementById("min-order-warning");
     const submitBtn = document.getElementById("submit-order-btn");
@@ -834,39 +833,68 @@
         return;
       }
 
-      const orderNumber = generateOrderNumber();
-      const orderText = buildOrderSummaryText(totalEur, totalRub, orderNumber);
       const submitBtn = document.getElementById("submit-order-btn");
       submitBtn.disabled = true;
       submitBtn.textContent = "ОТПРАВКА...";
 
+      let orderNumber = generateOrderNumber();
       let sentToBot = false;
-      const botToken = (s.telegramBotToken || "").trim();
-      const chatId = (s.telegramChatId || "").trim();
-      if (botToken && chatId) {
+
+      if (state.serverOnline) {
         try {
-          const tgRes = await fetch(`https://api.telegram.org/bot${botToken}/sendMessage`, {
+          const apiRes = await fetch("/api/orders", {
             method: "POST",
             headers: { "Content-Type": "application/json" },
             body: JSON.stringify({
-              chat_id: chatId,
-              text: orderText,
-              disable_web_page_preview: true,
+              customerName: (document.getElementById("customer-name")?.value || "").trim(),
+              customerContact: (document.getElementById("customer-contact")?.value || "").trim(),
+              customerAddress: (document.getElementById("customer-address")?.value || "").trim(),
+              note: (document.getElementById("cart-note")?.value || "").trim(),
+              items: state.cart,
             }),
           });
-          sentToBot = tgRes.ok;
-        } catch {
-          sentToBot = false;
+          const apiData = await apiRes.json();
+          if (!apiRes.ok) {
+            throw new Error(apiData.error || "Ошибка оформления заказа");
+          }
+          orderNumber = apiData.orderNumber || orderNumber;
+          sentToBot = Boolean(apiData.sentToBot);
+        } catch (err) {
+          showToast(err.message);
+          submitBtn.disabled = false;
+          submitBtn.textContent = "ОФОРМИТЬ ЗАКАЗ";
+          return;
+        }
+      } else {
+        const botToken = (s.telegramBotToken || "").trim();
+        const chatId = (s.telegramChatId || "").trim();
+        if (botToken && chatId) {
+          try {
+            const fallbackText = buildOrderSummaryText(totalEur, totalRub, orderNumber);
+            const tgRes = await fetch(`https://api.telegram.org/bot${botToken}/sendMessage`, {
+              method: "POST",
+              headers: { "Content-Type": "application/json" },
+              body: JSON.stringify({
+                chat_id: chatId,
+                text: fallbackText,
+                disable_web_page_preview: true,
+              }),
+            });
+            sentToBot = tgRes.ok;
+          } catch {
+            sentToBot = false;
+          }
         }
       }
 
+      const orderText = buildOrderSummaryText(totalEur, totalRub, orderNumber);
       const tgHandle = (s.telegramHandle || "buyculture_buyer").replace(/^@/, "");
       document.getElementById("send-telegram-btn").href =
         `https://t.me/${encodeURIComponent(tgHandle)}?text=${encodeURIComponent(orderText)}`;
       document.getElementById("issued-order-number").textContent = orderNumber;
       document.getElementById("order-success-desc").textContent = sentToBot
         ? "Заказ со всеми ссылками отправлен в Telegram-бот. Сохраните номер заказа."
-        : "Номер заказа выдан. Нажмите «Открыть Telegram», чтобы отправить заявку, или укажите Bot Token и Chat ID в Редакторе.";
+        : "Номер заказа выдан. Добавьте TELEGRAM_BOT_TOKEN и TELEGRAM_ADMIN_CHAT_ID в .env для авто-отправки в бота.";
 
       document.getElementById("checkout-form").classList.add("hidden");
       document.getElementById("order-success-box").classList.remove("hidden");

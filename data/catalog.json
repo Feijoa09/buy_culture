@@ -25,103 +25,106 @@
       "id": "zara",
       "name": "Zara",
       "section": "clothing",
-      "country": "Италия · Рим",
+      "country": "Италия",
       "tagline": "Бестселлеры римской Zara"
     },
     {
       "id": "bershka",
       "name": "Bershka",
       "section": "clothing",
-      "country": "Италия · Рим",
+      "country": "Италия",
       "tagline": "Актуальные тренды из Рима"
     },
     {
       "id": "massimo-dutti",
       "name": "Massimo Dutti",
       "section": "clothing",
-      "country": "Италия · Рим",
+      "country": "Италия",
       "tagline": "Классика и премиальные ткани"
     },
     {
       "id": "stradivarius",
       "name": "Stradivarius",
       "section": "clothing",
-      "country": "Италия · Рим",
+      "country": "Италия",
       "tagline": "Повседневный стиль из Европы"
     },
     {
       "id": "sephora",
       "name": "Трендовое · Бестселлеры",
       "section": "cosmetics",
-      "country": "Sephora · Рим",
+      "country": "Италия",
       "tagline": "Главные хиты: Rhode, Rare Beauty, Hourglass, Merit"
     },
     {
       "id": "korean-skincare",
       "name": "Korean Skincare",
       "section": "cosmetics",
-      "country": "Sephora · Рим",
+      "country": "Италия",
       "tagline": "Корейский уход: Laneige, Medicube, Anua, Yepoda"
     },
     {
       "id": "body-bath",
       "name": "Body & Bath",
       "section": "cosmetics",
-      "country": "Sephora · Рим",
+      "country": "Италия",
       "tagline": "Душ и тело: Sol de Janeiro, Rituals, Fenty Skin"
     },
     {
       "id": "zara-beauty",
       "name": "Zara Beauty",
       "section": "cosmetics",
-      "country": "Италия · Рим",
+      "country": "Италия",
       "tagline": "Косметика и ароматы Zara"
     },
     {
       "id": "brandy-melville",
       "name": "Brandy Melville",
       "section": "clothing",
-      "country": "Италия · Европа",
+      "country": "Италия",
       "tagline": "Культовая база, топы, худи и трикотаж"
     },
     {
       "id": "subdued",
       "name": "Subdued",
       "section": "clothing",
-      "country": "Рим · Италия",
+      "country": "Италия",
       "tagline": "Итальянский молодёжный бренд из Рима"
     },
     {
       "id": "kiko-milano",
       "name": "Kiko Milano",
       "section": "cosmetics",
-      "country": "Милан · Италия",
+      "country": "Италия",
       "tagline": "Итальянская косметика: блески, помады, уход"
     },
     {
       "id": "alo-yoga",
       "name": "Alo Yoga",
       "section": "clothing",
-      "country": "Италия · Европа",
+      "country": "Италия",
       "tagline": "Премиальный athleisure, леггинсы, топы и худи"
     },
     {
       "id": "cos",
       "name": "COS",
       "section": "clothing",
-      "description": "Минимализм и архитектура силуэта (cos.com/it-it)"
+      "description": "Минимализм и архитектура силуэта (cos.com/it-it)",
+      "country": "Италия"
     },
     {
       "id": "victoria-secret",
       "name": "Victoria's Secret",
       "section": "clothing",
-      "description": "Бельё, пижамы и аксессуары (victoriassecret.com/it)"
+      "description": "Бельё, пижамы и аксессуары (victoriassecret.com/it)",
+      "country": "Италия"
     },
     {
       "id": "victorias-secret-beauty",
       "name": "Victoria's Secret Beauty",
       "section": "cosmetics",
-      "description": "Мисты, парфюм, лосьоны и косметички (victoriassecret.com/it)"
+      "description": "Мисты, парфюм, лосьоны и косметички (victoriassecret.com/it)",
+      "country": "Италия"
     }
   ],
   "products": [
