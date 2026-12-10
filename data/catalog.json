@@ -51,24 +51,24 @@
     },
     {
       "id": "sephora",
-      "name": "Sephora",
+      "name": "Трендовое · Бестселлеры",
       "section": "cosmetics",
-      "country": "Италия · Рим",
-      "tagline": "Бестселлеры макияжа и ухода"
+      "country": "Sephora · Рим",
+      "tagline": "Главные хиты: Rhode, Rare Beauty, Hourglass, Merit"
     },
     {
       "id": "korean-skincare",
       "name": "Korean Skincare",
       "section": "cosmetics",
-      "country": "Корея · Sephora Рим",
-      "tagline": "Корейский уход и хиты Sephora"
+      "country": "Sephora · Рим",
+      "tagline": "Корейский уход: Laneige, Medicube, Anua, Yepoda"
     },
     {
       "id": "body-bath",
       "name": "Body & Bath",
       "section": "cosmetics",
-      "country": "Уход для тела · Sephora Рим",
-      "tagline": "Кремы, мисты, скрабы и уход для тела"
+      "country": "Sephora · Рим",
+      "tagline": "Душ и тело: Sol de Janeiro, Rituals, Fenty Skin"
     },
     {
       "id": "zara-beauty",
@@ -9895,6 +9895,441 @@
       "image": "assets/uploads/bodybath-235.jpg",
       "sourceUrl": "https://www.sephora.it/p/hair-e-body-fragrance-mist-kerala-coconut---mist-profumata-kerala-coconut-P1000213556.html",
       "description": "Body & Bath / уход для тела из Sephora (Рим, Италия) с чеком."
+    },
+    {
+      "id": "rhode-001",
+      "section": "cosmetics",
+      "brandId": "sephora",
+      "name": "RHODE — Peptide Lip Tint",
+      "priceEur": 26,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/rhode-001.jpg",
+      "sourceUrl": "https://www.sephora.it/p/peptide-lip-tint---glaze-nutriente-P1000209342.html",
+      "description": "Трендовый бестселлер Sephora · Rhode (Рим, Италия) с чеком."
+    },
+    {
+      "id": "rhode-002",
+      "section": "cosmetics",
+      "brandId": "sephora",
+      "name": "RHODE — Pocket Blush",
+      "priceEur": 33,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/rhode-002.jpg",
+      "sourceUrl": "https://www.sephora.it/p/pocket-blush---fard-in-crema-idratante-e-modulabile-P1000209341.html",
+      "description": "Трендовый бестселлер Sephora · Rhode (Рим, Италия) с чеком."
+    },
+    {
+      "id": "rhode-003",
+      "section": "cosmetics",
+      "brandId": "sephora",
+      "name": "RHODE — Mauve Pocket Pair",
+      "priceEur": 50,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/rhode-003.jpg",
+      "sourceUrl": "https://www.sephora.it/p/mauve-pocket-pair----set-in-edizione-limitata-825955.html",
+      "description": "Трендовый бестселлер Sephora · Rhode (Рим, Италия) с чеком."
+    },
+    {
+      "id": "rhode-004",
+      "section": "cosmetics",
+      "brandId": "sephora",
+      "name": "RHODE — Pocket Bronze",
+      "priceEur": 33,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/rhode-004.jpg",
+      "sourceUrl": "https://www.sephora.it/p/pocket-bronze---terra-in-crema-a-lunga-tenuta-P1000214746.html",
+      "description": "Трендовый бестселлер Sephora · Rhode (Рим, Италия) с чеком."
+    },
+    {
+      "id": "rhode-005",
+      "section": "cosmetics",
+      "brandId": "sephora",
+      "name": "RHODE — Pink Pocket Pair",
+      "priceEur": 50,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/rhode-005.jpg",
+      "sourceUrl": "https://www.sephora.it/p/pink-pocket-pair---set-in-edizione-limitata-825954.html",
+      "description": "Трендовый бестселлер Sephora · Rhode (Рим, Италия) с чеком."
+    },
+    {
+      "id": "rhode-006",
+      "section": "cosmetics",
+      "brandId": "sephora",
+      "name": "RHODE — Highlight Milk",
+      "priceEur": 37,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/rhode-006.jpg",
+      "sourceUrl": "https://www.sephora.it/p/highlight-milk---illuminante-multifunzionale-P1000214747.html",
+      "description": "Трендовый бестселлер Sephora · Rhode (Рим, Италия) с чеком."
+    },
+    {
+      "id": "rhode-007",
+      "section": "cosmetics",
+      "brandId": "sephora",
+      "name": "RHODE — Glazing Milk",
+      "priceEur": 42,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/rhode-007.jpg",
+      "sourceUrl": "https://www.sephora.it/p/glazing-milk---essenza-viso-alle-ceramidi-821684.html",
+      "description": "Трендовый бестселлер Sephora · Rhode (Рим, Италия) с чеком."
+    },
+    {
+      "id": "rhode-008",
+      "section": "cosmetics",
+      "brandId": "sephora",
+      "name": "RHODE — Glazing Milk",
+      "priceEur": 26,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/rhode-008.jpg",
+      "sourceUrl": "https://www.sephora.it/p/glazing-milk---essenza-viso-alle-ceramidi-821685.html",
+      "description": "Трендовый бестселлер Sephora · Rhode (Рим, Италия) с чеком."
+    },
+    {
+      "id": "rhode-009",
+      "section": "cosmetics",
+      "brandId": "sephora",
+      "name": "RHODE — Toasty Brown Pocket Pair",
+      "priceEur": 50,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/rhode-009.jpg",
+      "sourceUrl": "https://www.sephora.it/p/toasty-brown-pocket-pair----set-in-edizione-limitata-825953.html",
+      "description": "Трендовый бестселлер Sephora · Rhode (Рим, Италия) с чеком."
+    },
+    {
+      "id": "rhode-010",
+      "section": "cosmetics",
+      "brandId": "sephora",
+      "name": "RHODE — Peptide Lip Shape",
+      "priceEur": 32,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/rhode-010.jpg",
+      "sourceUrl": "https://www.sephora.it/p/peptide-lip-shape---contorno-labbra-P1000209350.html",
+      "description": "Трендовый бестселлер Sephora · Rhode (Рим, Италия) с чеком."
+    },
+    {
+      "id": "rhode-011",
+      "section": "cosmetics",
+      "brandId": "sephora",
+      "name": "RHODE — Mini Rhode Kit",
+      "priceEur": 89,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/rhode-011.jpg",
+      "sourceUrl": "https://www.sephora.it/p/mini-rhode-kit---prodotti-essenziali-della-skincare-glazed-821723.html",
+      "description": "Трендовый бестселлер Sephora · Rhode (Рим, Италия) с чеком."
+    },
+    {
+      "id": "rhode-012",
+      "section": "cosmetics",
+      "brandId": "sephora",
+      "name": "RHODE — Peptide Eye Prep",
+      "priceEur": 33,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/rhode-012.jpg",
+      "sourceUrl": "https://www.sephora.it/p/peptide-eye-prep---patch-occhi-decongestionanti-821718.html",
+      "description": "Трендовый бестселлер Sephora · Rhode (Рим, Италия) с чеком."
+    },
+    {
+      "id": "rhode-013",
+      "section": "cosmetics",
+      "brandId": "sephora",
+      "name": "RHODE — Peptide Lip Boost",
+      "priceEur": 30,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/rhode-013.jpg",
+      "sourceUrl": "https://www.sephora.it/p/peptide-lip-boost---maschera-labbra-rimpolpante-P1000212944.html",
+      "description": "Трендовый бестселлер Sephora · Rhode (Рим, Италия) с чеком."
+    },
+    {
+      "id": "rhode-014",
+      "section": "cosmetics",
+      "brandId": "sephora",
+      "name": "RHODE — Peptide Lip Treatment",
+      "priceEur": 26,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/rhode-014.jpg",
+      "sourceUrl": "https://www.sephora.it/p/peptide-lip-treatment---glaze-nutriente-P1000209352.html",
+      "description": "Трендовый бестселлер Sephora · Rhode (Рим, Италия) с чеком."
+    },
+    {
+      "id": "rhode-015",
+      "section": "cosmetics",
+      "brandId": "sephora",
+      "name": "RHODE — Baby Pretzel Bubble Bag",
+      "priceEur": 37,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/rhode-015.jpg",
+      "sourceUrl": "https://www.sephora.it/p/baby-pretzel-bubble-bag---edizione-limitata-825811.html",
+      "description": "Трендовый бестселлер Sephora · Rhode (Рим, Италия) с чеком."
+    },
+    {
+      "id": "rhode-016",
+      "section": "cosmetics",
+      "brandId": "sephora",
+      "name": "RHODE — Glazing Mist",
+      "priceEur": 39,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/rhode-016.jpg",
+      "sourceUrl": "https://www.sephora.it/p/glazing-mist---spray-idratante-viso-821717.html",
+      "description": "Трендовый бестселлер Sephora · Rhode (Рим, Италия) с чеком."
+    },
+    {
+      "id": "rhode-017",
+      "section": "cosmetics",
+      "brandId": "sephora",
+      "name": "RHODE — Sugarmint Trio",
+      "priceEur": 75,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/rhode-017.jpg",
+      "sourceUrl": "https://www.sephora.it/p/sugarmint-trio---set-in-edizione-limitata-825956.html",
+      "description": "Трендовый бестселлер Sephora · Rhode (Рим, Италия) с чеком."
+    },
+    {
+      "id": "rhode-018",
+      "section": "cosmetics",
+      "brandId": "sephora",
+      "name": "RHODE — Pocket Brush",
+      "priceEur": 36,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/rhode-018.jpg",
+      "sourceUrl": "https://www.sephora.it/p/pocket-brush---pennello-per-make-up-a-doppia-punta-821719.html",
+      "description": "Трендовый бестселлер Sephora · Rhode (Рим, Италия) с чеком."
+    },
+    {
+      "id": "rhode-019",
+      "section": "cosmetics",
+      "brandId": "sephora",
+      "name": "RHODE — Comforting Daily Moisturizer",
+      "priceEur": 42,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/rhode-019.jpg",
+      "sourceUrl": "https://www.sephora.it/p/comforting-daily-moisturizer---idratante-quotidiano-lenitivo-821690.html",
+      "description": "Трендовый бестселлер Sephora · Rhode (Рим, Италия) с чеком."
+    },
+    {
+      "id": "rhode-020",
+      "section": "cosmetics",
+      "brandId": "sephora",
+      "name": "RHODE — Glazing Mist",
+      "priceEur": 26,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/rhode-020.jpg",
+      "sourceUrl": "https://www.sephora.it/p/glazing-mist---spray-idratante-viso-821668.html",
+      "description": "Трендовый бестселлер Sephora · Rhode (Рим, Италия) с чеком."
+    },
+    {
+      "id": "rhode-021",
+      "section": "cosmetics",
+      "brandId": "sephora",
+      "name": "RHODE — Mini Grey Bubble Bag",
+      "priceEur": 42,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/rhode-021.jpg",
+      "sourceUrl": "https://www.sephora.it/p/mini-grey-bubble-bag---edizione-limitata-825632.html",
+      "description": "Трендовый бестселлер Sephora · Rhode (Рим, Италия) с чеком."
+    },
+    {
+      "id": "rhode-022",
+      "section": "cosmetics",
+      "brandId": "sephora",
+      "name": "RHODE — Pga Daily Cleanser",
+      "priceEur": 39,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/rhode-022.jpg",
+      "sourceUrl": "https://www.sephora.it/p/pga-daily-cleanser---detergente-quotidiano--con-pga-821686.html",
+      "description": "Трендовый бестселлер Sephora · Rhode (Рим, Италия) с чеком."
+    },
+    {
+      "id": "rhode-023",
+      "section": "cosmetics",
+      "brandId": "sephora",
+      "name": "RHODE — Barrier Restore Cream",
+      "priceEur": 26,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/rhode-023.jpg",
+      "sourceUrl": "https://www.sephora.it/p/barrier-restore-cream---idratante-quotidiano-lenitivo-821691.html",
+      "description": "Трендовый бестселлер Sephora · Rhode (Рим, Италия) с чеком."
+    },
+    {
+      "id": "rhode-024",
+      "section": "cosmetics",
+      "brandId": "sephora",
+      "name": "RHODE — Peptide Glazing Fluid",
+      "priceEur": 42,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/rhode-024.jpg",
+      "sourceUrl": "https://www.sephora.it/p/peptide-glazing-fluid---siero-gel-rinfrescante-821692.html",
+      "description": "Трендовый бестселлер Sephora · Rhode (Рим, Италия) с чеком."
+    },
+    {
+      "id": "rhode-025",
+      "section": "cosmetics",
+      "brandId": "sephora",
+      "name": "RHODE — Intensive Moisture Balm",
+      "priceEur": 47,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/rhode-025.jpg",
+      "sourceUrl": "https://www.sephora.it/p/intensive-moisture-balm---balsamo-idratante-intensivo-821688.html",
+      "description": "Трендовый бестселлер Sephora · Rhode (Рим, Италия) с чеком."
+    },
+    {
+      "id": "rhode-026",
+      "section": "cosmetics",
+      "brandId": "sephora",
+      "name": "RHODE — Caffeine Reset",
+      "priceEur": 50,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/rhode-026.jpg",
+      "sourceUrl": "https://www.sephora.it/p/caffeine-reset---maschera-in-crema-modellante-821694.html",
+      "description": "Трендовый бестселлер Sephora · Rhode (Рим, Италия) с чеком."
+    },
+    {
+      "id": "rhode-027",
+      "section": "cosmetics",
+      "brandId": "sephora",
+      "name": "RHODE — Peptide Glazing Fluid",
+      "priceEur": 26,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/rhode-027.jpg",
+      "sourceUrl": "https://www.sephora.it/p/peptide-glazing-fluid---siero-gel-rinfrescante-821693.html",
+      "description": "Трендовый бестселлер Sephora · Rhode (Рим, Италия) с чеком."
+    },
+    {
+      "id": "rhode-028",
+      "section": "cosmetics",
+      "brandId": "sephora",
+      "name": "RHODE — Barrier Butter",
+      "priceEur": 29,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/rhode-028.jpg",
+      "sourceUrl": "https://www.sephora.it/p/barrier-butter---balsamo-idratante-intensivo-821689.html",
+      "description": "Трендовый бестселлер Sephora · Rhode (Рим, Италия) с чеком."
+    },
+    {
+      "id": "rhode-029",
+      "section": "cosmetics",
+      "brandId": "sephora",
+      "name": "RHODE — Pga Daily Cleanser",
+      "priceEur": 23,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "Стандарт"
+      ],
+      "image": "assets/uploads/rhode-029.jpg",
+      "sourceUrl": "https://www.sephora.it/p/pga-daily-cleanser---detergente-quotidiano--con-pga-821687.html",
+      "description": "Трендовый бестселлер Sephora · Rhode (Рим, Италия) с чеком."
     }
   ]
 }

@@ -1,6 +1,6 @@
 (() => {
-  const LOCAL_STORAGE_CATALOG_KEY = "bc_zine_v12";
-  const LOCAL_STORAGE_CART_KEY = "bc_zine_cart_v12";
+  const LOCAL_STORAGE_CATALOG_KEY = "bc_zine_v13";
+  const LOCAL_STORAGE_CART_KEY = "bc_zine_cart_v13";
 
   const state = {
     catalog: null,
@@ -246,7 +246,7 @@
     if (state.activeSection === "clothing") {
       heading.textContent = "Бренды · Одежда";
     } else if (state.activeSection === "cosmetics") {
-      heading.textContent = "Бренды · Косметика";
+      heading.textContent = "Sephora & Zara Beauty";
     } else {
       heading.textContent = "Бренды";
     }
