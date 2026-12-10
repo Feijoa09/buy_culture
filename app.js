@@ -1,6 +1,6 @@
 (() => {
-  const LOCAL_STORAGE_CATALOG_KEY = "bc_zine_v17";
-  const LOCAL_STORAGE_CART_KEY = "bc_zine_cart_v17";
+  const LOCAL_STORAGE_CATALOG_KEY = "bc_zine_v18";
+  const LOCAL_STORAGE_CART_KEY = "bc_zine_cart_v18";
 
   const state = {
     catalog: null,
