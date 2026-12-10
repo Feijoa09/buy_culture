@@ -1,6 +1,6 @@
 (() => {
-  const LOCAL_STORAGE_CATALOG_KEY = "bc_zine_v11";
-  const LOCAL_STORAGE_CART_KEY = "bc_zine_cart_v11";
+  const LOCAL_STORAGE_CATALOG_KEY = "bc_zine_v12";
+  const LOCAL_STORAGE_CART_KEY = "bc_zine_cart_v12";
 
   const state = {
     catalog: null,
@@ -129,7 +129,7 @@
 
   function applyHashState() {
     const h = window.location.hash.replace("#", "").trim();
-    if (h === "clothing" || h === "cosmetics") {
+    if (h === "clothing" || h === "cosmetics" || h === "all") {
       state.activeSection = h;
     } else {
       state.activeSection = "home";
@@ -187,6 +187,8 @@
 
     document.getElementById("count-clothing-badge").textContent = `${clothingCount} позиций`;
     document.getElementById("count-cosmetics-badge").textContent = `${cosmeticsCount} позиций`;
+    const tabAllEl = document.getElementById("tab-count-all");
+    if (tabAllEl) tabAllEl.textContent = products.length;
     document.getElementById("tab-count-clothing").textContent = clothingCount;
     document.getElementById("tab-count-cosmetics").textContent = cosmeticsCount;
 
@@ -196,9 +198,28 @@
 
     const pageTitleEl = document.getElementById("catalog-page-title");
     if (pageTitleEl) {
-      pageTitleEl.textContent =
-        state.activeSection === "cosmetics" ? "КОСМЕТИКА" : "ОДЕЖДА";
+      if (state.activeSection === "all") {
+        pageTitleEl.textContent = state.search.trim() ? "ПОИСК ПО КАТАЛОГУ" : "ВСЕ ТОВАРЫ";
+      } else {
+        pageTitleEl.textContent =
+          state.activeSection === "cosmetics" ? "КОСМЕТИКА" : "ОДЕЖДА";
+      }
     }
+
+    const searchInput = document.getElementById("catalog-search-input");
+    const searchClear = document.getElementById("catalog-search-clear");
+    if (searchInput && searchInput.value !== state.search) {
+      searchInput.value = state.search;
+    }
+    if (searchClear) {
+      searchClear.classList.toggle("hidden", !state.search.trim());
+    }
+
+    const botHandle = (s.telegramHandle || "BUY_CULTURE_BOT").replace(/^@/, "");
+    const botUrl = `https://t.me/${encodeURIComponent(botHandle)}`;
+    document.querySelectorAll("[data-bot-link]").forEach((el) => {
+      el.href = botUrl;
+    });
 
     document.querySelectorAll("[data-nav]").forEach((el) => {
       el.classList.toggle("active", el.dataset.nav === state.activeSection);
@@ -301,15 +322,12 @@
       list = list.filter((p) => p.availability === state.availability);
     }
     if (state.search.trim()) {
-      const q = state.search.trim().toLowerCase();
+      const tokens = state.search.trim().toLowerCase().split(/\s+/).filter(Boolean);
       list = list.filter((p) => {
-        const brandName = (brandsById[p.brandId]?.name || "").toLowerCase();
-        return (
-          (p.name || "").toLowerCase().includes(q) ||
-          (p.description || "").toLowerCase().includes(q) ||
-          (p.origin || "").toLowerCase().includes(q) ||
-          brandName.includes(q)
-        );
+        const brandName = brandsById[p.brandId]?.name || "";
+        const sectionName = p.section === "clothing" ? "одежда" : "косметика";
+        const haystack = `${p.name || ""} ${brandName} ${p.description || ""} ${p.origin || ""} ${sectionName}`.toLowerCase();
+        return tokens.every((t) => haystack.includes(t));
       });
     }
 
@@ -325,8 +343,13 @@
   function renderProducts() {
     const grid = document.getElementById("products-grid");
     const empty = document.getElementById("empty-state");
+    const countEl = document.getElementById("catalog-results-count");
     const brandsById = Object.fromEntries((state.catalog.brands || []).map((b) => [b.id, b]));
     const items = getFilteredProducts();
+
+    if (countEl) {
+      countEl.textContent = `${items.length} ПОЗИЦИЙ`;
+    }
 
     if (!items.length) {
       grid.innerHTML = "";
@@ -685,11 +708,50 @@
       renderProducts();
     });
 
+    document.getElementById("home-search-form")?.addEventListener("submit", (e) => {
+      e.preventDefault();
+      const input = document.getElementById("home-search-input");
+      state.search = (input?.value || "").trim();
+      state.activeBrandId = "all";
+      selectSection("all", true);
+    });
+
+    document.getElementById("catalog-search-input")?.addEventListener("input", (e) => {
+      state.search = e.target.value;
+      if (state.search.trim()) {
+        state.activeBrandId = "all";
+      }
+      document.getElementById("catalog-search-clear")?.classList.toggle("hidden", !state.search.trim());
+      const pageTitleEl = document.getElementById("catalog-page-title");
+      if (pageTitleEl && state.activeSection === "all") {
+        pageTitleEl.textContent = state.search.trim() ? "ПОИСК ПО КАТАЛОГУ" : "ВСЕ ТОВАРЫ";
+      }
+      renderBrands();
+      renderProducts();
+    });
+
+    document.getElementById("catalog-search-clear")?.addEventListener("click", () => {
+      state.search = "";
+      const input = document.getElementById("catalog-search-input");
+      if (input) {
+        input.value = "";
+        input.focus();
+      }
+      document.getElementById("catalog-search-clear")?.classList.add("hidden");
+      renderBrands();
+      renderProducts();
+    });
+
     document.getElementById("clear-filters-btn")?.addEventListener("click", () => {
       state.activeBrandId = "all";
       state.search = "";
       state.availability = "all";
       state.sort = "default";
+      const catInput = document.getElementById("catalog-search-input");
+      if (catInput) catInput.value = "";
+      const homeInput = document.getElementById("home-search-input");
+      if (homeInput) homeInput.value = "";
+      document.getElementById("catalog-search-clear")?.classList.add("hidden");
       document.getElementById("filter-in-stock-btn")?.classList.remove("active");
       const sortBtn = document.getElementById("sort-price-btn");
       if (sortBtn) {

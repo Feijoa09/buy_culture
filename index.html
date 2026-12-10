@@ -173,6 +173,40 @@
             </div>
           </div>
         </article>
+
+        <!-- Home Search + Custom Bot Request -->
+        <section class="home-utility-grid">
+          <div class="utility-card">
+            <span class="eyebrow-sm">ПОИСК ПО КАТАЛОГУ</span>
+            <h3 class="utility-title">НАЙДИТЕ БРЕНД ИЛИ ТОВАР</h3>
+            <form class="home-search-form" id="home-search-form">
+              <input
+                type="search"
+                id="home-search-input"
+                class="zine-input home-search-input"
+                placeholder="Zara, Laneige, Sol de Janeiro, крем, платье..."
+                autocomplete="off"
+              />
+              <button type="submit" class="btn-primary">НАЙТИ</button>
+            </form>
+          </div>
+
+          <div class="utility-card utility-card--bot">
+            <span class="eyebrow-sm">ИНДИВИДУАЛЬНЫЙ ВЫКУП</span>
+            <p class="bot-request-text">
+              Не нашли товар? Не беда, пишите в наш бот и присылайте ссылку, сделаем все возможное чтобы доставить вам то, что вы так сильно хотите.
+            </p>
+            <a
+              class="btn-outline bot-cta-link"
+              data-bot-link
+              href="https://t.me/BUY_CULTURE_BOT"
+              target="_blank"
+              rel="noopener"
+            >
+              НАПИСАТЬ В БОТ · @BUY_CULTURE_BOT
+            </a>
+          </div>
+        </section>
       </div>
     </section>
 
@@ -188,6 +222,9 @@
 
         <div class="section-bar">
           <div class="section-tabs" role="tablist">
+            <button class="section-tab" data-tab="all">
+              ВСЕ <span class="tab-count" id="tab-count-all">0</span>
+            </button>
             <button class="section-tab" data-tab="clothing">
               ОДЕЖДА <span class="tab-count" id="tab-count-clothing">0</span>
             </button>
@@ -206,6 +243,21 @@
           </div>
         </div>
 
+        <div class="catalog-search-bar">
+          <div class="catalog-search-field">
+            <span class="catalog-search-label">ПОИСК</span>
+            <input
+              type="search"
+              id="catalog-search-input"
+              class="catalog-search-input"
+              placeholder="Введите бренд или название товара (Zara, Laneige, Sol de Janeiro, Dior...)"
+              autocomplete="off"
+            />
+            <button type="button" class="catalog-search-clear hidden" id="catalog-search-clear" aria-label="Очистить поиск">✕</button>
+          </div>
+          <span class="catalog-results-count" id="catalog-results-count">0 ПОЗИЦИЙ</span>
+        </div>
+
         <div class="brands-block">
           <div class="brands-header">
             <h3 class="brands-heading" id="brands-heading">БРЕНДЫ</h3>
@@ -218,8 +270,40 @@
 
         <div class="products-grid" id="products-grid"></div>
         <div class="empty-state hidden" id="empty-state">
-          <p>ПО ВЫБРАННЫМ ПАРАМЕТРАМ ПОЗИЦИЙ НЕТ.</p>
-          <button class="btn-outline" id="clear-filters-btn">СБРОСИТЬ</button>
+          <p class="empty-state-title">ПО ВЫБРАННЫМ ПАРАМЕТРАМ ПОЗИЦИЙ НЕТ.</p>
+          <p class="bot-request-text">
+            Не нашли товар? Не беда, пишите в наш бот и присылайте ссылку, сделаем все возможное чтобы доставить вам то, что вы так сильно хотите.
+          </p>
+          <div class="empty-state-actions">
+            <button class="btn-outline" id="clear-filters-btn">СБРОСИТЬ</button>
+            <a
+              class="btn-primary bot-cta-link"
+              data-bot-link
+              href="https://t.me/BUY_CULTURE_BOT"
+              target="_blank"
+              rel="noopener"
+            >
+              НАПИСАТЬ В БОТ
+            </a>
+          </div>
+        </div>
+
+        <div class="request-bot-banner">
+          <div class="request-bot-copy">
+            <span class="eyebrow-sm">НЕ НАШЛИ НУЖНОЕ?</span>
+            <p class="bot-request-text">
+              Не нашли товар? Не беда, пишите в наш бот и присылайте ссылку, сделаем все возможное чтобы доставить вам то, что вы так сильно хотите.
+            </p>
+          </div>
+          <a
+            class="btn-outline bot-cta-link"
+            data-bot-link
+            href="https://t.me/BUY_CULTURE_BOT"
+            target="_blank"
+            rel="noopener"
+          >
+            НАПИСАТЬ В БОТ · @BUY_CULTURE_BOT
+          </a>
         </div>
       </div>
     </section>
@@ -238,6 +322,15 @@
         <button class="footer-link" data-nav="home">ГЛАВНАЯ</button>
         <button class="footer-link" data-nav="clothing">ОДЕЖДА</button>
         <button class="footer-link" data-nav="cosmetics">КОСМЕТИКА</button>
+        <a
+          class="footer-link"
+          data-bot-link
+          href="https://t.me/BUY_CULTURE_BOT"
+          target="_blank"
+          rel="noopener"
+        >
+          БОТ В TELEGRAM
+        </a>
         <button class="footer-link" id="footer-admin-btn">РЕДАКТОР</button>
       </div>
     </div>

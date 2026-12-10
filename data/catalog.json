@@ -15,7 +15,7 @@
     "buyerFeePercent": 0,
     "minOrderEur": 50,
     "shippingPerKgRub": 560,
-    "telegramHandle": "buyculture_buyer",
+    "telegramHandle": "@BUY_CULTURE_BOT",
     "telegramBotToken": "",
     "telegramChatId": "",
     "deliveryNote": "ЗАКАЗ ОТ 50 € · 1 € = 110 ₽ · ДОСТАВКА 560 ₽/КГ"
