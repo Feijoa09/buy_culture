@@ -10330,6 +10330,924 @@
       "image": "assets/uploads/rhode-029.jpg",
       "sourceUrl": "https://www.sephora.it/p/pga-daily-cleanser---detergente-quotidiano--con-pga-821687.html",
       "description": "Трендовый бестселлер Sephora · Rhode (Рим, Италия) с чеком."
+    },
+    {
+      "id": "bershka-001",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Giubbotto Cropped In Pelliccia Sintetica",
+      "priceEur": 59.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-001.jpg",
+      "sourceUrl": "https://www.bershka.com/it/maglietta-maniche-lunghe-filato-metallizzato-c0p241942728.html?colorId=800",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-002",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Bershka Series",
+      "priceEur": 39.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-002.jpg",
+      "sourceUrl": "https://www.bershka.com/it/pantaloni-cargo-barrel-fit-tessuto-tecnico-c0p230323002.html?colorId=800",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-003",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Mule Con Tacco E Fibbia",
+      "priceEur": 35.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-003.jpg",
+      "sourceUrl": "https://www.bershka.com/it/mule-con-tacco-e-fibbia-c0p226927370.html?colorId=040",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-004",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Giacca In Pelliccia Avvitata",
+      "priceEur": 89.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-004.jpg",
+      "sourceUrl": "https://www.bershka.com/it/giacca-in-pelliccia-avvitata-c0p229509455.html?colorId=732",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-005",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Giubbotto Con Cerniera Effetto Pelliccia Sintetica",
+      "priceEur": 65.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-005.jpg",
+      "sourceUrl": "https://www.bershka.com/it/giubbotto-con-cerniera-effetto-pelliccia-sintetica-c0p252968179.html?colorId=705",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-006",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Giubbotto Pelliccia Sintetica Aderente Con Spalline",
+      "priceEur": 69.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-006.jpg",
+      "sourceUrl": "https://www.bershka.com/it/giubbotto-pelliccia-sintetica-aderente-con-spalline-c0p229509457.html?colorId=712",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-007",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Giacca In Pelliccia Sintetica",
+      "priceEur": 79.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-007.jpg",
+      "sourceUrl": "https://www.bershka.com/it/giacca-in-pelliccia-sintetica-c0p229509459.html?colorId=712",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-008",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Bershka Series — Giacca In Tessuto Strutturato",
+      "priceEur": 59.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-008.jpg",
+      "sourceUrl": "https://www.bershka.com/it/giacca-in-tessuto-strutturato-c0p226931648.html?colorId=800",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-009",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Giacca Con Revers In Pelliccia Sintetica",
+      "priceEur": 69.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-009.jpg",
+      "sourceUrl": "https://www.bershka.com/it/giacca-con-revers-in-pelliccia-sintetica-c0p252966523.html?colorId=715",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-010",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Giubbotto In Pelliccia Sintetica Con Cappuccio",
+      "priceEur": 69.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-010.jpg",
+      "sourceUrl": "https://www.bershka.com/it/giubbotto-in-pelliccia-sintetica-con-cappuccio-c0p252966479.html?colorId=717",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-011",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Giacca A Cappa Cropped In Pelliccia Sintetica",
+      "priceEur": 39.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-011.jpg",
+      "sourceUrl": "https://www.bershka.com/it/giacca-a-cappa-cropped-in-pelliccia-sintetica-c0p248028590.html?colorId=742",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-012",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Giacca Combinata Con Cappuccio E Pelliccia Sintetica",
+      "priceEur": 49.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-012.jpg",
+      "sourceUrl": "https://www.bershka.com/it/giacca-combinata-con-cappuccio-e-pelliccia-sintetica-c0p240147198.html?colorId=716",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-013",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Bershka Series — Mantella Corta In Pelliccia Sintetica",
+      "priceEur": 39.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-013.jpg",
+      "sourceUrl": "https://www.bershka.com/it/mantella-corta-in-pelliccia-sintetica-c0p231799600.html?colorId=800",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-014",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Giubbotto Imbottito Collo Pelliccia Sintetica",
+      "priceEur": 59.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-014.jpg",
+      "sourceUrl": "https://www.bershka.com/it/giubbotto-imbottito-collo-pelliccia-sintetica-c0p229396884.html?colorId=722",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-015",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Bomber Con Collo In Pelliccia Sintetica",
+      "priceEur": 79.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-015.jpg",
+      "sourceUrl": "https://www.bershka.com/it/bomber-con-collo-in-pelliccia-sintetica-c0p230593165.html?colorId=505",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-016",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Cappotto Lungo In Pelliccia Sintetica",
+      "priceEur": 89.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-016.jpg",
+      "sourceUrl": "https://www.bershka.com/it/cappotto-lungo-in-pelliccia-sintetica-c0p226927225.html?colorId=710",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-017",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Cappotto In Finta Pelle Combinato Con Pelliccia",
+      "priceEur": 79.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-017.jpg",
+      "sourceUrl": "https://www.bershka.com/it/cappotto-in-finta-pelle-combinato-con-pelliccia-c0p230006393.html?colorId=800",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-018",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Giubbotto Imbottito Con Cappuccio E Pelliccia Sintetica",
+      "priceEur": 29.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-018.jpg",
+      "sourceUrl": "https://www.bershka.com/it/giubbotto-imbottito-con-cappuccio-e-pelliccia-sintetica-c0p252968159.html?colorId=700",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-019",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Giubbotto Con Cappuccio In Pelliccia Sintetica",
+      "priceEur": 39.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-019.jpg",
+      "sourceUrl": "https://www.bershka.com/it/giubbotto-con-cappuccio-in-pelliccia-sintetica-c0p252966471.html?colorId=800",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-020",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Giacca Fitted Double Face In Pelliccia Sintetica",
+      "priceEur": 79.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-020.jpg",
+      "sourceUrl": "https://www.bershka.com/it/giacca-fitted-double-face-in-pelliccia-sintetica-c0p252968082.html?colorId=800",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-021",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Giacca Di Jeans Cropped Con Brillantini",
+      "priceEur": 45.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-021.jpg",
+      "sourceUrl": "https://www.bershka.com/it/giacca-di-jeans-cropped-con-brillantini-c0p242989293.html?colorId=428",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-022",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Giubbotto Biker Corto Double Face",
+      "priceEur": 59.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-022.jpg",
+      "sourceUrl": "https://www.bershka.com/it/giubbotto-biker-corto-double-face-c0p226926942.html?colorId=712",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-023",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Giacca Cropped In Panno Incrociata",
+      "priceEur": 49.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-023.jpg",
+      "sourceUrl": "https://www.bershka.com/it/giacca-cropped-in-panno-incrociata-c0p226931297.html?colorId=712",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-024",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Giubbotto Biker Corto Double Face",
+      "priceEur": 39.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-024.jpg",
+      "sourceUrl": "https://www.bershka.com/it/giubbotto-biker-corto-double-face-c0p252966006.html?colorId=700",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-025",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Bershka Series — Set 4 Fermagli Pelliccia In Tessuto",
+      "priceEur": 9.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-025.jpg",
+      "sourceUrl": "https://www.bershka.com/it/set-4-fermagli-pelliccia-in-tessuto-c0p230323006.html?colorId=250",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-026",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Trench Corto Effetto Pelle",
+      "priceEur": 49.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-026.jpg",
+      "sourceUrl": "https://www.bershka.com/it/trench-corto-effetto-pelle-c0p229723218.html?colorId=800",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-027",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Giubbotto Biker In Finta Pelle",
+      "priceEur": 29.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-027.jpg",
+      "sourceUrl": "https://www.bershka.com/it/giubbotto-biker-in-finta-pelle-c0p229723193.html?colorId=800",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-028",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Trench Corto Con Pieghe",
+      "priceEur": 39.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-028.jpg",
+      "sourceUrl": "https://www.bershka.com/it/trench-corto-con-pieghe-c0p226927093.html?colorId=715",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-029",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Cardigan Con Bottoni Juicy Couture X Bershka",
+      "priceEur": 39.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-029.jpg",
+      "sourceUrl": "https://www.bershka.com/it/cardigan-con-bottoni-juicy-couture-x-bershka-c0p230182166.html?colorId=802",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-030",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Giacca Corta Incrociata In Panno",
+      "priceEur": 39.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-030.jpg",
+      "sourceUrl": "https://www.bershka.com/it/giacca-corta-incrociata-in-panno-c0p247653870.html?colorId=711",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-031",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Giacca Di Jeans Balloon Fit Cropped",
+      "priceEur": 29.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-031.jpg",
+      "sourceUrl": "https://www.bershka.com/it/giacca-di-jeans-balloon-fit-cropped-c0p229736967.html?colorId=426",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-032",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Giubbotto Cropped In Denim",
+      "priceEur": 45.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-032.jpg",
+      "sourceUrl": "https://www.bershka.com/it/giubbotto-cropped-in-denim-c0p227263454.html?colorId=428",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-033",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Giacca Cropped In Denim",
+      "priceEur": 39.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-033.jpg",
+      "sourceUrl": "https://www.bershka.com/it/giacca-cropped-in-denim-c0p227263457.html?colorId=428",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-034",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Top Halter Drappeggiato Filo Metallizzato",
+      "priceEur": 25.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-034.jpg",
+      "sourceUrl": "https://www.bershka.com/it/top-halter-drappeggiato-filo-metallizzato-c0p229736900.html?colorId=700",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-035",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Bershka Series — Top Maniche Lunghe Nodo Laterale",
+      "priceEur": 22.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-035.jpg",
+      "sourceUrl": "https://www.bershka.com/it/top-maniche-lunghe-nodo-laterale-c0p240149460.html?colorId=800",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-036",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Bershka Series — Giubbotto Oversize In Tessuto Scuba",
+      "priceEur": 39.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-036.jpg",
+      "sourceUrl": "https://www.bershka.com/it/giubbotto-oversize-in-tessuto-scuba-c0p226931762.html?colorId=802",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-037",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Bershka Series — Giubbotto Jacquard Maniche A Sbuffo",
+      "priceEur": 59.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-037.jpg",
+      "sourceUrl": "https://www.bershka.com/it/giubbotto-jacquard-maniche-a-sbuffo-c0p228555737.html?colorId=800",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-038",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Bershka Series — Blazer Satinato Sfiancato",
+      "priceEur": 59.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-038.jpg",
+      "sourceUrl": "https://www.bershka.com/it/blazer-satinato-sfiancato-c0p230633695.html?colorId=712",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-039",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Maglia Boxy Fit Collo A Polo Con Bottoni",
+      "priceEur": 29.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-039.jpg",
+      "sourceUrl": "https://www.bershka.com/it/maglia-boxy-fit-collo-a-polo-con-bottoni-c0p227850019.html?colorId=802",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-040",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Pullover In Maglia A Trecce Collo Rotondo",
+      "priceEur": 25.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-040.jpg",
+      "sourceUrl": "https://www.bershka.com/it/pullover-in-maglia-a-trecce-collo-rotondo-c0p231228284.html?colorId=300",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-041",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Giubbotto Imbottito Con Cappuccio",
+      "priceEur": 45.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-041.jpg",
+      "sourceUrl": "https://www.bershka.com/it/giubbotto-imbottito-con-cappuccio-c0p226931280.html?colorId=830",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-042",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Giubbotto Imbottito Oversize Water Repellent",
+      "priceEur": 49.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-042.jpg",
+      "sourceUrl": "https://www.bershka.com/it/giubbotto-imbottito-oversize-water-repellent-c0p226926821.html?colorId=830",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-043",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Bershka Active — Giacca Imbottita Thermal Resistance & Water Repellent",
+      "priceEur": 59.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-043.jpg",
+      "sourceUrl": "https://www.bershka.com/it/giacca-imbottita-thermal-resistance-%26-water-repellent-c0p242989299.html?colorId=430",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-044",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Giacca Imbottita Oversize A Quadri Doppiopetto",
+      "priceEur": 49.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-044.jpg",
+      "sourceUrl": "https://www.bershka.com/it/giacca-imbottita-oversize-a-quadri-doppiopetto-c0p233109737.html?colorId=605",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-045",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Giubbotto Finta Pelle Double Face Reversibile",
+      "priceEur": 69.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-045.jpg",
+      "sourceUrl": "https://www.bershka.com/it/giubbotto-finta-pelle-double-face-reversibile-c0p229627734.html?colorId=717",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-046",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Giubbotto Imbottito Oversize A Quadri Water Repellent",
+      "priceEur": 45.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-046.jpg",
+      "sourceUrl": "https://www.bershka.com/it/giubbotto-imbottito-oversize-a-quadri-water-repellent-c0p228664603.html?colorId=700",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-047",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Giubbotto Imbottito Con Cappuccio",
+      "priceEur": 59.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-047.jpg",
+      "sourceUrl": "https://www.bershka.com/it/giubbotto-imbottito-con-cappuccio-c0p229396882.html?colorId=700",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-048",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Giubbotto Imbottito Voluminoso",
+      "priceEur": 59.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-048.jpg",
+      "sourceUrl": "https://www.bershka.com/it/giubbotto-imbottito-voluminoso-c0p230006391.html?colorId=323",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-049",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Felpa Cane Juicy Couture X Bershka",
+      "priceEur": 39.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-049.jpg",
+      "sourceUrl": "https://www.bershka.com/it/felpa-cane-juicy-couture-x-bershka-c0p230323013.html?colorId=800",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-050",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Bershka Series — Shorts In Tessuto Strutturato",
+      "priceEur": 29.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-050.jpg",
+      "sourceUrl": "https://www.bershka.com/it/shorts-in-tessuto-strutturato-c0p233408519.html?colorId=800",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-051",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Cappotto Lungo Morbido Al Tatto",
+      "priceEur": 35.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-051.jpg",
+      "sourceUrl": "https://www.bershka.com/it/cappotto-lungo-morbido-al-tatto-c0p229722976.html?colorId=800",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
     }
   ]
 }
