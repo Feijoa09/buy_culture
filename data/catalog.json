@@ -312254,6 +312254,710 @@
       "badge": "VS BEAUTY",
       "image": "https://www.victoriassecret.com/p/380x507/png/zz/26/07/07/22/112868017934_OM_F.jpg",
       "sourceUrl": "https://www.victoriassecret.com/it/vs/beauty-catalog/1128680100?brand=vs&collectionId=a2568284-edf0-4c2d-ba3b-f1458416816b&filter=subclass%3ABody+Mists&limit=180&orderBy=BSL&priceType=regular&productId=&size1=One+Size&size2=&stackId=cc972ed2-9a43-449e-8989-89d50e914101&genericId=11286801&choice=7934&product_position=20&stack_position=1&stack_count=1&dataSource=automated-collection"
+    },
+    {
+      "id": "vsb-4427911428",
+      "brandId": "victorias-secret-beauty",
+      "section": "cosmetics",
+      "name": "Intense Fragrance Lotion",
+      "category": "Victoria's Secret Beauty",
+      "priceEur": 22.99,
+      "sizes": [
+        "One Size"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS BEAUTY",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/25/11/13/00/112718527551_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/beauty-catalog/1127185200?brand=vs&collectionId=a2568284-edf0-4c2d-ba3b-f1458416816b&filter=subclass%3ALotion&limit=180&orderBy=BSL&priceType=regular&productId=&size1=One+Size&size2=&stackId=cc972ed2-9a43-449e-8989-89d50e914101&genericId=11271852&choice=7551&product_position=1&stack_position=1&stack_count=1&dataSource=automated-collection"
+    },
+    {
+      "id": "vsb-4401432527",
+      "brandId": "victorias-secret-beauty",
+      "section": "cosmetics",
+      "name": "Intense Fragrance Lotion",
+      "category": "Victoria's Secret Beauty",
+      "priceEur": 22.99,
+      "sizes": [
+        "One Size"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS BEAUTY",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/25/11/13/00/112718527543_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/beauty-catalog/1127185200?brand=vs&collectionId=a2568284-edf0-4c2d-ba3b-f1458416816b&filter=subclass%3ALotion&limit=180&orderBy=BSL&priceType=regular&productId=&size1=One+Size&size2=&stackId=cc972ed2-9a43-449e-8989-89d50e914101&genericId=11271852&choice=7543&product_position=2&stack_position=1&stack_count=1&dataSource=automated-collection"
+    },
+    {
+      "id": "vsb-9357421431",
+      "brandId": "victorias-secret-beauty",
+      "section": "cosmetics",
+      "name": "Intense Fragrance Lotion",
+      "category": "Victoria's Secret Beauty",
+      "priceEur": 22.99,
+      "sizes": [
+        "One Size"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS BEAUTY",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/25/11/13/00/112718527548_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/beauty-catalog/1127185200?brand=vs&collectionId=a2568284-edf0-4c2d-ba3b-f1458416816b&filter=subclass%3ALotion&limit=180&orderBy=BSL&priceType=regular&productId=&size1=One+Size&size2=&stackId=cc972ed2-9a43-449e-8989-89d50e914101&genericId=11271852&choice=7548&product_position=3&stack_position=1&stack_count=1&dataSource=automated-collection"
+    },
+    {
+      "id": "vsb-398264089",
+      "brandId": "victorias-secret-beauty",
+      "section": "cosmetics",
+      "name": "Intense Fragrance Lotion",
+      "category": "Victoria's Secret Beauty",
+      "priceEur": 22.99,
+      "sizes": [
+        "One Size"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS BEAUTY",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/25/11/13/00/112718527549_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/beauty-catalog/1127185200?brand=vs&collectionId=a2568284-edf0-4c2d-ba3b-f1458416816b&filter=subclass%3ALotion&limit=180&orderBy=BSL&priceType=regular&productId=&size1=One+Size&size2=&stackId=cc972ed2-9a43-449e-8989-89d50e914101&genericId=11271852&choice=7549&product_position=4&stack_position=1&stack_count=1&dataSource=automated-collection"
+    },
+    {
+      "id": "vsb-779332498",
+      "brandId": "victorias-secret-beauty",
+      "section": "cosmetics",
+      "name": "Lavender Cashmere Woods Hydrating Body Lotion",
+      "category": "Victoria's Secret Beauty",
+      "priceEur": 25.99,
+      "sizes": [
+        "One Size"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS BEAUTY",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/26/07/24/02/112868027934_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/beauty-catalog/1128680200?brand=vs&collectionId=a2568284-edf0-4c2d-ba3b-f1458416816b&filter=subclass%3ALotion&limit=180&orderBy=BSL&priceType=regular&productId=&size1=One+Size&size2=&stackId=cc972ed2-9a43-449e-8989-89d50e914101&genericId=11286802&choice=7934&product_position=5&stack_position=1&stack_count=1&dataSource=automated-collection"
+    },
+    {
+      "id": "vsb-8302239988",
+      "brandId": "victorias-secret-beauty",
+      "section": "cosmetics",
+      "name": "Classic Shimmer Fragrance Lotion",
+      "category": "Victoria's Secret Beauty",
+      "priceEur": 22.99,
+      "sizes": [
+        "One Size"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS BEAUTY",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/25/04/04/01/112591096579_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/beauty-catalog/5000011044?brand=vs&collectionId=a2568284-edf0-4c2d-ba3b-f1458416816b&filter=subclass%3ALotion&limit=180&orderBy=BSL&priceType=regular&productId=&size1=One+Size&size2=&stackId=cc972ed2-9a43-449e-8989-89d50e914101&genericId=11259109&choice=6579&product_position=6&stack_position=1&stack_count=1&dataSource=automated-collection"
+    },
+    {
+      "id": "vsb-1436589668",
+      "brandId": "victorias-secret-beauty",
+      "section": "cosmetics",
+      "name": "Classic Shimmer Fragrance Lotion",
+      "category": "Victoria's Secret Beauty",
+      "priceEur": 22.99,
+      "sizes": [
+        "One Size"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS BEAUTY",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/25/06/20/01/112670030037_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/beauty-catalog/5000011044?brand=vs&collectionId=a2568284-edf0-4c2d-ba3b-f1458416816b&filter=subclass%3ALotion&limit=180&orderBy=BSL&priceType=regular&productId=&size1=One+Size&size2=&stackId=cc972ed2-9a43-449e-8989-89d50e914101&genericId=11267003&choice=0037&product_position=7&stack_position=1&stack_count=1&dataSource=automated-collection"
+    },
+    {
+      "id": "vsb-7448295854",
+      "brandId": "victorias-secret-beauty",
+      "section": "cosmetics",
+      "name": "Classic Shimmer Fragrance Lotion",
+      "category": "Victoria's Secret Beauty",
+      "priceEur": 22.99,
+      "sizes": [
+        "One Size"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS BEAUTY",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/25/06/18/01/112670034285_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/beauty-catalog/5000011044?brand=vs&collectionId=a2568284-edf0-4c2d-ba3b-f1458416816b&filter=subclass%3ALotion&limit=180&orderBy=BSL&priceType=regular&productId=&size1=One+Size&size2=&stackId=cc972ed2-9a43-449e-8989-89d50e914101&genericId=11267003&choice=4285&product_position=8&stack_position=1&stack_count=1&dataSource=automated-collection"
+    },
+    {
+      "id": "vsb-262736125",
+      "brandId": "victorias-secret-beauty",
+      "section": "cosmetics",
+      "name": "Classic Shimmer Fragrance Lotion",
+      "category": "Victoria's Secret Beauty",
+      "priceEur": 22.99,
+      "sizes": [
+        "One Size"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS BEAUTY",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/25/04/05/01/112591093336_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/beauty-catalog/5000011044?brand=vs&collectionId=a2568284-edf0-4c2d-ba3b-f1458416816b&filter=subclass%3ALotion&limit=180&orderBy=BSL&priceType=regular&productId=&size1=One+Size&size2=&stackId=cc972ed2-9a43-449e-8989-89d50e914101&genericId=11259109&choice=3336&product_position=9&stack_position=1&stack_count=1&dataSource=automated-collection"
+    },
+    {
+      "id": "vsb-5650181545",
+      "brandId": "victorias-secret-beauty",
+      "section": "cosmetics",
+      "name": "Classic Shimmer Fragrance Lotion",
+      "category": "Victoria's Secret Beauty",
+      "priceEur": 22.99,
+      "sizes": [
+        "One Size"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS BEAUTY",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/25/04/05/01/112591094760_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/beauty-catalog/5000011044?brand=vs&collectionId=a2568284-edf0-4c2d-ba3b-f1458416816b&filter=subclass%3ALotion&limit=180&orderBy=BSL&priceType=regular&productId=&size1=One+Size&size2=&stackId=cc972ed2-9a43-449e-8989-89d50e914101&genericId=11259109&choice=4760&product_position=10&stack_position=1&stack_count=1&dataSource=automated-collection"
+    },
+    {
+      "id": "vsb-9217893048",
+      "brandId": "victorias-secret-beauty",
+      "section": "cosmetics",
+      "name": "Shimmer Fragrance Lotion",
+      "category": "Victoria's Secret Beauty",
+      "priceEur": 22.99,
+      "sizes": [
+        "One Size"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS BEAUTY",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/24/12/20/02/112579082017_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/beauty-catalog/5000011044?brand=vs&collectionId=a2568284-edf0-4c2d-ba3b-f1458416816b&filter=subclass%3ALotion&limit=180&orderBy=BSL&priceType=regular&productId=&size1=One+Size&size2=&stackId=cc972ed2-9a43-449e-8989-89d50e914101&genericId=11257908&choice=2017&product_position=11&stack_position=1&stack_count=1&dataSource=automated-collection"
+    },
+    {
+      "id": "vsb-7287871957",
+      "brandId": "victorias-secret-beauty",
+      "section": "cosmetics",
+      "name": "Shimmer Fragrance Lotion",
+      "category": "Victoria's Secret Beauty",
+      "priceEur": 22.99,
+      "sizes": [
+        "One Size"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS BEAUTY",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/24/12/19/03/112579087928_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/beauty-catalog/5000011044?brand=vs&collectionId=a2568284-edf0-4c2d-ba3b-f1458416816b&filter=subclass%3ALotion&limit=180&orderBy=BSL&priceType=regular&productId=&size1=One+Size&size2=&stackId=cc972ed2-9a43-449e-8989-89d50e914101&genericId=11257908&choice=7928&product_position=12&stack_position=1&stack_count=1&dataSource=automated-collection"
+    },
+    {
+      "id": "vsb-9825003689",
+      "brandId": "victorias-secret-beauty",
+      "section": "cosmetics",
+      "name": "Shimmer Fragrance Lotion",
+      "category": "Victoria's Secret Beauty",
+      "priceEur": 22.99,
+      "sizes": [
+        "One Size"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS BEAUTY",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/24/12/20/02/112579081340_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/beauty-catalog/5000011044?brand=vs&collectionId=a2568284-edf0-4c2d-ba3b-f1458416816b&filter=subclass%3ALotion&limit=180&orderBy=BSL&priceType=regular&productId=&size1=One+Size&size2=&stackId=cc972ed2-9a43-449e-8989-89d50e914101&genericId=11257908&choice=1340&product_position=13&stack_position=1&stack_count=1&dataSource=automated-collection"
+    },
+    {
+      "id": "vsb-8750981124",
+      "brandId": "victorias-secret-beauty",
+      "section": "cosmetics",
+      "name": "Shimmer Fragrance Lotion",
+      "category": "Victoria's Secret Beauty",
+      "priceEur": 22.99,
+      "sizes": [
+        "One Size"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS BEAUTY",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/24/12/20/02/112579088527_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/beauty-catalog/5000011044?brand=vs&collectionId=a2568284-edf0-4c2d-ba3b-f1458416816b&filter=subclass%3ALotion&limit=180&orderBy=BSL&priceType=regular&productId=&size1=One+Size&size2=&stackId=cc972ed2-9a43-449e-8989-89d50e914101&genericId=11257908&choice=8527&product_position=14&stack_position=1&stack_count=1&dataSource=automated-collection"
+    },
+    {
+      "id": "vsb-3863617101",
+      "brandId": "victorias-secret-beauty",
+      "section": "cosmetics",
+      "name": "Classic Fragrance Lotion",
+      "category": "Victoria's Secret Beauty",
+      "priceEur": 22.99,
+      "sizes": [
+        "One Size"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS BEAUTY",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/26/02/06/01/112807022067_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/beauty-catalog/1128070200?brand=vs&collectionId=a2568284-edf0-4c2d-ba3b-f1458416816b&filter=subclass%3ALotion&limit=180&orderBy=BSL&priceType=regular&productId=&size1=One+Size&size2=&stackId=cc972ed2-9a43-449e-8989-89d50e914101&genericId=11280702&choice=2067&product_position=15&stack_position=1&stack_count=1&dataSource=automated-collection"
+    },
+    {
+      "id": "vsb-6487325444",
+      "brandId": "victorias-secret-beauty",
+      "section": "cosmetics",
+      "name": "Victoria's Secret Fashion Show Shimmer Fragrance Lotion",
+      "category": "Victoria's Secret Beauty",
+      "priceEur": 25.99,
+      "sizes": [
+        "One Size"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS BEAUTY",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/26/09/28/02/112870018256_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/beauty-catalog/1128700100?brand=vs&collectionId=a2568284-edf0-4c2d-ba3b-f1458416816b&filter=subclass%3ALotion&limit=180&orderBy=BSL&priceType=regular&productId=&size1=One+Size&size2=&stackId=cc972ed2-9a43-449e-8989-89d50e914101&genericId=11287001&choice=8256&product_position=17&stack_position=1&stack_count=1&dataSource=automated-collection"
+    },
+    {
+      "id": "vsb-6567683888",
+      "brandId": "victorias-secret-beauty",
+      "section": "cosmetics",
+      "name": "Victoria's Secret Fashion Show Shimmer Fragrance Lotion",
+      "category": "Victoria's Secret Beauty",
+      "priceEur": 25.99,
+      "sizes": [
+        "One Size"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS BEAUTY",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/26/09/28/02/112870018253_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/beauty-catalog/1128700100?brand=vs&collectionId=a2568284-edf0-4c2d-ba3b-f1458416816b&filter=subclass%3ALotion&limit=180&orderBy=BSL&priceType=regular&productId=&size1=One+Size&size2=&stackId=cc972ed2-9a43-449e-8989-89d50e914101&genericId=11287001&choice=8253&product_position=18&stack_position=1&stack_count=1&dataSource=automated-collection"
+    },
+    {
+      "id": "vsb-3642679129",
+      "brandId": "victorias-secret-beauty",
+      "section": "cosmetics",
+      "name": "18 Scents",
+      "category": "Victoria's Secret Beauty",
+      "priceEur": 27.99,
+      "sizes": [
+        "One Size"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS BEAUTY",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/25/10/30/01/112751013882_OF_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/beauty-catalog/5000006636?brand=vs&collectionId=a2568284-edf0-4c2d-ba3b-f1458416816b&filter=subclass%3ALotion&limit=180&orderBy=BSL&priceType=regular&productId=&size1=One+Size&size2=&stackId=cc972ed2-9a43-449e-8989-89d50e914101&genericId=11275101&choice=3882&product_position=19&stack_position=1&stack_count=1&dataSource=automated-collection"
+    },
+    {
+      "id": "vsb-3712944252",
+      "brandId": "victorias-secret-beauty",
+      "section": "cosmetics",
+      "name": "Tease Crème Cloud Fine Fragrance Lotion — 18 Scents",
+      "category": "Victoria's Secret Beauty",
+      "priceEur": 27.99,
+      "sizes": [
+        "One Size"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS BEAUTY",
+      "image": "https://www.victoriassecret.com/p/380x507/tif/24/19/2419e540f6634307a70065fc03287b8b/111903962538_OF_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/beauty-catalog/5000006636?brand=vs&collectionId=a2568284-edf0-4c2d-ba3b-f1458416816b&filter=subclass%3ALotion&limit=180&orderBy=BSL&priceType=regular&productId=&size1=One+Size&size2=&stackId=cc972ed2-9a43-449e-8989-89d50e914101&genericId=11274708&choice=2538&product_position=20&stack_position=1&stack_count=1&dataSource=automated-collection"
+    },
+    {
+      "id": "vsb-9041902793",
+      "brandId": "victorias-secret-beauty",
+      "section": "cosmetics",
+      "name": "Classic Fragrance Lotion — 3 Scents",
+      "category": "Victoria's Secret Beauty",
+      "priceEur": 22.99,
+      "sizes": [
+        "One Size"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS BEAUTY",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/25/04/05/01/112595216582_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/beauty-catalog/1125952100?brand=vs&collectionId=a2568284-edf0-4c2d-ba3b-f1458416816b&filter=subclass%3ALotion&limit=180&orderBy=BSL&priceType=regular&productId=&size1=One+Size&size2=&stackId=cc972ed2-9a43-449e-8989-89d50e914101&genericId=11259521&choice=6582&product_position=49&stack_position=1&stack_count=1&dataSource=automated-collection"
+    },
+    {
+      "id": "vsb-5011417253",
+      "brandId": "victorias-secret-beauty",
+      "section": "cosmetics",
+      "name": "Brulee Fragrance Lotion",
+      "category": "Victoria's Secret Beauty",
+      "priceEur": 22.99,
+      "sizes": [
+        "One Size"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS BEAUTY",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/25/07/03/01/112650029817_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/beauty-catalog/1126500200?brand=vs&collectionId=a2568284-edf0-4c2d-ba3b-f1458416816b&filter=subclass%3ALotion&limit=180&orderBy=BSL&priceType=regular&productId=&size1=One+Size&size2=&stackId=cc972ed2-9a43-449e-8989-89d50e914101&genericId=11265002&choice=9817&product_position=50&stack_position=1&stack_count=1&dataSource=automated-collection"
+    },
+    {
+      "id": "vsb-4133858359",
+      "brandId": "victorias-secret-beauty",
+      "section": "cosmetics",
+      "name": "Classic Fragrance Lotion — 3 Scents",
+      "category": "Victoria's Secret Beauty",
+      "priceEur": 22.99,
+      "sizes": [
+        "One Size"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS BEAUTY",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/25/04/05/01/112595216580_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/beauty-catalog/1125952100?brand=vs&collectionId=a2568284-edf0-4c2d-ba3b-f1458416816b&filter=subclass%3ALotion&limit=180&orderBy=BSL&priceType=regular&productId=&size1=One+Size&size2=&stackId=cc972ed2-9a43-449e-8989-89d50e914101&genericId=11259521&choice=6580&product_position=51&stack_position=1&stack_count=1&dataSource=automated-collection"
+    },
+    {
+      "id": "vsb-4803467514",
+      "brandId": "victorias-secret-beauty",
+      "section": "cosmetics",
+      "name": "Classic Fragrance Lotion",
+      "category": "Victoria's Secret Beauty",
+      "priceEur": 22.99,
+      "sizes": [
+        "One Size"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS BEAUTY",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/25/02/06/02/112592023336_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/beauty-catalog/5000011042?brand=vs&collectionId=a2568284-edf0-4c2d-ba3b-f1458416816b&filter=subclass%3ALotion&limit=180&orderBy=BSL&priceType=regular&productId=&size1=One+Size&size2=&stackId=cc972ed2-9a43-449e-8989-89d50e914101&genericId=11259202&choice=3336&product_position=52&stack_position=1&stack_count=1&dataSource=automated-collection"
+    },
+    {
+      "id": "vsb-3025878002",
+      "brandId": "victorias-secret-beauty",
+      "section": "cosmetics",
+      "name": "Classic Fragrance Lotion",
+      "category": "Victoria's Secret Beauty",
+      "priceEur": 22.99,
+      "sizes": [
+        "One Size"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS BEAUTY",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/25/02/06/02/112592024760_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/beauty-catalog/5000011042?brand=vs&collectionId=a2568284-edf0-4c2d-ba3b-f1458416816b&filter=subclass%3ALotion&limit=180&orderBy=BSL&priceType=regular&productId=&size1=One+Size&size2=&stackId=cc972ed2-9a43-449e-8989-89d50e914101&genericId=11259202&choice=4760&product_position=53&stack_position=1&stack_count=1&dataSource=automated-collection"
+    },
+    {
+      "id": "vsb-909139851",
+      "brandId": "victorias-secret-beauty",
+      "section": "cosmetics",
+      "name": "Classic Fragrance Lotion",
+      "category": "Victoria's Secret Beauty",
+      "priceEur": 22.99,
+      "sizes": [
+        "One Size"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS BEAUTY",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/25/02/06/02/112592022017_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/beauty-catalog/5000011042?brand=vs&collectionId=a2568284-edf0-4c2d-ba3b-f1458416816b&filter=subclass%3ALotion&limit=180&orderBy=BSL&priceType=regular&productId=&size1=One+Size&size2=&stackId=cc972ed2-9a43-449e-8989-89d50e914101&genericId=11259202&choice=2017&product_position=54&stack_position=1&stack_count=1&dataSource=automated-collection"
+    },
+    {
+      "id": "vsb-9880689742",
+      "brandId": "victorias-secret-beauty",
+      "section": "cosmetics",
+      "name": "Classic Fragrance Lotion",
+      "category": "Victoria's Secret Beauty",
+      "priceEur": 22.99,
+      "sizes": [
+        "One Size"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS BEAUTY",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/25/02/06/02/112592027928_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/beauty-catalog/5000011042?brand=vs&collectionId=a2568284-edf0-4c2d-ba3b-f1458416816b&filter=subclass%3ALotion&limit=180&orderBy=BSL&priceType=regular&productId=&size1=One+Size&size2=&stackId=cc972ed2-9a43-449e-8989-89d50e914101&genericId=11259202&choice=7928&product_position=55&stack_position=1&stack_count=1&dataSource=automated-collection"
+    },
+    {
+      "id": "vsb-5376484335",
+      "brandId": "victorias-secret-beauty",
+      "section": "cosmetics",
+      "name": "Classic Fragrance Lotion",
+      "category": "Victoria's Secret Beauty",
+      "priceEur": 22.99,
+      "sizes": [
+        "One Size"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS BEAUTY",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/25/02/06/02/112592021340_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/beauty-catalog/5000011042?brand=vs&collectionId=a2568284-edf0-4c2d-ba3b-f1458416816b&filter=subclass%3ALotion&limit=180&orderBy=BSL&priceType=regular&productId=&size1=One+Size&size2=&stackId=cc972ed2-9a43-449e-8989-89d50e914101&genericId=11259202&choice=1340&product_position=56&stack_position=1&stack_count=1&dataSource=automated-collection"
+    },
+    {
+      "id": "vsb-5419115760",
+      "brandId": "victorias-secret-beauty",
+      "section": "cosmetics",
+      "name": "Top Seller — Classic Fragrance Lotion",
+      "category": "Victoria's Secret Beauty",
+      "priceEur": 22.99,
+      "sizes": [
+        "One Size"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS BEAUTY",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/25/02/12/00/112592028527_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/beauty-catalog/5000011042?brand=vs&collectionId=a2568284-edf0-4c2d-ba3b-f1458416816b&filter=subclass%3ALotion&limit=180&orderBy=BSL&priceType=regular&productId=&size1=One+Size&size2=&stackId=cc972ed2-9a43-449e-8989-89d50e914101&genericId=11259202&choice=8527&product_position=57&stack_position=1&stack_count=1&dataSource=automated-collection"
+    },
+    {
+      "id": "vsb-5279992292",
+      "brandId": "victorias-secret-beauty",
+      "section": "cosmetics",
+      "name": "Brulee Fragrance Lotion",
+      "category": "Victoria's Secret Beauty",
+      "priceEur": 22.99,
+      "sizes": [
+        "One Size"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS BEAUTY",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/25/06/25/23/112650029818_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/beauty-catalog/1126500200?brand=vs&collectionId=a2568284-edf0-4c2d-ba3b-f1458416816b&filter=subclass%3ALotion&limit=180&orderBy=BSL&priceType=regular&productId=&size1=One+Size&size2=&stackId=cc972ed2-9a43-449e-8989-89d50e914101&genericId=11265002&choice=9818&product_position=58&stack_position=1&stack_count=1&dataSource=automated-collection"
+    },
+    {
+      "id": "vsb-3144678266",
+      "brandId": "victorias-secret-beauty",
+      "section": "cosmetics",
+      "name": "Brulee Fragrance Lotion",
+      "category": "Victoria's Secret Beauty",
+      "priceEur": 22.99,
+      "sizes": [
+        "One Size"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS BEAUTY",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/25/06/25/23/112650029819_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/beauty-catalog/1126500200?brand=vs&collectionId=a2568284-edf0-4c2d-ba3b-f1458416816b&filter=subclass%3ALotion&limit=180&orderBy=BSL&priceType=regular&productId=&size1=One+Size&size2=&stackId=cc972ed2-9a43-449e-8989-89d50e914101&genericId=11265002&choice=9819&product_position=59&stack_position=1&stack_count=1&dataSource=automated-collection"
+    },
+    {
+      "id": "vsb-5126406869",
+      "brandId": "victorias-secret-beauty",
+      "section": "cosmetics",
+      "name": "Brulee Fragrance Lotion",
+      "category": "Victoria's Secret Beauty",
+      "priceEur": 22.99,
+      "sizes": [
+        "One Size"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS BEAUTY",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/25/07/23/02/112650027012_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/beauty-catalog/1126500200?brand=vs&collectionId=a2568284-edf0-4c2d-ba3b-f1458416816b&filter=subclass%3ALotion&limit=180&orderBy=BSL&priceType=regular&productId=&size1=One+Size&size2=&stackId=cc972ed2-9a43-449e-8989-89d50e914101&genericId=11265002&choice=7012&product_position=60&stack_position=1&stack_count=1&dataSource=automated-collection"
+    },
+    {
+      "id": "vsb-633624877",
+      "brandId": "victorias-secret-beauty",
+      "section": "cosmetics",
+      "name": "Brulee Fragrance Lotion",
+      "category": "Victoria's Secret Beauty",
+      "priceEur": 22.99,
+      "sizes": [
+        "One Size"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS BEAUTY",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/25/07/03/01/112650029820_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/beauty-catalog/1126500200?brand=vs&collectionId=a2568284-edf0-4c2d-ba3b-f1458416816b&filter=subclass%3ALotion&limit=180&orderBy=BSL&priceType=regular&productId=&size1=One+Size&size2=&stackId=cc972ed2-9a43-449e-8989-89d50e914101&genericId=11265002&choice=9820&product_position=61&stack_position=1&stack_count=1&dataSource=automated-collection"
+    },
+    {
+      "id": "vsb-501488973",
+      "brandId": "victorias-secret-beauty",
+      "section": "cosmetics",
+      "name": "Shimmer Body Lotion",
+      "category": "Victoria's Secret Beauty",
+      "priceEur": 22.99,
+      "sizes": [
+        "One Size"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS BEAUTY",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/23/12/22/01/112285073336_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/beauty-catalog/1122850700?brand=vs&collectionId=a2568284-edf0-4c2d-ba3b-f1458416816b&filter=subclass%3ALotion&limit=180&orderBy=BSL&priceType=regular&productId=&size1=One+Size&size2=&stackId=cc972ed2-9a43-449e-8989-89d50e914101&genericId=11228507&choice=3336&product_position=62&stack_position=1&stack_count=1&dataSource=automated-collection"
+    },
+    {
+      "id": "vsb-404235481",
+      "brandId": "victorias-secret-beauty",
+      "section": "cosmetics",
+      "name": "Classic Fragrance Lotion — 3 Scents",
+      "category": "Victoria's Secret Beauty",
+      "priceEur": 22.99,
+      "sizes": [
+        "One Size"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS BEAUTY",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/25/04/05/01/112595216579_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/beauty-catalog/1125952100?brand=vs&collectionId=a2568284-edf0-4c2d-ba3b-f1458416816b&filter=subclass%3ALotion&limit=180&orderBy=BSL&priceType=regular&productId=&size1=One+Size&size2=&stackId=cc972ed2-9a43-449e-8989-89d50e914101&genericId=11259521&choice=6579&product_position=63&stack_position=1&stack_count=1&dataSource=automated-collection"
+    },
+    {
+      "id": "vsb-8916791210",
+      "brandId": "victorias-secret-beauty",
+      "section": "cosmetics",
+      "name": "Classic Fragrance Lotion",
+      "category": "Victoria's Secret Beauty",
+      "priceEur": 22.99,
+      "sizes": [
+        "One Size"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS BEAUTY",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/25/02/12/00/112592020037_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/beauty-catalog/5000011042?brand=vs&collectionId=a2568284-edf0-4c2d-ba3b-f1458416816b&filter=subclass%3ALotion&limit=180&orderBy=BSL&priceType=regular&productId=&size1=One+Size&size2=&stackId=cc972ed2-9a43-449e-8989-89d50e914101&genericId=11259202&choice=0037&product_position=64&stack_position=1&stack_count=1&dataSource=automated-collection"
+    },
+    {
+      "id": "vsb-5742350702",
+      "brandId": "victorias-secret-beauty",
+      "section": "cosmetics",
+      "name": "Classic Fragrance Lotion",
+      "category": "Victoria's Secret Beauty",
+      "priceEur": 22.99,
+      "sizes": [
+        "One Size"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS BEAUTY",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/25/02/20/23/112592024285_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/beauty-catalog/5000011042?brand=vs&collectionId=a2568284-edf0-4c2d-ba3b-f1458416816b&filter=subclass%3ALotion&limit=180&orderBy=BSL&priceType=regular&productId=&size1=One+Size&size2=&stackId=cc972ed2-9a43-449e-8989-89d50e914101&genericId=11259202&choice=4285&product_position=65&stack_position=1&stack_count=1&dataSource=automated-collection"
+    },
+    {
+      "id": "vsb-7017272866",
+      "brandId": "victorias-secret-beauty",
+      "section": "cosmetics",
+      "name": "Very Sexy Scarlet Travel Fine Fragrance Lotion",
+      "category": "Victoria's Secret Beauty",
+      "priceEur": 16.99,
+      "sizes": [
+        "One Size"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS BEAUTY",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/25/09/16/01/112615166854_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/beauty-catalog/1126151600?brand=vs&collectionId=a2568284-edf0-4c2d-ba3b-f1458416816b&filter=subclass%3ALotion&limit=180&orderBy=BSL&priceType=regular&productId=&size1=One+Size&size2=&stackId=cc972ed2-9a43-449e-8989-89d50e914101&genericId=11261516&choice=6854&product_position=66&stack_position=1&stack_count=1&dataSource=automated-collection"
+    },
+    {
+      "id": "vsb-6492030334",
+      "brandId": "victorias-secret-beauty",
+      "section": "cosmetics",
+      "name": "Hydrating Body Lotion — 4 Scents",
+      "category": "Victoria's Secret Beauty",
+      "priceEur": 25.99,
+      "sizes": [
+        "One Size"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS BEAUTY",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/25/12/18/23/112585076818_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/beauty-catalog/1125850700?brand=vs&collectionId=a2568284-edf0-4c2d-ba3b-f1458416816b&filter=subclass%3ALotion&limit=180&orderBy=BSL&priceType=regular&productId=&size1=One+Size&size2=&stackId=cc972ed2-9a43-449e-8989-89d50e914101&genericId=11258507&choice=6818&product_position=67&stack_position=1&stack_count=1&dataSource=automated-collection"
+    },
+    {
+      "id": "vsb-8441845067",
+      "brandId": "victorias-secret-beauty",
+      "section": "cosmetics",
+      "name": "Hydrating Body Lotion — 4 Scents",
+      "category": "Victoria's Secret Beauty",
+      "priceEur": 25.99,
+      "sizes": [
+        "One Size"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS BEAUTY",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/25/12/18/23/112585076841_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/beauty-catalog/1125850700?brand=vs&collectionId=a2568284-edf0-4c2d-ba3b-f1458416816b&filter=subclass%3ALotion&limit=180&orderBy=BSL&priceType=regular&productId=&size1=One+Size&size2=&stackId=cc972ed2-9a43-449e-8989-89d50e914101&genericId=11258507&choice=6841&product_position=68&stack_position=1&stack_count=1&dataSource=automated-collection"
+    },
+    {
+      "id": "vsb-5708249049",
+      "brandId": "victorias-secret-beauty",
+      "section": "cosmetics",
+      "name": "Hydrating Body Lotion — 4 Scents",
+      "category": "Victoria's Secret Beauty",
+      "priceEur": 25.99,
+      "sizes": [
+        "One Size"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS BEAUTY",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/25/12/18/23/112585073032_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/beauty-catalog/1125850700?brand=vs&collectionId=a2568284-edf0-4c2d-ba3b-f1458416816b&filter=subclass%3ALotion&limit=180&orderBy=BSL&priceType=regular&productId=&size1=One+Size&size2=&stackId=cc972ed2-9a43-449e-8989-89d50e914101&genericId=11258507&choice=3032&product_position=69&stack_position=1&stack_count=1&dataSource=automated-collection"
+    },
+    {
+      "id": "vsb-374833718",
+      "brandId": "victorias-secret-beauty",
+      "section": "cosmetics",
+      "name": "Hydrating Body Lotion — 4 Scents",
+      "category": "Victoria's Secret Beauty",
+      "priceEur": 25.99,
+      "sizes": [
+        "One Size"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS BEAUTY",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/26/01/06/02/112585076846_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/beauty-catalog/1125850700?brand=vs&collectionId=a2568284-edf0-4c2d-ba3b-f1458416816b&filter=subclass%3ALotion&limit=180&orderBy=BSL&priceType=regular&productId=&size1=One+Size&size2=&stackId=cc972ed2-9a43-449e-8989-89d50e914101&genericId=11258507&choice=6846&product_position=70&stack_position=1&stack_count=1&dataSource=automated-collection"
+    },
+    {
+      "id": "vsb-9099645973",
+      "brandId": "victorias-secret-beauty",
+      "section": "cosmetics",
+      "name": "Low Stock — Body Lotion",
+      "category": "Victoria's Secret Beauty",
+      "priceEur": 22.99,
+      "sizes": [
+        "One Size"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS BEAUTY",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/24/04/30/09/112145536582_OF_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/beauty-catalog/5000006641?brand=vs&collectionId=a2568284-edf0-4c2d-ba3b-f1458416816b&filter=subclass%3ALotion&limit=180&orderBy=BSL&priceType=regular&productId=&size1=One+Size&size2=&stackId=cc972ed2-9a43-449e-8989-89d50e914101&genericId=11214553&choice=6582&product_position=71&stack_position=1&stack_count=1&dataSource=automated-collection&categoryOne=Low+Stock"
+    },
+    {
+      "id": "vsb-1478046650",
+      "brandId": "victorias-secret-beauty",
+      "section": "cosmetics",
+      "name": "Very Sexy Travel Fine Fragrance Lotion",
+      "category": "Victoria's Secret Beauty",
+      "priceEur": 16.99,
+      "sizes": [
+        "One Size"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS BEAUTY",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/25/09/25/01/112615142068_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/beauty-catalog/1126151400?brand=vs&collectionId=a2568284-edf0-4c2d-ba3b-f1458416816b&filter=subclass%3ALotion&limit=180&orderBy=BSL&priceType=regular&productId=&size1=One+Size&size2=&stackId=cc972ed2-9a43-449e-8989-89d50e914101&genericId=11261514&choice=2068&product_position=72&stack_position=1&stack_count=1&dataSource=automated-collection"
+    },
+    {
+      "id": "vsb-5376326053",
+      "brandId": "victorias-secret-beauty",
+      "section": "cosmetics",
+      "name": "Low Stock",
+      "category": "Victoria's Secret Beauty",
+      "priceEur": 27.99,
+      "sizes": [
+        "One Size"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "VS BEAUTY",
+      "image": "https://www.victoriassecret.com/p/380x507/png/zz/25/04/08/04/112603253882_OM_F.jpg",
+      "sourceUrl": "https://www.victoriassecret.com/it/vs/beauty-catalog/1126032500?brand=vs&collectionId=a2568284-edf0-4c2d-ba3b-f1458416816b&filter=subclass%3ALotion&limit=180&orderBy=BSL&priceType=regular&productId=&size1=One+Size&size2=&stackId=cc972ed2-9a43-449e-8989-89d50e914101&genericId=11260325&choice=3882&product_position=73&stack_position=1&stack_count=1&dataSource=automated-collection&categoryOne=Low+Stock"
     }
   ]
 }
