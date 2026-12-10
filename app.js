@@ -455,7 +455,7 @@
         </h2>
         <div style="display: flex; align-items: baseline; gap: 14px; padding: 10px 0; border-top: 1px solid var(--hairline); border-bottom: 1px solid var(--hairline);">
           <span style="font-size: 24px; font-weight: 600;">${formatEur(prod.priceEur)}</span>
-          <span style="font-size: 13px; color: var(--black-soft);">= ${formatRub(rub)} (курс ${s.eurToRub || 110} ₽ · доставка ${s.shippingPerKgRub ?? 560} ₽/кг · от ${s.minOrderEur ?? 50} €)</span>
+          <span style="font-size: 13px; color: var(--black-soft);">= ${formatRub(rub)} (заказ от ${s.minOrderEur ?? 50} €)</span>
         </div>
         <p style="margin: 0; font-size: 14px; color: var(--black-soft); line-height: 1.6;">
           ${escapeHtml(prod.description || "Оригинальный товар из официального европейского бутика.")}
