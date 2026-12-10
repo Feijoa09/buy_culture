@@ -104,6 +104,12 @@
       "section": "clothing",
       "country": "Италия · Европа",
       "tagline": "Премиальный athleisure, леггинсы, топы и худи"
+    },
+    {
+      "id": "cos",
+      "name": "COS",
+      "section": "clothing",
+      "description": "Минимализм и архитектура силуэта (cos.com/it-it)"
     }
   ],
   "products": [
@@ -308459,6 +308465,196 @@
       "image": "https://cdn.shopify.com/s/files/1/2185/2813/files/W3924RG_06882_b2_s1_a1_dWT26_m191.jpg?v=1793637843",
       "sourceUrl": "https://www.aloyoga.com/it-it/products/w3924rg-cropped-accolade-crewneck-frosted-pearl",
       "description": "Оригинал Alo Yoga (Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "cos-2444182588",
+      "brandId": "cos",
+      "section": "clothing",
+      "name": "GIACCA IN SHEARLING BICOLORE",
+      "category": "COS",
+      "priceEur": 850.0,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "COS IT",
+      "image": "https://media.cos.com/assets/001/a9/32/a932d24a532101c6a67a2d2aa753a7e2f3c078b5_xxl-1.jpg?imwidth=1536",
+      "sourceUrl": "https://www.cos.com/it-it/women/womenswear/coatsjackets/croppedjackets/product/two-tone-shearling-jacket-beige-black-1360503001"
+    },
+    {
+      "id": "cos-1549182068",
+      "brandId": "cos",
+      "section": "clothing",
+      "name": "BLAZER SARTORIALE DRAPPEGGIATO IN MISTO LANA",
+      "category": "COS",
+      "priceEur": 229.0,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "COS IT",
+      "image": "https://media.cos.com/assets/001/12/2d/122d85f12337c393cd79f75dd58a10a8269aedc4_xxl-1.jpg?imwidth=1260",
+      "sourceUrl": "https://www.cos.com/it-it/women/womenswear/coatsjackets/jackets/product/tailored-draped-wool-blend-blazer-navy-1360701001"
+    },
+    {
+      "id": "cos-7722784039",
+      "brandId": "cos",
+      "section": "clothing",
+      "name": "ABITO IN RASO CON BORDO IN PIZZO",
+      "category": "COS",
+      "priceEur": 129.0,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "COS IT",
+      "image": "https://media.cos.com/assets/001/06/21/062168901e116190165380704bf988138bdd78b3_xxl-1.jpg?imwidth=1260",
+      "sourceUrl": "https://www.cos.com/it-it/women/womenswear/dresses/mididresses/product/lace-trimmed-satin-slip-dress-bordeaux-1362942001"
+    },
+    {
+      "id": "cos-4169828882",
+      "brandId": "cos",
+      "section": "clothing",
+      "name": "PANTALONI IN PIZZO CON DETTAGLI IN RASO",
+      "category": "COS",
+      "priceEur": 180.0,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "COS IT",
+      "image": "https://media.cos.com/assets/001/a4/46/a446d3eed3996d1f52269b871bb7a2db36a2ca2a_xxl-1.jpg?imwidth=1260",
+      "sourceUrl": "https://www.cos.com/it-it/women/womenswear/trousers/straight-fit/product/satin-detail-lace-trousers-dark-brown-1368654001"
+    },
+    {
+      "id": "cos-2346352619",
+      "brandId": "cos",
+      "section": "clothing",
+      "name": "Pantaloni barrel in scuba",
+      "category": "COS",
+      "priceEur": 80.0,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "COS IT",
+      "image": "https://media.cos.com/assets/001/1f/8a/1f8a46f9d6c8a0cd2bd3a4c10629ac5cfcf5fe27_xxl-1.jpg?imwidth=1260",
+      "sourceUrl": "https://www.cos.com/it-it/women/womenswear/trousers/balloon/product/scuba-barrel-leg-trousers-black-1372951001"
+    },
+    {
+      "id": "cos-9277456789",
+      "brandId": "cos",
+      "section": "clothing",
+      "name": "Maglione polo in lana e alpaca con mezza cerniera",
+      "category": "COS",
+      "priceEur": 120.0,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "COS IT",
+      "image": "https://media.cos.com/assets/001/7a/6f/7a6fa870aabd84556276ccd5e673b6cd7cc61590_xxl-1.jpg?imwidth=1260",
+      "sourceUrl": "https://www.cos.com/it-it/women/womenswear/knitwear/jumpers/product/wool-alpaca-half-zip-polo-jumper-chocolate-mlange-1377421002"
+    },
+    {
+      "id": "cos-9852103455",
+      "brandId": "cos",
+      "section": "clothing",
+      "name": "Giacca in puro cashmere spazzolato con cerniera",
+      "category": "COS",
+      "priceEur": 349.0,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "COS IT",
+      "image": "https://media.cos.com/assets/001/fd/98/fd980207d5501f63673e86677920fe334d79952a_xxl-1.jpg?imwidth=1260",
+      "sourceUrl": "https://www.cos.com/it-it/women/womenswear/coatsjackets/jackets/product/brushed-pure-cashmere-zip-up-jacket-brown-mlange-1369734002"
+    },
+    {
+      "id": "cos-3249237115",
+      "brandId": "cos",
+      "section": "clothing",
+      "name": "Orecchini a mezzo cerchio chunky",
+      "category": "COS",
+      "priceEur": 25.0,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "COS IT",
+      "image": "https://media.cos.com/assets/001/80/ac/80ac7802b718824d43a473a1d08e7a5006a21de5_xxl-1.jpg?imwidth=1260",
+      "sourceUrl": "https://www.cos.com/it-it/women/accessories/jewellery/earrings/product/chunky-half-hoop-earrings-gold-1379656002"
+    },
+    {
+      "id": "cos-7656378942",
+      "brandId": "cos",
+      "section": "clothing",
+      "name": "Felpa in scuba dalle linee arrotondate",
+      "category": "COS",
+      "priceEur": 80.0,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "COS IT",
+      "image": "https://media.cos.com/assets/001/e3/ce/e3ce3206a5c064bb639f4cba8374b178d44b6027_xxl-1.jpg?imwidth=1260",
+      "sourceUrl": "https://www.cos.com/it-it/women/womenswear/tops/sweatshirts/product/rounded-scuba-sweatshirt-black-1372950001"
+    },
+    {
+      "id": "cos-3004400370",
+      "brandId": "cos",
+      "section": "clothing",
+      "name": "Giacca in shearling con sciarpa",
+      "category": "COS",
+      "priceEur": 700.0,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "",
+      "inStock": true,
+      "badge": "COS IT",
+      "image": "https://media.cos.com/assets/001/2d/79/2d791c9726495d18d1c1690d1b52ea0e27d66498_xxl-1.jpg?imwidth=1260",
+      "sourceUrl": "https://www.cos.com/it-it/women/womenswear/coatsjackets/jackets/product/scarf-detail-shearling-jacket-auburn-1368662001"
     }
   ]
 }
