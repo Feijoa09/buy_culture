@@ -81,25 +81,7 @@
       ],
       "image": "assets/uploads/zara-621369268.jpg",
       "sourceUrl": "https://www.zara.com/it/en/wool-blend-coat-with-detachable-faux-fur-regular-collar-p02971319.html",
-      "description": "Бестселлер из римского бутика Zara (оригинал с чеком)."
-    },
-    {
-      "id": "zara-621369273",
-      "section": "clothing",
-      "brandId": "zara",
-      "name": "Satin Lapel Blazer",
-      "priceEur": 59.95,
-      "origin": "Рим",
-      "availability": "in_stock",
-      "sizes": [
-        "XS",
-        "S",
-        "M",
-        "L"
-      ],
-      "image": "assets/uploads/zara-621369273.jpg",
-      "sourceUrl": "https://www.zara.com/it/en/satin-lapel-blazer-p08004593.html",
-      "description": "Бестселлер из римского бутика Zara (оригинал с чеком)."
+      "description": "Оригинал из римского бутика Zara (с чеком)."
     },
     {
       "id": "zara-620977795",
@@ -117,7 +99,25 @@
       ],
       "image": "assets/uploads/zara-620977795.jpg",
       "sourceUrl": "https://www.zara.com/it/en/ribbed-knit-balaclava-p03921212.html",
-      "description": "Бестселлер из римского бутика Zara (оригинал с чеком)."
+      "description": "Оригинал из римского бутика Zara (с чеком)."
+    },
+    {
+      "id": "zara-621369273",
+      "section": "clothing",
+      "brandId": "zara",
+      "name": "Satin Lapel Blazer",
+      "priceEur": 59.95,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/zara-621369273.jpg",
+      "sourceUrl": "https://www.zara.com/it/en/satin-lapel-blazer-p08004593.html",
+      "description": "Оригинал из римского бутика Zara (с чеком)."
     },
     {
       "id": "zara-621489205",
@@ -135,7 +135,7 @@
       ],
       "image": "assets/uploads/zara-621489205.jpg",
       "sourceUrl": "https://www.zara.com/it/en/long-wool-blend-coat-with-belt-p02745319.html",
-      "description": "Бестселлер из римского бутика Zara (оригинал с чеком)."
+      "description": "Оригинал из римского бутика Zara (с чеком)."
     },
     {
       "id": "zara-621489183",
@@ -153,7 +153,7 @@
       ],
       "image": "assets/uploads/zara-621489183.jpg",
       "sourceUrl": "https://www.zara.com/it/en/reversible-double-faced-jacket-p08073251.html",
-      "description": "Бестселлер из римского бутика Zara (оригинал с чеком)."
+      "description": "Оригинал из римского бутика Zara (с чеком)."
     },
     {
       "id": "zara-621369262",
@@ -171,7 +171,7 @@
       ],
       "image": "assets/uploads/zara-621369262.jpg",
       "sourceUrl": "https://www.zara.com/it/en/sequin-and-feather-shirt-p02896995.html",
-      "description": "Бестселлер из римского бутика Zara (оригинал с чеком)."
+      "description": "Оригинал из римского бутика Zara (с чеком)."
     },
     {
       "id": "zara-621589223",
@@ -189,7 +189,7 @@
       ],
       "image": "assets/uploads/zara-621589223.jpg",
       "sourceUrl": "https://www.zara.com/it/en/zw-collection-wool-blend-belted-coat-p07201754.html",
-      "description": "Бестселлер из римского бутика Zara (оригинал с чеком)."
+      "description": "Оригинал из римского бутика Zara (с чеком)."
     },
     {
       "id": "zara-621369276",
@@ -207,7 +207,7 @@
       ],
       "image": "assets/uploads/zara-621369276.jpg",
       "sourceUrl": "https://www.zara.com/it/en/trousers-with-satin-side-stripe-p08006593.html",
-      "description": "Бестселлер из римского бутика Zara (оригинал с чеком)."
+      "description": "Оригинал из римского бутика Zara (с чеком)."
     },
     {
       "id": "zara-621369264",
@@ -225,7 +225,7 @@
       ],
       "image": "assets/uploads/zara-621369264.jpg",
       "sourceUrl": "https://www.zara.com/it/en/jacquard-trousers-with-fringed-belt-p01165231.html",
-      "description": "Бестселлер из римского бутика Zara (оригинал с чеком)."
+      "description": "Оригинал из римского бутика Zara (с чеком)."
     },
     {
       "id": "zara-605269981",
@@ -243,7 +243,7 @@
       ],
       "image": "assets/uploads/zara-605269981.jpg",
       "sourceUrl": "https://www.zara.com/it/en/brushed-argyle-jumper-p05755111.html",
-      "description": "Бестселлер из римского бутика Zara (оригинал с чеком)."
+      "description": "Оригинал из римского бутика Zara (с чеком)."
     },
     {
       "id": "zara-605294318",
@@ -261,7 +261,7 @@
       ],
       "image": "assets/uploads/zara-605294318.jpg",
       "sourceUrl": "https://www.zara.com/it/en/knit-zip-up-jumper-p09598009.html",
-      "description": "Бестселлер из римского бутика Zara (оригинал с чеком)."
+      "description": "Оригинал из римского бутика Zara (с чеком)."
     },
     {
       "id": "zara-605300776",
@@ -279,7 +279,385 @@
       ],
       "image": "assets/uploads/zara-605300776.jpg",
       "sourceUrl": "https://www.zara.com/it/en/knit-jumper-with-belt-p05536010.html",
-      "description": "Бестселлер из римского бутика Zara (оригинал с чеком)."
+      "description": "Оригинал из римского бутика Zara (с чеком)."
+    },
+    {
+      "id": "zara-605269628",
+      "section": "clothing",
+      "brandId": "zara",
+      "name": "100% Extra-Soft Wool Argyle Jumper",
+      "priceEur": 59.95,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/zara-605269628.jpg",
+      "sourceUrl": "https://www.zara.com/it/en/100-extra-soft-wool-argyle-jumper-p09598172.html",
+      "description": "Оригинал из римского бутика Zara (с чеком)."
+    },
+    {
+      "id": "zara-607621139",
+      "section": "clothing",
+      "brandId": "zara",
+      "name": "High Neck Cardigan",
+      "priceEur": 55.95,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/zara-607621139.jpg",
+      "sourceUrl": "https://www.zara.com/it/en/high-neck-cardigan-p02142281.html",
+      "description": "Оригинал из римского бутика Zara (с чеком)."
+    },
+    {
+      "id": "zara-619016664",
+      "section": "clothing",
+      "brandId": "zara",
+      "name": "Cardigan Argyle",
+      "priceEur": 45.95,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/zara-619016664.jpg",
+      "sourceUrl": "https://www.zara.com/it/en/cardigan-argyle-p05802006.html",
+      "description": "Оригинал из римского бутика Zara (с чеком)."
+    },
+    {
+      "id": "zara-605279234",
+      "section": "clothing",
+      "brandId": "zara",
+      "name": "Puffer Jacket Filled With 80% Down 20% Feather Water-Resistant Windproof Recco® Technology Ski Collection",
+      "priceEur": 189.0,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/zara-605279234.jpg",
+      "sourceUrl": "https://www.zara.com/it/en/puffer-jacket-filled-with-80-down-20-feather-water-resistant-windproof-recco--technology-ski-collection-p08073050.html",
+      "description": "Оригинал из римского бутика Zara (с чеком)."
+    },
+    {
+      "id": "zara-621369275",
+      "section": "clothing",
+      "brandId": "zara",
+      "name": "Check Wool Blend Coat With Faux Fur Lapel",
+      "priceEur": 139.0,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/zara-621369275.jpg",
+      "sourceUrl": "https://www.zara.com/it/en/wool-blend-check-coat-with-faux-fur-lapel-p02681150.html",
+      "description": "Оригинал из римского бутика Zara (с чеком)."
+    },
+    {
+      "id": "zara-607232411",
+      "section": "clothing",
+      "brandId": "zara",
+      "name": "Short Belted Soft Coat",
+      "priceEur": 59.95,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/zara-607232411.jpg",
+      "sourceUrl": "https://www.zara.com/it/en/soft-belted-short-coat-p03594606.html",
+      "description": "Оригинал из римского бутика Zara (с чеком)."
+    },
+    {
+      "id": "zara-619022239",
+      "section": "clothing",
+      "brandId": "zara",
+      "name": "Wool Blend Coat With Detachable Faux Fur Regular Collar",
+      "priceEur": 119.0,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/zara-619022239.jpg",
+      "sourceUrl": "https://www.zara.com/it/en/wool-blend-coat-with-detachable-faux-fur-regular-collar-p02971319.html",
+      "description": "Оригинал из римского бутика Zara (с чеком)."
+    },
+    {
+      "id": "zara-614093575",
+      "section": "clothing",
+      "brandId": "zara",
+      "name": "Faux Fur Hoodie Anorak",
+      "priceEur": 89.95,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/zara-614093575.jpg",
+      "sourceUrl": "https://www.zara.com/it/en/faux-fur-hoodie-anorak-p04749704.html",
+      "description": "Оригинал из римского бутика Zara (с чеком)."
+    },
+    {
+      "id": "zara-619004521",
+      "section": "clothing",
+      "brandId": "zara",
+      "name": "Long Wool Blend Coat With Belt",
+      "priceEur": 119.0,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/zara-619004521.jpg",
+      "sourceUrl": "https://www.zara.com/it/en/long-wool-blend-coat-with-belt-p02745319.html",
+      "description": "Оригинал из римского бутика Zara (с чеком)."
+    },
+    {
+      "id": "zara-618171049",
+      "section": "clothing",
+      "brandId": "zara",
+      "name": "Short Faux Fur Coat",
+      "priceEur": 69.95,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/zara-618171049.jpg",
+      "sourceUrl": "https://www.zara.com/it/en/short-faux-fur-coat-p01255716.html",
+      "description": "Оригинал из римского бутика Zara (с чеком)."
+    },
+    {
+      "id": "zara-620977807",
+      "section": "clothing",
+      "brandId": "zara",
+      "name": "Buttoned Mini Dress",
+      "priceEur": 39.95,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/zara-620977807.jpg",
+      "sourceUrl": "https://www.zara.com/it/en/check-button-mini-dress-p07894210.html",
+      "description": "Оригинал из римского бутика Zara (с чеком)."
+    },
+    {
+      "id": "zara-609754799",
+      "section": "clothing",
+      "brandId": "zara",
+      "name": "Sleeveless Mini Dress",
+      "priceEur": 35.95,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/zara-609754799.jpg",
+      "sourceUrl": "https://www.zara.com/it/en/sleeveless-mini-dress-p07800777.html",
+      "description": "Оригинал из римского бутика Zara (с чеком)."
+    },
+    {
+      "id": "zara-618972876",
+      "section": "clothing",
+      "brandId": "zara",
+      "name": "Lace Combined Midi Dress",
+      "priceEur": 59.95,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/zara-618972876.jpg",
+      "sourceUrl": "https://www.zara.com/it/en/combined-lace-midi-dress-p08613999.html",
+      "description": "Оригинал из римского бутика Zara (с чеком)."
+    },
+    {
+      "id": "zara-605286574",
+      "section": "clothing",
+      "brandId": "zara",
+      "name": "Tuxedo-Style Jumpsuit - The Item Zara Woman Collection",
+      "priceEur": 129.0,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/zara-605286574.jpg",
+      "sourceUrl": "https://www.zara.com/it/en/tuxedo-style-jumpsuit---the-item-zara-woman-collection-p00395129.html",
+      "description": "Оригинал из римского бутика Zara (с чеком)."
+    },
+    {
+      "id": "zara-620977833",
+      "section": "clothing",
+      "brandId": "zara",
+      "name": "Polyamide Midi Dress",
+      "priceEur": 39.95,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/zara-620977833.jpg",
+      "sourceUrl": "https://www.zara.com/it/en/polyamide-midi-dress-p01058506.html",
+      "description": "Оригинал из римского бутика Zara (с чеком)."
+    },
+    {
+      "id": "zara-620977836",
+      "section": "clothing",
+      "brandId": "zara",
+      "name": "Polyamide Midi Dress",
+      "priceEur": 39.95,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/zara-620977836.jpg",
+      "sourceUrl": "https://www.zara.com/it/en/polyamide-midi-dress-p01058506.html",
+      "description": "Оригинал из римского бутика Zara (с чеком)."
+    },
+    {
+      "id": "zara-621369351",
+      "section": "clothing",
+      "brandId": "zara",
+      "name": "Feather Handbag",
+      "priceEur": 59.95,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "One Size"
+      ],
+      "image": "assets/uploads/zara-621369351.jpg",
+      "sourceUrl": "https://www.zara.com/it/en/feather-handbag-p16590810.html",
+      "description": "Оригинал из римского бутика Zara (с чеком)."
+    },
+    {
+      "id": "zara-621369313",
+      "section": "clothing",
+      "brandId": "zara",
+      "name": "Feather Handbag",
+      "priceEur": 59.95,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "One Size"
+      ],
+      "image": "assets/uploads/zara-621369313.jpg",
+      "sourceUrl": "https://www.zara.com/it/en/feather-handbag-p16590810.html",
+      "description": "Оригинал из римского бутика Zara (с чеком)."
+    },
+    {
+      "id": "zara-621369347",
+      "section": "clothing",
+      "brandId": "zara",
+      "name": "Split Suede Crossbody Bag",
+      "priceEur": 79.95,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "One Size"
+      ],
+      "image": "assets/uploads/zara-621369347.jpg",
+      "sourceUrl": "https://www.zara.com/it/en/split-suede-crossbody-bag-p16012910.html",
+      "description": "Оригинал из римского бутика Zara (с чеком)."
+    },
+    {
+      "id": "zara-619333725",
+      "section": "clothing",
+      "brandId": "zara",
+      "name": "Split Suede Crossbody Bag",
+      "priceEur": 79.95,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "One Size"
+      ],
+      "image": "assets/uploads/zara-619333725.jpg",
+      "sourceUrl": "https://www.zara.com/it/en/split-suede-crossbody-bag-p16012910.html",
+      "description": "Оригинал из римского бутика Zara (с чеком)."
+    },
+    {
+      "id": "zara-621303931",
+      "section": "clothing",
+      "brandId": "zara",
+      "name": "Animal Print Shoulder Bag",
+      "priceEur": 25.95,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "One Size"
+      ],
+      "image": "assets/uploads/zara-621303931.jpg",
+      "sourceUrl": "https://www.zara.com/it/en/animal-print-shoulder-bag-p16209910.html",
+      "description": "Оригинал из римского бутика Zara (с чеком)."
+    },
+    {
+      "id": "zara-605305669",
+      "section": "clothing",
+      "brandId": "zara",
+      "name": "Animal Print Shoulder Bag",
+      "priceEur": 25.95,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "One Size"
+      ],
+      "image": "assets/uploads/zara-605305669.jpg",
+      "sourceUrl": "https://www.zara.com/it/en/animal-print-shoulder-bag-p16209910.html",
+      "description": "Оригинал из римского бутика Zara (с чеком)."
     },
     {
       "id": "zara-609450264",
@@ -294,7 +672,7 @@
       ],
       "image": "assets/uploads/zara-609450264.jpg",
       "sourceUrl": "https://www.zara.com/it/en/freckle-pen-and-eyeliner-duo-p24290105.html",
-      "description": "Бестселлер из римского бутика Zara (оригинал с чеком)."
+      "description": "Оригинал из римского бутика Zara (с чеком)."
     },
     {
       "id": "zara-618929965",
@@ -309,7 +687,7 @@
       ],
       "image": "assets/uploads/zara-618929965.jpg",
       "sourceUrl": "https://www.zara.com/it/en/2-in-1-face-brush-makeup-sponge-p24250100.html",
-      "description": "Бестселлер из римского бутика Zara (оригинал с чеком)."
+      "description": "Оригинал из римского бутика Zara (с чеком)."
     },
     {
       "id": "zara-618925286",
@@ -324,7 +702,7 @@
       ],
       "image": "assets/uploads/zara-618925286.jpg",
       "sourceUrl": "https://www.zara.com/it/en/zara-skin-veil-face-mist-p24230107.html",
-      "description": "Бестселлер из римского бутика Zara (оригинал с чеком)."
+      "description": "Оригинал из римского бутика Zara (с чеком)."
     },
     {
       "id": "zara-618929985",
@@ -339,7 +717,7 @@
       ],
       "image": "assets/uploads/zara-618929985.jpg",
       "sourceUrl": "https://www.zara.com/it/en/juicy-light-liquid-highlighter-peachy-copper-p24890102.html",
-      "description": "Бестселлер из римского бутика Zara (оригинал с чеком)."
+      "description": "Оригинал из римского бутика Zara (с чеком)."
     },
     {
       "id": "zara-557361007",
@@ -354,7 +732,7 @@
       ],
       "image": "assets/uploads/zara-557361007.jpg",
       "sourceUrl": "https://www.zara.com/it/en/sparkling-eve-souffle-primer-p24210101.html",
-      "description": "Бестселлер из римского бутика Zara (оригинал с чеком)."
+      "description": "Оригинал из римского бутика Zara (с чеком)."
     },
     {
       "id": "zara-618925292",
@@ -369,7 +747,7 @@
       ],
       "image": "assets/uploads/zara-618925292.jpg",
       "sourceUrl": "https://www.zara.com/it/en/self-tanning-drops---sunset-hour-p24880113.html",
-      "description": "Бестселлер из римского бутика Zara (оригинал с чеком)."
+      "description": "Оригинал из римского бутика Zara (с чеком)."
     },
     {
       "id": "zara-618929980",
@@ -384,7 +762,183 @@
       ],
       "image": "assets/uploads/zara-618929980.jpg",
       "sourceUrl": "https://www.zara.com/it/en/nail-varnish-p24100419.html",
-      "description": "Бестселлер из римского бутика Zara (оригинал с чеком)."
+      "description": "Оригинал из римского бутика Zara (с чеком)."
+    },
+    {
+      "id": "zara-619018127",
+      "section": "cosmetics",
+      "brandId": "zara-beauty",
+      "name": "Golden Decade Edp 80 Ml / 2.71 Fl. Oz.",
+      "priceEur": 22.95,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "50 ml",
+        "90 ml"
+      ],
+      "image": "assets/uploads/zara-619018127.jpg",
+      "sourceUrl": "https://www.zara.com/it/en/golden-decade-edp-80-ml---2-71-fl--oz--p20110977.html",
+      "description": "GOLDEN DECADE EDP 80 ML"
+    },
+    {
+      "id": "zara-605276165",
+      "section": "cosmetics",
+      "brandId": "zara-beauty",
+      "name": "Golden Decade Elixir Parfum 80 Ml (2.71 Fl. Oz).",
+      "priceEur": 29.95,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "50 ml",
+        "90 ml"
+      ],
+      "image": "assets/uploads/zara-605276165.jpg",
+      "sourceUrl": "https://www.zara.com/it/en/golden-decade-elixir-parfum-80ml--2-71-fl--oz---p20110980.html",
+      "description": "GOLDEN DECADE"
+    },
+    {
+      "id": "zara-605275956",
+      "section": "cosmetics",
+      "brandId": "zara-beauty",
+      "name": "Golden Decade Edp 80 Ml / 2.71 Fl. Oz.",
+      "priceEur": 22.95,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "50 ml",
+        "90 ml"
+      ],
+      "image": "assets/uploads/zara-605275956.jpg",
+      "sourceUrl": "https://www.zara.com/it/en/golden-decade-edp-80-ml---2-71-fl--oz--p20110977.html",
+      "description": "GOLDEN DECADE EDP 80 ML"
+    },
+    {
+      "id": "zara-605306035",
+      "section": "cosmetics",
+      "brandId": "zara-beauty",
+      "name": "Golden Decade Extrait Absolu Parfum 50 Ml / 1.7 Oz",
+      "priceEur": 29.95,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "50 ml",
+        "90 ml"
+      ],
+      "image": "assets/uploads/zara-605306035.jpg",
+      "sourceUrl": "https://www.zara.com/it/en/golden-decade-extrait-absolu-parfum-50-ml---1-7-oz-p20110542.html",
+      "description": "GOLDEN DECADE EXTRAIT ABSOLU PARFUM"
+    },
+    {
+      "id": "zara-605316068",
+      "section": "cosmetics",
+      "brandId": "zara-beauty",
+      "name": "Golden Decade Winter Edp 80 Ml / 2.71 Oz",
+      "priceEur": 22.95,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "50 ml",
+        "90 ml"
+      ],
+      "image": "assets/uploads/zara-605316068.jpg",
+      "sourceUrl": "https://www.zara.com/it/en/golden-decade-winter-edp-80-ml---2-71-oz-p20110933.html",
+      "description": "GOLDEN DECADE WINTER"
+    },
+    {
+      "id": "zara-545423026",
+      "section": "cosmetics",
+      "brandId": "zara-beauty",
+      "name": "Golden Sweet Decade Edp 80Ml",
+      "priceEur": 22.95,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "50 ml",
+        "90 ml"
+      ],
+      "image": "assets/uploads/zara-545423026.jpg",
+      "sourceUrl": "https://www.zara.com/it/en/golden-sweet-decade-edp-80ml---2-71-oz-p20110707.html",
+      "description": "GOLDEN SWEET DECADE"
+    },
+    {
+      "id": "zara-545490355",
+      "section": "cosmetics",
+      "brandId": "zara-beauty",
+      "name": "Golden Decade Éclat Vanille Parfum 80 Ml (2.72 Fl. Oz).",
+      "priceEur": 22.95,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "50 ml",
+        "90 ml"
+      ],
+      "image": "assets/uploads/zara-545490355.jpg",
+      "sourceUrl": "https://www.zara.com/it/en/golden-decade-eclat-vanille-parfum-80-ml---2-72-oz-p20110531.html",
+      "description": "GOLDEN DECADE ÉCLAT VANILLE"
+    },
+    {
+      "id": "zara-607991012",
+      "section": "cosmetics",
+      "brandId": "zara-beauty",
+      "name": "Golden Decade Red Fruit Delight Parfum 80 Ml / 2.71 Fl. Oz",
+      "priceEur": 22.95,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "50 ml",
+        "90 ml"
+      ],
+      "image": "assets/uploads/zara-607991012.jpg",
+      "sourceUrl": "https://www.zara.com/it/en/golden-decade-delice-fruits-rouges-parfum-80-ml---2-72-fl--oz--p20110529.html",
+      "description": "GOLDEN DECADE RED FRUIT DELIGHT"
+    },
+    {
+      "id": "zara-545479505",
+      "section": "cosmetics",
+      "brandId": "zara-beauty",
+      "name": "Belle Riviera Edp 80 Ml / 2.72 Fl. Oz.",
+      "priceEur": 22.95,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "50 ml",
+        "90 ml"
+      ],
+      "image": "assets/uploads/zara-545479505.jpg",
+      "sourceUrl": "https://www.zara.com/it/en/belle-riviera-edp-80-ml---2-71-oz-p20110383.html",
+      "description": "BELLE RIVIERA"
+    },
+    {
+      "id": "zara-545475111",
+      "section": "cosmetics",
+      "brandId": "zara-beauty",
+      "name": "Golden Decade Summer Edp 80Ml / 2.71 Oz",
+      "priceEur": 22.95,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "50 ml",
+        "90 ml"
+      ],
+      "image": "assets/uploads/zara-545475111.jpg",
+      "sourceUrl": "https://www.zara.com/it/en/golden-decade-summer-edp-80ml---2-71%C2%A0oz-p20110873.html",
+      "description": "GOLDEN DECADE SUMMER"
+    },
+    {
+      "id": "zara-605276101",
+      "section": "cosmetics",
+      "brandId": "zara-beauty",
+      "name": "Cocoa Sunset Edp 100Ml / 3.4 Fl. Oz.",
+      "priceEur": 19.95,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "50 ml",
+        "90 ml"
+      ],
+      "image": "assets/uploads/zara-605276101.jpg",
+      "sourceUrl": "https://www.zara.com/it/en/cocoa-sunset-edp-100ml---3-4-fl--oz--p20120918.html",
+      "description": "COCOA SUNSET"
     }
   ]
 }
