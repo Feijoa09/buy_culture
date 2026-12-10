@@ -11248,6 +11248,2994 @@
       "image": "assets/uploads/bershka-051.jpg",
       "sourceUrl": "https://www.bershka.com/it/cappotto-lungo-morbido-al-tatto-c0p229722976.html?colorId=800",
       "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-052",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Giubbotto Biker Corto Double Face",
+      "priceEur": 59.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-052.jpg",
+      "sourceUrl": "https://www.bershka.com/it/giubbotto-biker-corto-double-face-c0p252966008.html?colorId=800",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-053",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Maglia Girocollo",
+      "priceEur": 29.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-053.jpg",
+      "sourceUrl": "https://www.bershka.com/it/maglia-girocollo-c0p252966365.html?colorId=700",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-054",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Jeans Bootcut Con Patte",
+      "priceEur": 35.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-054.jpg",
+      "sourceUrl": "https://www.bershka.com/it/jeans-bootcut-con-patte-c0p252966082.html?colorId=433",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-055",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Pantaloni Barrel Fit In Felpa Con Vita Risvoltata",
+      "priceEur": 29.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-055.jpg",
+      "sourceUrl": "https://www.bershka.com/it/pantaloni-barrel-fit-in-felpa-con-vita-risvoltata-c0p252964795.html?colorId=462",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-056",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Cappotto Lungo Soft Touch Con Cintura",
+      "priceEur": 59.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-056.jpg",
+      "sourceUrl": "https://www.bershka.com/it/cappotto-lungo-soft-touch-con-cintura-c0p252966191.html?colorId=800",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-057",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Stivale Con Tacco E Apertura A Corsetto",
+      "priceEur": 69.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-057.jpg",
+      "sourceUrl": "https://www.bershka.com/it/stivale-con-tacco-e-apertura-a-corsetto-c0p253650563.html?colorId=040",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-058",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Jeans Flare Fit Vita Bassa Con Patte",
+      "priceEur": 45.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-058.jpg",
+      "sourceUrl": "https://www.bershka.com/it/jeans-flare-fit-vita-bassa-con-patte-c0p252966063.html?colorId=433",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-059",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Cappotto Lungo Con Collo A Imbuto E Cintura",
+      "priceEur": 69.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-059.jpg",
+      "sourceUrl": "https://www.bershka.com/it/cappotto-lungo-con-collo-a-imbuto-e-cintura-c0p252966256.html?colorId=700",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-060",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Maglietta A Maniche Lunghe Con Collo Rotondo",
+      "priceEur": 12.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-060.jpg",
+      "sourceUrl": "https://www.bershka.com/it/maglietta-a-maniche-lunghe-con-collo-rotondo-c0p252966381.html?colorId=251",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-061",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Cappotto In Panno Con Bottoni",
+      "priceEur": 79.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-061.jpg",
+      "sourceUrl": "https://www.bershka.com/it/cappotto-in-panno-con-bottoni-c0p252966407.html?colorId=800",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-062",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Giacca Con Revers In Pelliccia Sintetica",
+      "priceEur": 69.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-062.jpg",
+      "sourceUrl": "https://www.bershka.com/it/giacca-con-revers-in-pelliccia-sintetica-c0p252966522.html?colorId=712",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-063",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Jeans A Gamba Larga Vita Bassa",
+      "priceEur": 29.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-063.jpg",
+      "sourceUrl": "https://www.bershka.com/it/jeans-a-gamba-larga-vita-bassa-c0p252966465.html?colorId=401",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-064",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Pantaloni Barrel Fit In Felpa Con Vita Risvoltata",
+      "priceEur": 29.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-064.jpg",
+      "sourceUrl": "https://www.bershka.com/it/pantaloni-barrel-fit-in-felpa-con-vita-risvoltata-c0p252964798.html?colorId=812",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-065",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Maglietta Maniche Lunghe Avengers",
+      "priceEur": 22.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-065.jpg",
+      "sourceUrl": "https://www.bershka.com/it/maglietta-maniche-lunghe-avengers-c0p248663280.html?colorId=810",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-066",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Jeans Wide Vita Bassa",
+      "priceEur": 29.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-066.jpg",
+      "sourceUrl": "https://www.bershka.com/it/jeans-wide-vita-bassa-c0p252966176.html?colorId=400",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-067",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Felpa Oversize Con Zip E Cappuccio E Maniche Raglan",
+      "priceEur": 29.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-067.jpg",
+      "sourceUrl": "https://www.bershka.com/it/felpa-oversize-con-zip-e-cappuccio-e-maniche-raglan-c0p252966537.html?colorId=812",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-068",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Jeans A Gamba Larga Vita Bassa",
+      "priceEur": 29.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-068.jpg",
+      "sourceUrl": "https://www.bershka.com/it/jeans-a-gamba-larga-vita-bassa-c0p252966467.html?colorId=800",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-069",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Pantaloni Slim In Finta Pelle Con Vita Liscia",
+      "priceEur": 29.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-069.jpg",
+      "sourceUrl": "https://www.bershka.com/it/pantaloni-slim-in-finta-pelle-con-vita-liscia-c0p229350165.html?colorId=800",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-070",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Cappotto Lungo Attillato Con Spalline In Lana",
+      "priceEur": 119,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-070.jpg",
+      "sourceUrl": "https://www.bershka.com/it/cappotto-lungo-attillato-con-spalline-in-lana-c0p230633694.html?colorId=800",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-071",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Giubbotto Imbottito Con Cappuccio Ed Effetto Pelliccia Sintetica",
+      "priceEur": 45.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-071.jpg",
+      "sourceUrl": "https://www.bershka.com/it/giubbotto-imbottito-con-cappuccio-ed-effetto-pelliccia-sintetica-c0p252968161.html?colorId=800",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-072",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Giubbotto Imbottito Oversize Water Repellent",
+      "priceEur": 49.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-072.jpg",
+      "sourceUrl": "https://www.bershka.com/it/giubbotto-imbottito-oversize-water-repellent-c0p252966309.html?colorId=800",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-073",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Jeans Bootcut Con Patte",
+      "priceEur": 35.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-073.jpg",
+      "sourceUrl": "https://www.bershka.com/it/jeans-bootcut-con-patte-c0p252966084.html?colorId=811",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-074",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Cardigan Girocollo Soft Touch",
+      "priceEur": 29.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-074.jpg",
+      "sourceUrl": "https://www.bershka.com/it/cardigan-girocollo-soft-touch-c0p252966035.html?colorId=605",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-075",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Pantaloni Gamba Larga In Felpa Stampati",
+      "priceEur": 39.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-075.jpg",
+      "sourceUrl": "https://www.bershka.com/it/pantaloni-gamba-larga-in-felpa-stampati-c0p252964830.html?colorId=892",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-076",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Maglia Oversize Con Scollo A V Soft Touch",
+      "priceEur": 29.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-076.jpg",
+      "sourceUrl": "https://www.bershka.com/it/maglia-oversize-con-scollo-a-v-soft-touch-c0p252968148.html?colorId=802",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-077",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Pantaloni Barrel Fit",
+      "priceEur": 35.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-077.jpg",
+      "sourceUrl": "https://www.bershka.com/it/pantaloni-barrel-fit-c0p252966418.html?colorId=700",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-078",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Maglietta Maniche Lunghe Boxy Fit",
+      "priceEur": 19.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-078.jpg",
+      "sourceUrl": "https://www.bershka.com/it/maglietta-maniche-lunghe-boxy-fit-c0p252966295.html?colorId=251",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-079",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Mini Borsa Bowling",
+      "priceEur": 25.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-079.jpg",
+      "sourceUrl": "https://www.bershka.com/it/mini-borsa-bowling-c0p252966409.html?colorId=800",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-080",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Pantaloni Flare Fit In Bengala",
+      "priceEur": 25.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-080.jpg",
+      "sourceUrl": "https://www.bershka.com/it/pantaloni-flare-fit-in-bengala-c0p252966075.html?colorId=800",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-081",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Bermuda A Gamba Larga Stampati",
+      "priceEur": 69.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-081.jpg",
+      "sourceUrl": "https://www.bershka.com/it/bermuda-a-gamba-larga-stampati-c0p245481524.html?colorId=505",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-082",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Felpa Con Cappuccio Stampa Spider-Man",
+      "priceEur": 45.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-082.jpg",
+      "sourceUrl": "https://www.bershka.com/it/felpa-con-cappuccio-stampa-spider-man-c0p241396320.html?colorId=600",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-083",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Pantaloni Barrel In Felpa Con Vita Risvoltata",
+      "priceEur": 29.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-083.jpg",
+      "sourceUrl": "https://www.bershka.com/it/pantaloni-barrel-in-felpa-con-vita-risvoltata-c0p252964796.html?colorId=800",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-084",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Cardigan A Coste Con Zip E Collo Alto",
+      "priceEur": 29.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-084.jpg",
+      "sourceUrl": "https://www.bershka.com/it/cardigan-a-coste-con-zip-e-collo-alto-c0p231228262.html?colorId=802",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-085",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Jeans Flare Fit Vita Bassa Con Ricamo E Patte",
+      "priceEur": 45.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-085.jpg",
+      "sourceUrl": "https://www.bershka.com/it/jeans-flare-fit-vita-bassa-con-ricamo-e-patte-c0p252965972.html?colorId=800",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-086",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Jeans Barrel Fit A Vita Bassa",
+      "priceEur": 17.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-086.jpg",
+      "sourceUrl": "https://www.bershka.com/it/jeans-barrel-fit-a-vita-bassa-c0p252966347.html?colorId=400",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-087",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Maglia A Maniche Lunghe Arricciata",
+      "priceEur": 22.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-087.jpg",
+      "sourceUrl": "https://www.bershka.com/it/maglia-a-maniche-lunghe-arricciata-c0p248234167.html?colorId=812",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-088",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Bershka Series — Pantalone Slim Fit Satinato",
+      "priceEur": 39.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-088.jpg",
+      "sourceUrl": "https://www.bershka.com/it/pantalone-slim-fit-satinato-c0p241795646.html?colorId=800",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-089",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Jeans Flare Fit Vita Alta",
+      "priceEur": 29.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-089.jpg",
+      "sourceUrl": "https://www.bershka.com/it/jeans-flare-fit-vita-alta-c0p247653707.html?colorId=400",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-090",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Pantaloni Barrel Fit",
+      "priceEur": 35.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-090.jpg",
+      "sourceUrl": "https://www.bershka.com/it/pantaloni-barrel-fit-c0p252966421.html?colorId=812",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-091",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Felpa Con Zip E Mezzo Collo",
+      "priceEur": 25.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-091.jpg",
+      "sourceUrl": "https://www.bershka.com/it/felpa-con-zip-e-mezzo-collo-c0p252966482.html?colorId=812",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-092",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Jeans Dettagli Finta Pelle",
+      "priceEur": 45.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-092.jpg",
+      "sourceUrl": "https://www.bershka.com/it/jeans-dettagli-finta-pelle-c0p232765266.html?colorId=400",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-093",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Giubbotto Imbottito Oversize Water Repellent",
+      "priceEur": 49.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-093.jpg",
+      "sourceUrl": "https://www.bershka.com/it/giubbotto-imbottito-oversize-water-repellent-c0p253472413.html?colorId=717&stylismId=21",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-094",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Jeans Baggy Fit Ricamati",
+      "priceEur": 39.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-094.jpg",
+      "sourceUrl": "https://www.bershka.com/it/jeans-baggy-fit-ricamati-c0p252968117.html?colorId=400",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-095",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Stivaletti Kitten Heel",
+      "priceEur": 39.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-095.jpg",
+      "sourceUrl": "https://www.bershka.com/it/stivaletti-kitten-heel-c0p247653736.html?colorId=040",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-096",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Maglia Oversize Collo Rotondo Con Stampa",
+      "priceEur": 35.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-096.jpg",
+      "sourceUrl": "https://www.bershka.com/it/maglia-oversize-collo-rotondo-con-stampa-c0p231509803.html?colorId=700",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-097",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Jeans Wide Straight Fit Vita Alta",
+      "priceEur": 35.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-097.jpg",
+      "sourceUrl": "https://www.bershka.com/it/jeans-wide-straight-fit-vita-alta-c0p226926707.html?colorId=428",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-098",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Stivali Kitten Heel Con Fibbia",
+      "priceEur": 59.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-098.jpg",
+      "sourceUrl": "https://www.bershka.com/it/stivali-kitten-heel-con-fibbia-c0p247654856.html?colorId=040",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-099",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Maglia Oversize Con Scollo A V Soft Touch",
+      "priceEur": 29.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-099.jpg",
+      "sourceUrl": "https://www.bershka.com/it/maglia-oversize-con-scollo-a-v-soft-touch-c0p252968149.html?colorId=605",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-100",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Felpa Con Zip, Cappuccio Oversize E Maniche Raglan",
+      "priceEur": 29.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-100.jpg",
+      "sourceUrl": "https://www.bershka.com/it/felpa-con-zip-cappuccio-oversize-e-maniche-raglan-c0p252966536.html?colorId=800",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-101",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Pantaloni A Gamba Larga",
+      "priceEur": 25.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-101.jpg",
+      "sourceUrl": "https://www.bershka.com/it/pantaloni-a-gamba-larga-c0p252966195.html?colorId=800",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-102",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Top In Pizzo Con Alamari",
+      "priceEur": 22.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-102.jpg",
+      "sourceUrl": "https://www.bershka.com/it/top-in-pizzo-con-alamari-c0p233488840.html?colorId=800",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-103",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Felpa Con Cappuccio Olivia Rodrigo",
+      "priceEur": 49.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-103.jpg",
+      "sourceUrl": "https://www.bershka.com/it/felpa-con-cappuccio-olivia-rodrigo-c0p245744969.html?colorId=906",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-104",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Cardigan Con Zip, Cappuccio E Pelliccia Sintetica",
+      "priceEur": 39.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-104.jpg",
+      "sourceUrl": "https://www.bershka.com/it/cardigan-con-zip-cappuccio-e-pelliccia-sintetica-c0p234047706.html?colorId=802",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-105",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Pantaloni Con Doppie Pinces",
+      "priceEur": 35.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-105.jpg",
+      "sourceUrl": "https://www.bershka.com/it/pantaloni-con-doppie-pinces-c0p252968075.html?colorId=800",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-106",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Jeans Bootcut Slim A Vita Bassa",
+      "priceEur": 35.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-106.jpg",
+      "sourceUrl": "https://www.bershka.com/it/jeans-bootcut-slim-a-vita-bassa-c0p252966501.html?colorId=800",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-107",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Jeans Wide Con Vita Incrociata",
+      "priceEur": 35.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-107.jpg",
+      "sourceUrl": "https://www.bershka.com/it/jeans-wide-con-vita-incrociata-c0p252966138.html?colorId=400",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-108",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Pantaloni Straight Fit Stampati",
+      "priceEur": 35.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-108.jpg",
+      "sourceUrl": "https://www.bershka.com/it/pantaloni-straight-fit-stampati-c0p229499432.html?colorId=505",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-109",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Jeans Flare Fit Vita Super Bassa",
+      "priceEur": 29.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-109.jpg",
+      "sourceUrl": "https://www.bershka.com/it/jeans-flare-fit-vita-super-bassa-c0p247653765.html?colorId=432",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-110",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Maglietta Maniche Lunghe Harry Potter",
+      "priceEur": 25.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-110.jpg",
+      "sourceUrl": "https://www.bershka.com/it/maglietta-maniche-lunghe-harry-potter-c0p247848993.html?colorId=606",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-111",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Maglietta A Maniche Lunghe Arricciata",
+      "priceEur": 17.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-111.jpg",
+      "sourceUrl": "https://www.bershka.com/it/maglietta-a-maniche-lunghe-arricciata-c0p252966188.html?colorId=251",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-112",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Borsa In Pelliccia Sintetica Con Fibbie",
+      "priceEur": 45.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-112.jpg",
+      "sourceUrl": "https://www.bershka.com/it/borsa-in-pelliccia-sintetica-con-fibbie-c0p240459591.html?colorId=700",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-113",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Jeans Barrel Fit A Vita Alta",
+      "priceEur": 35.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-113.jpg",
+      "sourceUrl": "https://www.bershka.com/it/jeans-barrel-fit-a-vita-alta-c0p252966167.html?colorId=800",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-114",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Jeans Barrel Fit A Vita Alta",
+      "priceEur": 35.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-114.jpg",
+      "sourceUrl": "https://www.bershka.com/it/jeans-barrel-fit-a-vita-alta-c0p252966166.html?colorId=401",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-115",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Stivaletti Con Tacco Aderenti",
+      "priceEur": 35.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-115.jpg",
+      "sourceUrl": "https://www.bershka.com/it/stivaletti-con-tacco-aderenti-c0p247654053.html?colorId=040",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-116",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Maglia Oversize A Collo Alto",
+      "priceEur": 35.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-116.jpg",
+      "sourceUrl": "https://www.bershka.com/it/maglia-oversize-a-collo-alto-c0p235045389.html?colorId=754",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-117",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Cardigan In Maglia A Collo Alto Con Zip",
+      "priceEur": 35.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-117.jpg",
+      "sourceUrl": "https://www.bershka.com/it/cardigan-in-maglia-a-collo-alto-con-zip-c0p231834576.html?colorId=605",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-118",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Cardigan In Maglia Con Zip E Collo Alto",
+      "priceEur": 35.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-118.jpg",
+      "sourceUrl": "https://www.bershka.com/it/cardigan-in-maglia-con-zip-e-collo-alto-c0p231378815.html?colorId=700",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-119",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Pantaloni Barrel Fit In Felpa Con Vita Risvoltata",
+      "priceEur": 29.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-119.jpg",
+      "sourceUrl": "https://www.bershka.com/it/pantaloni-barrel-fit-in-felpa-con-vita-risvoltata-c0p252964797.html?colorId=966",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-120",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Felpa Cappuccio Stampa Katseye",
+      "priceEur": 49.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-120.jpg",
+      "sourceUrl": "https://www.bershka.com/it/felpa-cappuccio-stampa-katseye-c0p247653534.html?colorId=807",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-121",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Bershka Series — Vestito Midi Con Spalline In Pizzo E Paillette",
+      "priceEur": 49.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-121.jpg",
+      "sourceUrl": "https://www.bershka.com/it/vestito-mini-con-spalline-in-pizzo-e-paillette-c0p232962118.html?colorId=800",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-122",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Pantaloni In Felpa Con Banda Laterale",
+      "priceEur": 22.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-122.jpg",
+      "sourceUrl": "https://www.bershka.com/it/pantaloni-in-felpa-con-banda-laterale-c0p226926662.html?colorId=812",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-123",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Maglia Con Scollo Asimmetrico",
+      "priceEur": 25.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-123.jpg",
+      "sourceUrl": "https://www.bershka.com/it/maglia-con-scollo-asimmetrico-c0p252965952.html?colorId=800",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-124",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Pantaloni Flare Fit In Modal",
+      "priceEur": 25.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-124.jpg",
+      "sourceUrl": "https://www.bershka.com/it/pantaloni-flare-fit-in-modal-c0p252964839.html?colorId=800",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-125",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Maglia Girocollo",
+      "priceEur": 29.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-125.jpg",
+      "sourceUrl": "https://www.bershka.com/it/maglia-girocollo-c0p252966366.html?colorId=712",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-126",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Jeans Bootcut Slim Fit A Vita Bassa",
+      "priceEur": 35.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-126.jpg",
+      "sourceUrl": "https://www.bershka.com/it/jeans-bootcut-slim-fit-a-vita-bassa-c0p252966500.html?colorId=426",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-127",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Jeans Bootcut Con Patte",
+      "priceEur": 35.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-127.jpg",
+      "sourceUrl": "https://www.bershka.com/it/jeans-bootcut-con-patte-c0p252966081.html?colorId=400",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-128",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Jeans Wide Vita Alta",
+      "priceEur": 35.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-128.jpg",
+      "sourceUrl": "https://www.bershka.com/it/jeans-wide-vita-alta-c0p230274143.html?colorId=428",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-129",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Pantaloni Barrel Fit In Finta Pelle",
+      "priceEur": 45.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-129.jpg",
+      "sourceUrl": "https://www.bershka.com/it/pantaloni-barrel-fit-in-finta-pelle-c0p238323923.html?colorId=700",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-130",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Jeans Balloon Fit Con Fibbia Posteriore",
+      "priceEur": 39.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-130.jpg",
+      "sourceUrl": "https://www.bershka.com/it/jeans-balloon-fit-con-fibbia-posteriore-c0p229723109.html?colorId=800",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-131",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Felpa Con Cappuccio Stampa Spider-Man",
+      "priceEur": 39.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-131.jpg",
+      "sourceUrl": "https://www.bershka.com/it/felpa-con-cappuccio-stampa-spider-man-c0p228633803.html?colorId=251",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-132",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Maglietta Maniche Lunghe Boxy Fit A Righe",
+      "priceEur": 19.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-132.jpg",
+      "sourceUrl": "https://www.bershka.com/it/maglietta-maniche-lunghe-boxy-fit-a-righe-c0p252966293.html?colorId=902",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-133",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Vestito Mini Con Scollo Bardot Brillante",
+      "priceEur": 25.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-133.jpg",
+      "sourceUrl": "https://www.bershka.com/it/vestito-mini-con-scollo-bardot-brillante-c0p236396815.html?colorId=605",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-134",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Mini Borsa Bowling",
+      "priceEur": 25.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-134.jpg",
+      "sourceUrl": "https://www.bershka.com/it/mini-borsa-bowling-c0p229729990.html?colorId=902",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-135",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Jeans Barrel Fit A Vita Bassa",
+      "priceEur": 17.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-135.jpg",
+      "sourceUrl": "https://www.bershka.com/it/jeans-barrel-fit-a-vita-bassa-c0p252966345.html?colorId=809",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-136",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Stivale Aderente Con Tacco",
+      "priceEur": 59.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-136.jpg",
+      "sourceUrl": "https://www.bershka.com/it/stivale-aderente-con-tacco-c0p247654881.html?colorId=040",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-137",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Giubbotto Cropped In Pelliccia Sintetica",
+      "priceEur": 59.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-137.jpg",
+      "sourceUrl": "https://www.bershka.com/it/giubbotto-cropped-in-pelliccia-sintetica-c0p229509456.html?colorId=423",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-138",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Giubbotto Finta Pelle Collo A Camino",
+      "priceEur": 49.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-138.jpg",
+      "sourceUrl": "https://www.bershka.com/it/giubbotto-finta-pelle-collo-a-camino-c0p252966197.html?colorId=800",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-139",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Sneakers Alte Con Zeppa Interna",
+      "priceEur": 49.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-139.jpg",
+      "sourceUrl": "https://www.bershka.com/it/sneakers-alte-con-zeppa-interna-c0p247654062.html?colorId=040",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-140",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Felpa Oversize Con Zip E Cappuccio E Maniche Raglan",
+      "priceEur": 29.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-140.jpg",
+      "sourceUrl": "https://www.bershka.com/it/felpa-oversize-con-zip-e-cappuccio-e-maniche-raglan-c0p252966538.html?colorId=902",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-141",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Maglietta Collo Alto In Pizzo Con Maniche A Volant",
+      "priceEur": 29.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-141.jpg",
+      "sourceUrl": "https://www.bershka.com/it/maglietta-collo-alto-in-pizzo-con-maniche-a-volant-c0p233799892.html?colorId=800",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-142",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Pantaloni In Felpa Parachute",
+      "priceEur": 29.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-142.jpg",
+      "sourceUrl": "https://www.bershka.com/it/pantaloni-in-felpa-parachute-c0p228809195.html?colorId=812",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-143",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Felpa Oversize Con Zip, Cappuccio E Maniche Raglan",
+      "priceEur": 29.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-143.jpg",
+      "sourceUrl": "https://www.bershka.com/it/felpa-oversize-con-zip-cappuccio-e-maniche-raglan-c0p226931272.html?colorId=966",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-144",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Maglia A Maniche Lunghe Arricciata",
+      "priceEur": 22.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-144.jpg",
+      "sourceUrl": "https://www.bershka.com/it/maglia-a-maniche-lunghe-arricciata-c0p248234166.html?colorId=712",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-145",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Pantaloni Barrel Fit",
+      "priceEur": 35.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-145.jpg",
+      "sourceUrl": "https://www.bershka.com/it/pantaloni-barrel-fit-c0p252966419.html?colorId=800",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-146",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Cardigan Con Zip E Colletto In Pelliccia Sintetica",
+      "priceEur": 35.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-146.jpg",
+      "sourceUrl": "https://www.bershka.com/it/cardigan-con-zip-e-colletto-in-pelliccia-sintetica-c0p247653686.html?colorId=700",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-147",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Pantaloni Barrel Fit In Tessuto Scuba",
+      "priceEur": 35.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-147.jpg",
+      "sourceUrl": "https://www.bershka.com/it/pantaloni-barrel-fit-in-tessuto-scuba-c0p229341675.html?colorId=812",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-148",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Maglietta Oversize Maniche Corte Heated Rivalry",
+      "priceEur": 17.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-148.jpg",
+      "sourceUrl": "https://www.bershka.com/it/maglietta-oversize-maniche-corte-heated-rivalry-c0p247653810.html?colorId=251",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-149",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Maglia Con Scollo Asimmetrico",
+      "priceEur": 25.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-149.jpg",
+      "sourceUrl": "https://www.bershka.com/it/maglia-con-scollo-asimmetrico-c0p252965950.html?colorId=700",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-150",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Maglietta Maniche Lunghe Harry Potter",
+      "priceEur": 25.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-150.jpg",
+      "sourceUrl": "https://www.bershka.com/it/maglietta-maniche-lunghe-harry-potter-c0p247848992.html?colorId=500",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-151",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Maglia Aderente Dolcevita",
+      "priceEur": 25.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-151.jpg",
+      "sourceUrl": "https://www.bershka.com/it/maglia-aderente-dolcevita-c0p234618270.html?colorId=600",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-152",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Maglia A Lupetto Con Apertura Sullo Scollo",
+      "priceEur": 25.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-152.jpg",
+      "sourceUrl": "https://www.bershka.com/it/maglia-a-lupetto-con-apertura-sullo-scollo-c0p231058745.html?colorId=802",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-153",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Stivali Con Tacco E Fibbie Multiple",
+      "priceEur": 69.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-153.jpg",
+      "sourceUrl": "https://www.bershka.com/it/stivali-con-tacco-e-fibbie-multiple-c0p230471615.html?colorId=004",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-154",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Cappotto Lungo Con Collo A Imbuto E Cintura",
+      "priceEur": 69.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-154.jpg",
+      "sourceUrl": "https://www.bershka.com/it/cappotto-lungo-con-collo-a-imbuto-e-cintura-c0p226927195.html?colorId=807",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-155",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Felpa Con Cappuccio E Brillantini",
+      "priceEur": 39.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-155.jpg",
+      "sourceUrl": "https://www.bershka.com/it/felpa-con-cappuccio-e-brillantini-c0p252966296.html?colorId=800",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-156",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Pantaloni Con Pinces In Tessuto Scuba",
+      "priceEur": 39.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-156.jpg",
+      "sourceUrl": "https://www.bershka.com/it/pantaloni-con-pinces-in-tessuto-scuba-c0p238154923.html?colorId=812",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-157",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Vestito Midi Aderente In Poliammide",
+      "priceEur": 39.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-157.jpg",
+      "sourceUrl": "https://www.bershka.com/it/vestito-midi-aderente-in-poliammide-c0p232637581.html?colorId=800",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-158",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Maglia Boxy Fit Con Scollo A V",
+      "priceEur": 19.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-158.jpg",
+      "sourceUrl": "https://www.bershka.com/it/maglia-boxy-fit-con-scollo-a-v-c0p231799603.html?colorId=711",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-159",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Stivaletti Arricciati Con Kitten Heel",
+      "priceEur": 45.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-159.jpg",
+      "sourceUrl": "https://www.bershka.com/it/stivaletti-arricciati-con-kitten-heel-c0p247653607.html?colorId=100",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-160",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Cardigan A Canneté Con Zip E Collo Alto",
+      "priceEur": 29.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-160.jpg",
+      "sourceUrl": "https://www.bershka.com/it/cardigan-a-cannet%C3%A9-con-zip-e-collo-alto-c0p231228263.html?colorId=505",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-161",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Stivali Biker Con Fibbia",
+      "priceEur": 65.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-161.jpg",
+      "sourceUrl": "https://www.bershka.com/it/stivali-biker-con-fibbia-c0p253650550.html?colorId=100",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-162",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Stivaletti Kitten Heel",
+      "priceEur": 35.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-162.jpg",
+      "sourceUrl": "https://www.bershka.com/it/stivaletti-kitten-heel-c0p247654046.html?colorId=100",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-163",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Maglia Con Collo Rotondo E Maniche A Sbuffo",
+      "priceEur": 35.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-163.jpg",
+      "sourceUrl": "https://www.bershka.com/it/maglia-con-collo-rotondo-e-maniche-a-sbuffo-c0p247653875.html?colorId=902",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-164",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Cappotto Lungo Morbido Al Tatto",
+      "priceEur": 35.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-164.jpg",
+      "sourceUrl": "https://www.bershka.com/it/cappotto-lungo-morbido-al-tatto-c0p230329116.html?colorId=800&stylismId=28",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-165",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Bershka Series — Vestito Mini Con Spalline, Pizzo E Paillette",
+      "priceEur": 35.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-165.jpg",
+      "sourceUrl": "https://www.bershka.com/it/vestito-mini-con-spalline-pizzo-e-paillette-c0p230270439.html?colorId=800",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-166",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Jeans Straight Fit Wide A Vita Alta",
+      "priceEur": 35.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-166.jpg",
+      "sourceUrl": "https://www.bershka.com/it/jeans-straight-fit-wide-a-vita-alta-c0p226926704.html?colorId=400",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-167",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Sneakers A Stivaletto Charm",
+      "priceEur": 49.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-167.jpg",
+      "sourceUrl": "https://www.bershka.com/it/sneakers-a-stivaletto-charm-c0p247654143.html?colorId=004",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-168",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Cappotto Finta Pelle Combinato Con Pelliccia",
+      "priceEur": 79.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-168.jpg",
+      "sourceUrl": "https://www.bershka.com/it/cappotto-finta-pelle-combinato-con-pelliccia-c0p230006392.html?colorId=700",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-169",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Stivale Kitten Heel",
+      "priceEur": 59.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-169.jpg",
+      "sourceUrl": "https://www.bershka.com/it/stivale-kitten-heel-c0p253650516.html?colorId=100",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-170",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Stivaletti Con Tacco Largo",
+      "priceEur": 39.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-170.jpg",
+      "sourceUrl": "https://www.bershka.com/it/stivaletti-con-tacco-largo-c0p247654048.html?colorId=040",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-171",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Bershka Series — Tuta Mini A Fascia Satinato",
+      "priceEur": 39.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-171.jpg",
+      "sourceUrl": "https://www.bershka.com/it/tuta-mini-a-fascia-satinato-c0p231517318.html?colorId=800",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-172",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Maglia Con Scollo A V Oversize Soft Touch",
+      "priceEur": 29.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-172.jpg",
+      "sourceUrl": "https://www.bershka.com/it/maglia-con-scollo-a-v-oversize-soft-touch-c0p252968145.html?colorId=400",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-173",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Jeans Gamba Larga Vita Bassa",
+      "priceEur": 29.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-173.jpg",
+      "sourceUrl": "https://www.bershka.com/it/jeans-gamba-larga-vita-bassa-c0p252966466.html?colorId=426",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-174",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Jeans A Gamba Larga Vita Bassa",
+      "priceEur": 29.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-174.jpg",
+      "sourceUrl": "https://www.bershka.com/it/jeans-a-gamba-larga-vita-bassa-c0p252966464.html?colorId=433",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-175",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Body Maniche Lunghe Floccato",
+      "priceEur": 19.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-175.jpg",
+      "sourceUrl": "https://www.bershka.com/it/body-maniche-lunghe-floccato-c0p252966456.html?colorId=038",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-176",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Borsa A Spalla Fibbia",
+      "priceEur": 25.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-176.jpg",
+      "sourceUrl": "https://www.bershka.com/it/borsa-a-spalla-fibbia-c0p252968077.html?colorId=800",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-177",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Felpa Con Cerniera E Mezzo Collo",
+      "priceEur": 25.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-177.jpg",
+      "sourceUrl": "https://www.bershka.com/it/felpa-con-cerniera-e-mezzo-collo-c0p252966481.html?colorId=600",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-178",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Giacca Finta Pelle A Palloncino",
+      "priceEur": 45.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-178.jpg",
+      "sourceUrl": "https://www.bershka.com/it/giacca-finta-pelle-a-palloncino-c0p252966048.html?colorId=700",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-179",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Bershka Series — Vestito Mini Schiena Scoperta Paillette",
+      "priceEur": 45.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-179.jpg",
+      "sourceUrl": "https://www.bershka.com/it/vestito-mini-schiena-scoperta-paillette-c0p230006386.html?colorId=251",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-180",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Maglietta Maniche Lunghe Raglan Con Stampa",
+      "priceEur": 15.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-180.jpg",
+      "sourceUrl": "https://www.bershka.com/it/maglietta-maniche-lunghe-raglan-con-stampa-c0p252966061.html?colorId=505",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-181",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Body Maniche Lunghe",
+      "priceEur": 19.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-181.jpg",
+      "sourceUrl": "https://www.bershka.com/it/body-maniche-lunghe-c0p233488838.html?colorId=800",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-182",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Jeans Straight Vita Media",
+      "priceEur": 35.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-182.jpg",
+      "sourceUrl": "https://www.bershka.com/it/jeans-straight-vita-media-c0p252966322.html?colorId=800",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-183",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Jeans Straight A Vita Media",
+      "priceEur": 35.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-183.jpg",
+      "sourceUrl": "https://www.bershka.com/it/jeans-straight-a-vita-media-c0p252966319.html?colorId=432",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-184",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Jeans Barrel Fit Vita Alta",
+      "priceEur": 35.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-184.jpg",
+      "sourceUrl": "https://www.bershka.com/it/jeans-barrel-fit-vita-alta-c0p252966168.html?colorId=428",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-185",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Felpa Con Zip E Stampa A Maniche Raglan",
+      "priceEur": 35.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-185.jpg",
+      "sourceUrl": "https://www.bershka.com/it/felpa-con-zip-e-stampa-a-maniche-raglan-c0p247654205.html?colorId=505",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-186",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Jeans Super Baggy Fit",
+      "priceEur": 35.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-186.jpg",
+      "sourceUrl": "https://www.bershka.com/it/jeans-super-baggy-fit-c0p247654195.html?colorId=426",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-187",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Cardigan Con Zip E Collo Alto A Trecce",
+      "priceEur": 35.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-187.jpg",
+      "sourceUrl": "https://www.bershka.com/it/cardigan-con-zip-e-collo-alto-a-trecce-c0p247653583.html?colorId=712",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-188",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Jeans Wide Vita Alta",
+      "priceEur": 35.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-188.jpg",
+      "sourceUrl": "https://www.bershka.com/it/jeans-wide-vita-alta-c0p230274142.html?colorId=800",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-189",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Stivali Con Tacco Trouser",
+      "priceEur": 69.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-189.jpg",
+      "sourceUrl": "https://www.bershka.com/it/stivali-con-tacco-trouser-c0p247654041.html?colorId=040",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-190",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Stivale Basso Slouchy",
+      "priceEur": 69.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-190.jpg",
+      "sourceUrl": "https://www.bershka.com/it/stivale-basso-slouchy-c0p246033635.html?colorId=040",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-191",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Cappotto Lungo Con Collo A Imbuto E Cintura",
+      "priceEur": 69.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-191.jpg",
+      "sourceUrl": "https://www.bershka.com/it/cappotto-lungo-con-collo-a-imbuto-e-cintura-c0p226927193.html?colorId=711",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-192",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Camicia A Maniche Lunghe Effetto Corsetto",
+      "priceEur": 29.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-192.jpg",
+      "sourceUrl": "https://www.bershka.com/it/camicia-a-maniche-lunghe-effetto-corsetto-c0p252964847.html?colorId=250",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-193",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Cardigan Bolero In Maglia",
+      "priceEur": 29.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-193.jpg",
+      "sourceUrl": "https://www.bershka.com/it/cardigan-bolero-in-maglia-c0p247653865.html?colorId=802",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-194",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Décolleté Con Kitten Heel",
+      "priceEur": 29.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-194.jpg",
+      "sourceUrl": "https://www.bershka.com/it/d%C3%A9collet%C3%A9-con-kitten-heel-c0p247653858.html?colorId=040",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-195",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Pantaloni In Felpa Jogger Fit Dancer",
+      "priceEur": 29.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-195.jpg",
+      "sourceUrl": "https://www.bershka.com/it/pantaloni-in-felpa-jogger-fit-dancer-c0p229016059.html?colorId=800",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-196",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Mini Borsa Con Fibbie",
+      "priceEur": 29.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-196.jpg",
+      "sourceUrl": "https://www.bershka.com/it/mini-borsa-con-fibbie-c0p226931337.html?colorId=700",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-197",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Maglia Aderente Dolcevita",
+      "priceEur": 25.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-197.jpg",
+      "sourceUrl": "https://www.bershka.com/it/maglia-aderente-dolcevita-c0p234341911.html?colorId=800",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-198",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Maglia Aderente A Dolcevita",
+      "priceEur": 25.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-198.jpg",
+      "sourceUrl": "https://www.bershka.com/it/maglia-aderente-a-dolcevita-c0p234341910.html?colorId=712",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-199",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Borsa Trapuntata Cuore",
+      "priceEur": 25.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-199.jpg",
+      "sourceUrl": "https://www.bershka.com/it/borsa-trapuntata-cuore-c0p229723203.html?colorId=606",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-200",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Felpa Con Zip E Cappuccio Oversize Raglan",
+      "priceEur": 12.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-200.jpg",
+      "sourceUrl": "https://www.bershka.com/it/felpa-con-zip-e-cappuccio-oversize-raglan-c0p229499429.html?colorId=462",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-201",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Body Maniche Lunghe Con Apertura Sullo Scollo E Pizzo",
+      "priceEur": 22.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-201.jpg",
+      "sourceUrl": "https://www.bershka.com/it/body-maniche-lunghe-con-apertura-sullo-scollo-e-pizzo-c0p232637575.html?colorId=800",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-202",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Stivaletti Trouser Con Fodera In Pelliccia",
+      "priceEur": 49.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-202.jpg",
+      "sourceUrl": "https://www.bershka.com/it/stivaletti-trouser-con-fodera-in-pelliccia-c0p247654039.html?colorId=100",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-203",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Bershka Series — Vestito Lungo Con Spalline E Paillette",
+      "priceEur": 49.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-203.jpg",
+      "sourceUrl": "https://www.bershka.com/it/vestito-lungo-con-spalline-e-paillette-c0p235545141.html?colorId=605",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-204",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Pantaloni In Velluto Juicy Couture X Bershka",
+      "priceEur": 49.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-204.jpg",
+      "sourceUrl": "https://www.bershka.com/it/pantaloni-in-velluto-juicy-couture-x-bershka-c0p228664602.html?colorId=800",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-205",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Pantaloni In Velluto Juicy Couture X Bershka",
+      "priceEur": 49.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-205.jpg",
+      "sourceUrl": "https://www.bershka.com/it/pantaloni-in-velluto-juicy-couture-x-bershka-c0p228664595.html?colorId=906",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-206",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Jeans Straight Fit Vita Alta Con Brillantini",
+      "priceEur": 39.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-206.jpg",
+      "sourceUrl": "https://www.bershka.com/it/jeans-straight-fit-vita-alta-con-brillantini-c0p247814208.html?colorId=800",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-207",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Giubbotto Imbottito Con Cappuccio In Pelliccia Sintetica",
+      "priceEur": 45.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-207.jpg",
+      "sourceUrl": "https://www.bershka.com/it/giubbotto-imbottito-con-cappuccio-in-pelliccia-sintetica-c0p252968160.html?colorId=712",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-208",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Maglietta Maniche Lunghe Collo A Serafino",
+      "priceEur": 15.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-208.jpg",
+      "sourceUrl": "https://www.bershka.com/it/maglietta-maniche-lunghe-collo-a-serafino-c0p252966112.html?colorId=800",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-209",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Ballerine In Pelle Dettaglio Dito",
+      "priceEur": 45.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-209.jpg",
+      "sourceUrl": "https://www.bershka.com/it/ballerine-in-pelle-dettaglio-dito-c0p247653694.html?colorId=040",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-210",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Jeans Barrel Fit A Vita Alta Con Tasca In Finta Pelle",
+      "priceEur": 45.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-210.jpg",
+      "sourceUrl": "https://www.bershka.com/it/jeans-barrel-fit-a-vita-alta-con-tasca-in-finta-pelle-c0p235961652.html?colorId=428",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-211",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Bershka Active — Pantaloni Jogger Fit In Montone Sintetico",
+      "priceEur": 45.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-211.jpg",
+      "sourceUrl": "https://www.bershka.com/it/pantaloni-jogger-fit-in-montone-sintetico-c0p232359285.html?colorId=746",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-212",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Sciarpa A Quadri Con Frange",
+      "priceEur": 22.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-212.jpg",
+      "sourceUrl": "https://www.bershka.com/it/sciarpa-a-quadri-con-frange-c0p252966074.html?colorId=712",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-213",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Borsa A Spalla Multipocket",
+      "priceEur": 22.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-213.jpg",
+      "sourceUrl": "https://www.bershka.com/it/borsa-a-spalla-multipocket-c0p252966072.html?colorId=800",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-214",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Maglietta Maniche Lunghe Stampa Raglan",
+      "priceEur": 22.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-214.jpg",
+      "sourceUrl": "https://www.bershka.com/it/maglietta-maniche-lunghe-stampa-raglan-c0p234769970.html?colorId=712",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-215",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Shorts Mini Paillette",
+      "priceEur": 25.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-215.jpg",
+      "sourceUrl": "https://www.bershka.com/it/shorts-mini-paillette-c0p229722981.html?colorId=800",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-216",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Pantaloni Flare Fit In Modal",
+      "priceEur": 25.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-216.jpg",
+      "sourceUrl": "https://www.bershka.com/it/pantaloni-flare-fit-in-modal-c0p226926909.html?colorId=812",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
+    },
+    {
+      "id": "bershka-217",
+      "section": "clothing",
+      "brandId": "bershka",
+      "name": "Bershka — Maglietta Maniche Lunghe Raglan",
+      "priceEur": 12.99,
+      "origin": "Рим",
+      "availability": "in_stock",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "assets/uploads/bershka-217.jpg",
+      "sourceUrl": "https://www.bershka.com/it/maglietta-maniche-lunghe-raglan-c0p228633809.html?colorId=600",
+      "description": "Оригинал Bershka (Рим, Италия) — прямой выкуп с чеком."
     }
   ]
 }
